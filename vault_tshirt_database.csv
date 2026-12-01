@@ -1,15 +1,17 @@
 Brand,Category,Size Label,Chest Min (Inches),Chest Max (Inches),Length (Inches),Shoulder (Inches),Fit Type,Measure Type (Body or Garment)
-Allen Solly,T-Shirt,S,38.19,38.19,26.77,16.93,Regular,Garment
-Allen Solly,T-Shirt,M,40.16,40.16,27.56,17.32,Regular,Garment
-Allen Solly,T-Shirt,L,42.13,42.13,28.74,17.72,Regular,Garment
-Allen Solly,T-Shirt,XL,45.28,45.28,29.53,18.5,Regular,Garment
-Allen Solly,T-Shirt,XXL,48.03,48.03,30.71,19.29,Regular,Garment
-Arrow,T-Shirt,S,38,38,26.5,16,Regular,Garment
-Arrow,T-Shirt,M,40,40,27,17,Regular,Garment
-Arrow,T-Shirt,L,42,42,27.5,18,Regular,Garment
-Arrow,T-Shirt,XL,44,44,28,29,Regular,Garment
-Arrow,T-Shirt,XXL,46,46,29.5,20,Regular,Garment
-Arrow,T-Shirt,XXXL,48,48,30,21,Regular,Garment
+Allen Solly,T-Shirt,XS,37.01,37.01,25.59,16.54,Regular,Garment
+Allen Solly,T-Shirt,S,38.98,38.98,26.38,16.93,Regular,Garment
+Allen Solly,T-Shirt,M,40.94,40.94,27.56,17.72,Regular,Garment
+Allen Solly,T-Shirt,L,42.91,42.91,28.74,18.11,Regular,Garment
+Allen Solly,T-Shirt,XL,46.06,46.06,29.53,18.9,Regular,Garment
+Allen Solly,T-Shirt,XXL,48.82,48.82,30.71,19.69,Regular,Garment
+Allen Solly,T-Shirt,XXXL,50.79,50.79,31.5,20.08,Regular,Garment
+Arrow,T-Shirt,S,38,38,26,16.5,Regular,Garment
+Arrow,T-Shirt,M,40,40,27,17.5,Regular,Garment
+Arrow,T-Shirt,L,42,42,28,18.5,Regular,Garment
+Arrow,T-Shirt,XL,44,44,29,19.5,Regular,Garment
+Arrow,T-Shirt,XXL,47,47,30,20.5,Regular,Garment
+Arrow,T-Shirt,XXXL,50,50,31,21.5,Regular,Garment
 Bear House,T-Shirt,S,43.5,43.5,29,19,Regular,Garment
 Bear House,T-Shirt,M,45.5,45.5,29.8,19.8,Regular,Garment
 Bear House,T-Shirt,L,47.5,47.5,30.5,20.5,Regular,Garment
@@ -25,27 +27,29 @@ Being Human,T-Shirt,XXL,44.88,44.88,29.33,19.49,Regular,Garment
 Being Human,T-Shirt,XXXL,46.85,46.85,29.92,20.28,Regular,Garment
 Being Human,T-Shirt,XXXXL,48.82,48.82,30.51,21.06,Regular,Garment
 Being Human,T-Shirt,XXXXXL,50.79,50.79,31.1,21.85,Regular,Garment
-Bewakoof,T-Shirt,S,42,42,29,20.5,Oversized,Garment
-Bewakoof,T-Shirt,M,44,44,29.8,21.3,Oversized,Garment
-Bewakoof,T-Shirt,L,46,46,30.5,22,Oversized,Garment
-Bewakoof,T-Shirt,XL,48,48,31.3,22.8,Oversized,Garment
-Bewakoof,T-Shirt,XXL,50,50,32,23.5,Oversized,Garment
-Bewakoof,T-Shirt,XXXL,52,52,32.8,24.3,Oversized,Garment
-Bonkers Corner,T-Shirt,XS,41,41,27,,Oversized,Garment
-Bonkers Corner,T-Shirt,S,43,43,27.5,,Oversized,Garment
-Bonkers Corner,T-Shirt,M,45,45,28.5,,Oversized,Garment
-Bonkers Corner,T-Shirt,L,47,47,29.5,,Oversized,Garment
-Bonkers Corner,T-Shirt,XL,49,49,30,,Oversized,Garment
-Bonkers Corner,T-Shirt,XXL,53,53,30.5,,Oversized,Garment
-Campus Sutra,T-Shirt,S,38,38,27,17.5,Regular,Garment
-Campus Sutra,T-Shirt,M,40,40,28,18,Regular,Garment
-Campus Sutra,T-Shirt,L,42,42,29,18.5,Regular,Garment
-Campus Sutra,T-Shirt,Xl,44,44,30,19,Regular,Garment
-Crazymonk,T-Shirt,S,40,,27.5,19,Oversized,Garment
-Crazymonk,T-Shirt,M,42,,28.5,20,Oversized,Garment
-Crazymonk,T-Shirt,L,44,,29.5,21,Oversized,Garment
-Crazymonk,T-Shirt,XL,46,,30,22,Oversized,Garment
-Crazymonk,T-Shirt,XXL,48,,30.5,23,Oversized,Garment
+Bewakoof,T-Shirt,S,42,42,29,,Oversized,Garment
+Bewakoof,T-Shirt,M,44,44,29.75,,Oversized,Garment
+Bewakoof,T-Shirt,L,46,46,30.5,,Oversized,Garment
+Bewakoof,T-Shirt,XL,48,48,31.25,,Oversized,Garment
+Bewakoof,T-Shirt,2XL,50,50,32,,Oversized,Garment
+Bewakoof,T-Shirt,3XL,52,52,32.75,,Oversized,Garment
+Bonkers Corner,T-Shirt,XXS,41,41,27,,Oversized,Garment
+Bonkers Corner,T-Shirt,XS,42,42,27.5,,Oversized,Garment
+Bonkers Corner,T-Shirt,S,44,44,28,,Oversized,Garment
+Bonkers Corner,T-Shirt,M,46,46,29,,Oversized,Garment
+Bonkers Corner,T-Shirt,L,48,48,30,,Oversized,Garment
+Bonkers Corner,T-Shirt,XL,51,51,30.5,,Oversized,Garment
+Bonkers Corner,T-Shirt,XXL,53,53,31,,Oversized,Garment
+Campus Sutra,T-Shirt,S,38,38,27,17.5,Regular,Body
+Campus Sutra,T-Shirt,M,40,40,28,18,Regular,Body
+Campus Sutra,T-Shirt,L,42,42,29,18.5,Regular,Body
+Campus Sutra,T-Shirt,XL,44,44,30,19,Regular,Body
+Crazymonk,T-Shirt,S,42,42,27.5,,Oversized,Garment
+Crazymonk,T-Shirt,M,44,44,28,,Oversized,Garment
+Crazymonk,T-Shirt,L,46,46,29,,Oversized,Garment
+Crazymonk,T-Shirt,XL,48,48,30,,Oversized,Garment
+Crazymonk,T-Shirt,XXL,50,50,30.5,,Oversized,Garment
+Crazymonk,T-Shirt,XXXL,52,52,31,,Oversized,Garment
 Crimsoune Club,T-Shirt,S,38,38,25,16,Oversized,Garment
 Crimsoune Club,T-Shirt,M,40,40,27,17,Oversized,Garment
 Crimsoune Club,T-Shirt,L,42,42,28,18,Oversized,Garment
@@ -270,3 +274,87 @@ Xyxx,T-Shirt,M,37,38,,,Regular,Body
 Xyxx,T-Shirt,L,39,40,,,Regular,Body
 Xyxx,T-Shirt,XL,41,42,,,Regular,Body
 Xyxx,T-Shirt,XXL,43,44,,,Regular,Body
+Allen Solly,T-Shirt,S,38.19,38.19,26.77,16.93,Slim,Garment
+Allen Solly,T-Shirt,M,40.16,40.16,27.56,17.32,Slim,Garment
+Allen Solly,T-Shirt,L,42.13,42.13,28.74,17.72,Slim,Garment
+Allen Solly,T-Shirt,XL,45.28,45.28,29.53,18.5,Slim,Garment
+Allen Solly,T-Shirt,XXL,48.03,48.03,30.71,19.29,Slim,Garment
+Allen Solly,T-Shirt,XXXL,50,50,31.5,19.69,Slim,Garment
+Arrow,T-Shirt,S,38,38,26.5,16,Relaxed,Garment
+Arrow,T-Shirt,M,40,40,27,17,Relaxed,Garment
+Arrow,T-Shirt,L,42,42,27.5,18,Relaxed,Garment
+Arrow,T-Shirt,XL,44,44,28,19,Relaxed,Garment
+Arrow,T-Shirt,XXL,46,46,29.5,20,Relaxed,Garment
+Arrow,T-Shirt,XXXL,48,48,30,21,Relaxed,Garment
+Bear House,T-Shirt,S,43.8,43.8,29,20.3,Oversized,Garment
+Bear House,T-Shirt,M,45.8,45.8,29.8,20.8,Oversized,Garment
+Bear House,T-Shirt,L,47.8,47.8,30.5,21.5,Oversized,Garment
+Bear House,T-Shirt,XL,49.8,49.8,31.3,22,Oversized,Garment
+Bear House,T-Shirt,XXL,52,52,31.8,22.8,Oversized,Garment
+Bear House,T-Shirt,3XL,54.5,54.5,32,23.5,Oversized,Garment
+Bewakoof,T-Shirt,S,38,38,27.25,,Regular,Garment
+Bewakoof,T-Shirt,M,40,40,28,,Regular,Garment
+Bewakoof,T-Shirt,L,42,42,28.75,,Regular,Garment
+Bewakoof,T-Shirt,XL,44,44,29.5,,Regular,Garment
+Bewakoof,T-Shirt,2XL,46,46,30,,Regular,Garment
+Bewakoof,T-Shirt,3XL,48,48,30.5,,Regular,Garment
+Bewakoof,T-Shirt,4XL,51,51,31,,Regular,Garment
+Bewakoof,T-Shirt,5XL,54,54,31.5,,Regular,Garment
+Bewakoof,T-Shirt,6XL,57,57,32,,Regular,Garment
+Bewakoof,T-Shirt,S,44,44,29,,Super Loose,Garment
+Bewakoof,T-Shirt,M,46,46,29.75,,Super Loose,Garment
+Bewakoof,T-Shirt,L,48,48,30.5,,Super Loose,Garment
+Bewakoof,T-Shirt,XL,50,50,31.25,,Super Loose,Garment
+Bewakoof,T-Shirt,2XL,52,52,32,,Super Loose,Garment
+Bewakoof,T-Shirt,S,42,42,29,,Relaxed,Garment
+Bewakoof,T-Shirt,M,44,44,29.75,,Relaxed,Garment
+Bewakoof,T-Shirt,L,46,46,30.5,,Relaxed,Garment
+Bewakoof,T-Shirt,XL,48,48,31.25,,Relaxed,Garment
+Bewakoof,T-Shirt,2XL,50,50,32,,Relaxed,Garment
+Bewakoof,T-Shirt,S,35,35,26.75,,Slim,Garment
+Bewakoof,T-Shirt,M,37,37,27.5,,Slim,Garment
+Bewakoof,T-Shirt,L,39,39,28.25,,Slim,Garment
+Bewakoof,T-Shirt,XL,41,41,29,,Slim,Garment
+Bewakoof,T-Shirt,2XL,43,43,29.5,,Slim,Garment
+Bewakoof,T-Shirt,3XL,45,45,30,,Slim,Garment
+Bonkers Corner,T-Shirt,XS,36,36,25,,Regular,Garment
+Bonkers Corner,T-Shirt,S,38,38,26,,Regular,Garment
+Bonkers Corner,T-Shirt,M,40,40,27,,Regular,Garment
+Bonkers Corner,T-Shirt,L,42,42,28,,Regular,Garment
+Bonkers Corner,T-Shirt,XL,44,44,29,,Regular,Garment
+Bonkers Corner,T-Shirt,XXL,46,46,30,,Regular,Garment
+Campus Sutra,T-Shirt,S,38,38,27,17.5,Oversized,Body
+Campus Sutra,T-Shirt,M,40,40,28,18,Oversized,Body
+Campus Sutra,T-Shirt,L,42,42,29,18.5,Oversized,Body
+Campus Sutra,T-Shirt,XL,44,44,30,19,Oversized,Body
+Campus Sutra,T-Shirt,S,38,38,27,17.5,Relaxed,Body
+Campus Sutra,T-Shirt,M,40,40,28,18,Relaxed,Body
+Campus Sutra,T-Shirt,L,42,42,29,18.5,Relaxed,Body
+Campus Sutra,T-Shirt,XL,44,44,30,19,Relaxed,Body
+Campus Sutra,T-Shirt,S,38,38,27,17.5,Slim,Body
+Campus Sutra,T-Shirt,M,40,40,28,18,Slim,Body
+Campus Sutra,T-Shirt,L,42,42,29,18.5,Slim,Body
+Campus Sutra,T-Shirt,XL,44,44,30,19,Slim,Body
+Crimsoune Club,T-Shirt,S,38,38,25,16,Regular,Garment
+Crimsoune Club,T-Shirt,M,40,40,27,17,Regular,Garment
+Crimsoune Club,T-Shirt,L,42,42,28,18,Regular,Garment
+Crimsoune Club,T-Shirt,XL,44,44,28.5,19,Regular,Garment
+Crimsoune Club,T-Shirt,2XL,46,46,30,20,Regular,Garment
+Crimsoune Club,T-Shirt,3XL,48,48,31,21,Regular,Garment
+Crimsoune Club,T-Shirt,S,38,38,25,16,Slim,Garment
+Crimsoune Club,T-Shirt,M,40,40,27,17,Slim,Garment
+Crimsoune Club,T-Shirt,L,42,42,28,18,Slim,Garment
+Crimsoune Club,T-Shirt,XL,44,44,28.5,19,Slim,Garment
+Crimsoune Club,T-Shirt,2XL,46,46,30,20,Slim,Garment
+Crimsoune Club,T-Shirt,3XL,48,48,31,21,Slim,Garment
+Crocodile,T-Shirt,S,38,38,27,16,Comfort,Garment
+Crocodile,T-Shirt,M,40,40,27,17,Comfort,Garment
+Crocodile,T-Shirt,L,42,42,28,18,Comfort,Garment
+Crocodile,T-Shirt,XL,44,44,29,19,Comfort,Garment
+Crocodile,T-Shirt,XXL,46,46,30,20,Comfort,Garment
+Crocodile,T-Shirt,XXXL,48,48,30,21,Comfort,Garment
+Crocodile,T-Shirt,S,41,41,28,19,Oversized,Garment
+Crocodile,T-Shirt,M,43,43,29,20,Oversized,Garment
+Crocodile,T-Shirt,L,45,45,29,21,Oversized,Garment
+Crocodile,T-Shirt,XL,47,47,29,21,Oversized,Garment
+Crocodile,T-Shirt,XXL,49,49,30,21,Oversized,Garment
