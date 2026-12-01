@@ -146,7 +146,8 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
   var META=null,TARGET='',REF='',FIT='',SIZE='',STEP=0,steps=[];
   var view=document.getElementById('view'),dots=document.getElementById('dots');
   var uuid;try{uuid=localStorage.getItem('vx_uuid');if(!uuid){uuid='scan-'+Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('vx_uuid',uuid)}}catch(e){uuid='scan-'+Math.random().toString(36).slice(2)}
-  function track(ev,result){try{fetch('/sync_state',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({event:ev,product_id:PROD||'store-scan',brand:TARGET||'Unknown Brand',result:result||'N/A',uuid:uuid,price:0,name:PROD||('Store scan'+(STORE?' - '+STORE:'')),url:location.href}),keepalive:true}).catch(function(){})}catch(e){}}
+  var QSID=null;function qtrack(ev,extra){try{var b=Object.assign({event:ev,visitor_id:uuid,session_id:QSID,brand:TARGET||wantB||null,store_id:STORE||null,product_id:PROD||null,is_pwa:(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||!!navigator.standalone,user_agent:navigator.userAgent},extra||{});fetch('/qr_event',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b),keepalive:true}).then(function(r){return r.json()}).then(function(d){if(d&&d.session_id)QSID=d.session_id}).catch(function(){})}catch(e){}}
+  function track(ev,result){try{if(ev==='size_calculated'){qtrack(ev,{ref_brand:REF,ref_fit:FIT,ref_size:SIZE,recommended_size:(result||'').replace(/^Rec: (\S+).*/,'$1')})}else{qtrack(ev)}}catch(e){}try{fetch('/sync_state',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({event:ev,product_id:PROD||'store-scan',brand:TARGET||'Unknown Brand',result:result||'N/A',uuid:uuid,price:0,name:PROD||('Store scan'+(STORE?' - '+STORE:'')),url:location.href}),keepalive:true}).catch(function(){})}catch(e){}}
   function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
   function hue(name){var h=0;for(var i=0;i<name.length;i++)h=(h*31+name.charCodeAt(i))%360;return h}
   function setAccent(b){document.documentElement.style.setProperty('--h',b?hue(b):160)}
@@ -288,3 +289,60 @@ def icon_maskable():
 @router.get("/apple-touch-icon.png")
 def apple_icon():
     return _icon("apple-touch-icon.png")
+
+
+# --- QR interaction logging (separate from tracking_events, which the
+# Shopify widget and Chrome extension use) -------------------------------
+from typing import Optional
+from pydantic import BaseModel
+
+_qr_db = None
+try:
+    from supabase import create_client
+    if os.getenv("SUPABASE_URL") and os.getenv("SUPABASE_KEY"):
+        _qr_db = create_client(os.getenv("SUPABASE_URL"), os.getenv("SUPABASE_KEY"))
+except Exception:
+    _qr_db = None
+
+
+class QREvent(BaseModel):
+    event: str
+    visitor_id: Optional[str] = None
+    session_id: Optional[str] = None
+    brand: Optional[str] = None
+    store_id: Optional[str] = None
+    product_id: Optional[str] = None
+    ref_brand: Optional[str] = None
+    ref_size: Optional[str] = None
+    ref_fit: Optional[str] = None
+    target_fit: Optional[str] = None
+    recommended_size: Optional[str] = None
+    confidence: Optional[float] = None
+    is_pwa: Optional[bool] = False
+    user_agent: Optional[str] = None
+    payload: Optional[dict] = None
+
+
+@router.post("/qr_event")
+async def qr_event(e: QREvent):
+    """Record one QR/PWA interaction. Never raises to the shopper."""
+    if not _qr_db:
+        return {"status": "skipped"}
+    try:
+        sid = e.session_id
+        if not sid:
+            r = _qr_db.table("qr_sessions").insert({
+                "visitor_id": e.visitor_id, "brand": e.brand, "store_id": e.store_id,
+                "product_id": e.product_id, "is_pwa": bool(e.is_pwa),
+                "user_agent": (e.user_agent or "")[:300]}).execute()
+            sid = r.data[0]["id"]
+        _qr_db.table("qr_events").insert({
+            "session_id": sid, "event": e.event[:60], "brand": e.brand,
+            "store_id": e.store_id, "product_id": e.product_id,
+            "ref_brand": e.ref_brand, "ref_size": e.ref_size, "ref_fit": e.ref_fit,
+            "target_brand": e.brand, "target_fit": e.target_fit,
+            "recommended_size": e.recommended_size, "confidence": e.confidence,
+            "payload": e.payload or {}}).execute()
+        return {"status": "ok", "session_id": sid}
+    except Exception:
+        return {"status": "error"}
