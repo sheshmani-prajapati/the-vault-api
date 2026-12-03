@@ -42,7 +42,7 @@ MANIFEST = {
     ],
 }
 
-SW = r"""const V = 'vault-scan-v1';
+SW = r"""const V = 'vault-scan-v2';
 const SHELL = ['/scan', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -60,10 +60,7 @@ self.addEventListener('fetch', (e) => {
     return;
   }
   if (SHELL.indexOf(url.pathname) > -1) {
-    e.respondWith(caches.match(req, { ignoreSearch: true }).then((hit) => {
-      const net = fetch(req).then((r) => { const c = r.clone(); caches.open(V).then((ch) => ch.put(req, c)); return r; }).catch(() => hit);
-      return hit || net;
-    }));
+    e.respondWith(fetch(req, { cache: 'no-store' }).then((r) => { const c = r.clone(); caches.open(V).then((ch) => ch.put(req, c)); return r; }).catch(() => caches.match(req, { ignoreSearch: true })));
   }
 });
 """
@@ -158,7 +155,7 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
     attempt=attempt||0;
     var slow=setTimeout(function(){loading('Getting your sizes ready','The sizing engine is waking up. This can take a few seconds.')},1500);
     var ctl=new AbortController(),to=setTimeout(function(){ctl.abort()},20000);
-    fetch('/meta',{signal:ctl.signal}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(m){
+    fetch('/meta',{signal:ctl.signal,cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(m){
       clearTimeout(slow);clearTimeout(to);
       if(!m||!Object.keys(m).length)throw 0;
       META=m;start();
@@ -214,7 +211,7 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
   function calc(){
     loading('Matching your size','');
     var url='/get_fit?ref_brand='+encodeURIComponent(REF)+'&ref_fit='+encodeURIComponent(FIT)+'&ref_size='+encodeURIComponent(SIZE)+'&target_brand='+encodeURIComponent(TARGET)+'&target_fit=Regular%20Fit';
-    fetch(url).then(function(r){return r.ok?r.json():Promise.reject()}).then(function(d){
+    fetch(url,{cache:'no-store'}).then(function(r){return r.ok?r.json():Promise.reject()}).then(function(d){
       if(d&&d.recommended_size){STEP=steps.length-1;paintDots();result(d);track('size_calculated','Rec: '+d.recommended_size+' (from '+REF+')')}
       else fail()
     }).catch(fail);
