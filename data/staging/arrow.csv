@@ -1,0 +1,13 @@
+Brand,Category,Size Label,Chest Min (Inches),Chest Max (Inches),Length (Inches),Shoulder (Inches),Fit Type,Measure Type,Source URL,Scrape Date,Method,Confidence
+Arrow,T-Shirt,S,38,38,26,16.5,Regular Fit,Garment,https://arrow.nnnow.com/arrow-sport-graphic-regular-fit-t-shirt-76ZLR0PIUQA,2026-11-28,firecrawl_agent,medium
+Arrow,T-Shirt,M,40,40,27,17.5,Regular Fit,Garment,https://arrow.nnnow.com/arrow-sport-graphic-regular-fit-t-shirt-76ZLR0PIUQA,2026-11-28,firecrawl_agent,medium
+Arrow,T-Shirt,L,42,42,28,18.5,Regular Fit,Garment,https://arrow.nnnow.com/arrow-sport-graphic-regular-fit-t-shirt-76ZLR0PIUQA,2026-11-28,firecrawl_agent,medium
+Arrow,T-Shirt,XL,44,44,29,19.5,Regular Fit,Garment,https://arrow.nnnow.com/arrow-sport-graphic-regular-fit-t-shirt-76ZLR0PIUQA,2026-11-28,firecrawl_agent,medium
+Arrow,T-Shirt,XXL,47,47,30,20.5,Regular Fit,Garment,https://arrow.nnnow.com/arrow-sport-graphic-regular-fit-t-shirt-76ZLR0PIUQA,2026-11-28,firecrawl_agent,medium
+Arrow,T-Shirt,XXXL,50,50,31,21.5,Regular Fit,Garment,https://arrow.nnnow.com/arrow-sport-graphic-regular-fit-t-shirt-76ZLR0PIUQA,2026-11-28,firecrawl_agent,medium
+Arrow,T-Shirt,S,38,38,26.5,16,Relaxed Fit,Garment,https://arrow.nnnow.com/arrow-newyork-relaxed-fit-graphic-embossed-t-shirt-MN5FUUJCLGE,2026-11-28,firecrawl_agent,medium
+Arrow,T-Shirt,M,40,40,27,17,Relaxed Fit,Garment,https://arrow.nnnow.com/arrow-newyork-relaxed-fit-graphic-embossed-t-shirt-MN5FUUJCLGE,2026-11-28,firecrawl_agent,medium
+Arrow,T-Shirt,L,42,42,27.5,18,Relaxed Fit,Garment,https://arrow.nnnow.com/arrow-newyork-relaxed-fit-graphic-embossed-t-shirt-MN5FUUJCLGE,2026-11-28,firecrawl_agent,medium
+Arrow,T-Shirt,XL,44,44,28,19,Relaxed Fit,Garment,https://arrow.nnnow.com/arrow-newyork-relaxed-fit-graphic-embossed-t-shirt-MN5FUUJCLGE,2026-11-28,firecrawl_agent,medium
+Arrow,T-Shirt,XXL,46,46,29.5,20,Relaxed Fit,Garment,https://arrow.nnnow.com/arrow-newyork-relaxed-fit-graphic-embossed-t-shirt-MN5FUUJCLGE,2026-11-28,firecrawl_agent,medium
+Arrow,T-Shirt,XXXL,48,48,30,21,Relaxed Fit,Garment,https://arrow.nnnow.com/arrow-newyork-relaxed-fit-graphic-embossed-t-shirt-MN5FUUJCLGE,2026-11-28,firecrawl_agent,medium

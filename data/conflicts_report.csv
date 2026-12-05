@@ -1,0 +1,15 @@
+Brand,Fit,Size,Difference,Existing measure type,New confidence
+Allen Solly,Regular,S,Chest Min (Inches): old 38.19 vs new 38.98,Garment,medium
+Allen Solly,Regular,M,Chest Min (Inches): old 40.16 vs new 40.94,Garment,medium
+Allen Solly,Regular,L,Chest Min (Inches): old 42.13 vs new 42.91,Garment,medium
+Allen Solly,Regular,XL,Chest Min (Inches): old 45.28 vs new 46.06,Garment,medium
+Allen Solly,Regular,XXL,Chest Min (Inches): old 48.03 vs new 48.82,Garment,medium
+Arrow,Regular,XL,Length (Inches): old 28 vs new 29; Shoulder (Inches): old 29 vs new 19.5,Garment,medium
+Arrow,Regular,XXL,Chest Min (Inches): old 46 vs new 47,Garment,medium
+Arrow,Regular,XXXL,Chest Min (Inches): old 48 vs new 50; Length (Inches): old 30 vs new 31,Garment,medium
+Being Human,Regular,XS,Chest Min (Inches): old 35.04 vs new 39; Shoulder (Inches): old 15.55 vs new 18.9,Garment,low
+Being Human,Regular,S,Chest Min (Inches): old 37.01 vs new 40.9; Shoulder (Inches): old 16.34 vs new 19.7,Garment,low
+Being Human,Regular,M,Chest Min (Inches): old 38.98 vs new 42.9; Shoulder (Inches): old 17.13 vs new 20.5,Garment,low
+Being Human,Regular,L,Chest Min (Inches): old 40.94 vs new 46.1; Shoulder (Inches): old 17.91 vs new 22.1,Garment,low
+Being Human,Regular,XL,Chest Min (Inches): old 42.91 vs new 49.2; Shoulder (Inches): old 18.7 vs new 23.6,Garment,low
+Being Human,Regular,XXL,Chest Min (Inches): old 44.88 vs new 52.4; Shoulder (Inches): old 19.49 vs new 25.2,Garment,low

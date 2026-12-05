@@ -1,0 +1,13 @@
+Brand,Category,Size Label,Chest Min (Inches),Chest Max (Inches),Length (Inches),Shoulder (Inches),Sleeve (Inches),Fit Type,Measure Type,Source URL,Scrape Date,Method,Confidence,Notes
+The Bear House,T-Shirt,S,43.8,43.8,29,20.3,,Oversized Fit,Garment,https://thebearhouse.com/products/tongae,2026-11-28,firecrawl_agent,medium,Chest = full garment chest (2x underarm) as published
+The Bear House,T-Shirt,M,45.8,45.8,29.8,20.8,,Oversized Fit,Garment,https://thebearhouse.com/products/tongae,2026-11-28,firecrawl_agent,medium,Chest = full garment chest (2x underarm) as published
+The Bear House,T-Shirt,L,47.8,47.8,30.5,21.5,,Oversized Fit,Garment,https://thebearhouse.com/products/tongae,2026-11-28,firecrawl_agent,medium,Chest = full garment chest (2x underarm) as published
+The Bear House,T-Shirt,XL,49.8,49.8,31.3,22,,Oversized Fit,Garment,https://thebearhouse.com/products/tongae,2026-11-28,firecrawl_agent,medium,Chest = full garment chest (2x underarm) as published
+The Bear House,T-Shirt,XXL,52,52,31.8,22.8,,Oversized Fit,Garment,https://thebearhouse.com/products/tongae,2026-11-28,firecrawl_agent,medium,Chest = full garment chest (2x underarm) as published
+The Bear House,T-Shirt,3XL,54.5,54.5,32,23.5,,Oversized Fit,Garment,https://thebearhouse.com/products/tongae,2026-11-28,firecrawl_agent,medium,Chest = full garment chest (2x underarm) as published
+The Bear House,T-Shirt,S,38.5,38.5,27.6,16,,Slim Fit,Garment,https://thebearhouse.com/products/lola,2026-11-28,firecrawl_agent,medium,Chest = full garment chest (2x underarm) as published
+The Bear House,T-Shirt,M,41,41,28.3,16.8,,Slim Fit,Garment,https://thebearhouse.com/products/lola,2026-11-28,firecrawl_agent,medium,Chest = full garment chest (2x underarm) as published
+The Bear House,T-Shirt,L,43.5,43.5,29.1,17.3,,Slim Fit,Garment,https://thebearhouse.com/products/lola,2026-11-28,firecrawl_agent,medium,Chest = full garment chest (2x underarm) as published
+The Bear House,T-Shirt,XL,45.5,45.5,29.9,18.3,,Slim Fit,Garment,https://thebearhouse.com/products/lola,2026-11-28,firecrawl_agent,medium,Chest = full garment chest (2x underarm) as published
+The Bear House,T-Shirt,XXL,48,48,30.5,19,,Slim Fit,Garment,https://thebearhouse.com/products/lola,2026-11-28,firecrawl_agent,medium,Chest = full garment chest (2x underarm) as published
+The Bear House,T-Shirt,3XL,50.5,50.5,30.7,19.8,,Slim Fit,Garment,https://thebearhouse.com/products/lola,2026-11-28,firecrawl_agent,medium,Chest = full garment chest (2x underarm) as published
