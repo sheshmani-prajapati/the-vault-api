@@ -1,5 +1,6 @@
-from fastapi import FastAPI, HTTPException, Request
+from fastapi import FastAPI, HTTPException, Request, Depends
 from fastapi.responses import HTMLResponse
+from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.middleware.cors import CORSMiddleware
 import json
 from pydantic import BaseModel
@@ -9,6 +10,13 @@ import csv
 import os
 import re
 import traceback
+import hmac
+import hashlib
+import base64
+import secrets
+import time
+from collections import defaultdict, deque
+from pydantic import Field
 
 app = FastAPI(title="The Vault API - v3.5 (With Persistent Supabase)")
 
@@ -18,7 +26,7 @@ app.include_router(scan_router)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"], 
-    allow_credentials=True,
+    allow_credentials=False,  # nothing here uses cookies; "*" + credentials is invalid
     allow_methods=["*"],
     allow_headers=["*"],
 )
@@ -38,20 +46,60 @@ if SUPABASE_URL and SUPABASE_KEY:
 else:
     print("⚠️ Warning: Supabase keys not found in environment variables.")
 
+# --- SECURITY HELPERS ---
+_basic = HTTPBasic()
+
+def require_admin(c: HTTPBasicCredentials = Depends(_basic)):
+    """Login for dashboards. Password = ADMIN_TOKEN env var; username is ignored.
+    Fails closed: if ADMIN_TOKEN is not set, nobody gets in."""
+    token = os.getenv("ADMIN_TOKEN", "")
+    if not token or not secrets.compare_digest(c.password.encode(), token.encode()):
+        raise HTTPException(status_code=401, detail="Login required",
+                            headers={"WWW-Authenticate": "Basic"})
+
+_hits = defaultdict(deque)
+
+def rate_limit(request: Request, limit: int = 60, window: int = 60):
+    """Simple per-IP limit (in memory, resets on restart). Default 60 requests/minute."""
+    fwd = request.headers.get("x-forwarded-for", "")
+    ip = fwd.split(",")[0].strip() or (request.client.host if request.client else "?")
+    now = time.time()
+    q = _hits[ip]
+    while q and now - q[0] > window:
+        q.popleft()
+    if len(q) >= limit:
+        raise HTTPException(status_code=429, detail="Too many requests")
+    q.append(now)
+    if len(_hits) > 5000:  # keep memory bounded
+        for k in [k for k, v in _hits.items() if not v or now - v[-1] > window]:
+            _hits.pop(k, None)
+
+def valid_shopify_hmac(raw: bytes, header: str) -> bool:
+    secret = os.getenv("SHOPIFY_WEBHOOK_SECRET", "")
+    if not secret or not header:
+        return False
+    digest = hmac.new(secret.encode(), raw, hashlib.sha256).digest()
+    return hmac.compare_digest(base64.b64encode(digest).decode(), header)
+
+@app.get("/health")
+async def health():
+    return {"ok": True}
+
 # --- TRACKING DATA MODEL ---
 class TrackingPayload(BaseModel):
-    event: str
-    product_id: Optional[str] = None
-    brand: Optional[str] = None
-    result: Optional[str] = None
-    uuid: Optional[str] = "anonymous"
+    event: str = Field(pattern=r"^[A-Za-z0-9_\-]{1,64}$")
+    product_id: Optional[str] = Field(default=None, max_length=100)
+    brand: Optional[str] = Field(default=None, max_length=100)
+    result: Optional[str] = Field(default=None, max_length=500)
+    uuid: Optional[str] = Field(default="anonymous", max_length=64)
     price: Optional[float] = 0.0
-    name: Optional[str] = "N/A"        # NEW
-    url: Optional[str] = "N/A"         # NEW
+    name: Optional[str] = Field(default="N/A", max_length=300)
+    url: Optional[str] = Field(default="N/A", max_length=1000)
 
 # --- NEW TRACKING ENDPOINT ---
 @app.post("/sync_state")
-async def sync_state(payload: TrackingPayload):
+async def sync_state(payload: TrackingPayload, request: Request):
+    rate_limit(request)
     if not supabase:
         return {"status": "error", "message": "Database not configured"}
         
@@ -78,7 +126,7 @@ async def sync_state(payload: TrackingPayload):
         
     except Exception as e:
         print(f"Vault Supabase Error: {str(e)}")
-        return {"status": "error", "message": str(e)}
+        return {"status": "error", "message": "Could not record event"}
         
 # --- HELPER FUNCTIONS ---
 def safe_float(value):
@@ -323,12 +371,17 @@ def get_metadata():
 # --- SHOPIFY RETURN WEBHOOK CATCHER ---
 @app.post("/webhook/shopify_refund")
 async def shopify_refund_webhook(request: Request):
+    # Verify Shopify's signature before doing anything else
+    raw = await request.body()
+    if not valid_shopify_hmac(raw, request.headers.get("X-Shopify-Hmac-Sha256", "")):
+        raise HTTPException(status_code=401, detail="Invalid signature")
+
     if not supabase:
         return {"status": "ignored", "reason": "No database connection"}
         
     try:
-        # 1. Catch the raw JSON payload from Shopify
-        payload = await request.json()
+        # 1. Parse the verified payload from Shopify
+        payload = json.loads(raw)
         
         # 2. Dig through the returned items to find our Vault UUID
         refund_line_items = payload.get("refund_line_items", [])
@@ -372,7 +425,7 @@ async def shopify_refund_webhook(request: Request):
         return {"status": "received_with_errors"}
 
 # --- B2B ENTERPRISE DASHBOARD ---
-@app.get("/dashboard", response_class=HTMLResponse)
+@app.get("/dashboard", response_class=HTMLResponse, dependencies=[Depends(require_admin)])
 async def b2b_dashboard(brand: str = "Snitch"):
     if not supabase:
         return "<h1>Dashboard Offline: Supabase not connected.</h1>"
@@ -1008,7 +1061,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         return f"<h1 style='color:white; background:black; padding:20px; font-family:monospace;'>Python Error: {str(e)}</h1>"
 
 # --- GOD MODE MASTER DASHBOARD (INTERNAL ONLY) ---
-@app.get("/admin-god-mode", response_class=HTMLResponse)
+@app.get("/admin-god-mode", response_class=HTMLResponse, dependencies=[Depends(require_admin)])
 async def admin_god_mode():
     if not supabase:
         return "<h1>System Offline: Supabase not connected.</h1>"
