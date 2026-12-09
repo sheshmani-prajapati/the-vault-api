@@ -1,360 +1,695 @@
-Brand,Category,Size Label,Chest Min (Inches),Chest Max (Inches),Length (Inches),Shoulder (Inches),Fit Type,Measure Type (Body or Garment)
-Allen Solly,T-Shirt,XS,35.04,35.04,25.59,16.54,Regular,Garment
-Allen Solly,T-Shirt,S,37.01,37.01,26.38,16.93,Regular,Garment
-Allen Solly,T-Shirt,M,38.98,38.98,27.56,17.72,Regular,Garment
-Allen Solly,T-Shirt,L,40.94,40.94,28.74,18.11,Regular,Garment
-Allen Solly,T-Shirt,XL,44.09,44.09,29.53,18.9,Regular,Garment
-Allen Solly,T-Shirt,XXL,46.85,46.85,30.71,19.69,Regular,Garment
-Allen Solly,T-Shirt,XXXL,48.82,48.82,31.5,20.08,Regular,Garment
-Arrow,T-Shirt,S,38,38,26,16.5,Regular,Garment
-Arrow,T-Shirt,M,40,40,27,17.5,Regular,Garment
-Arrow,T-Shirt,L,42,42,28,18.5,Regular,Garment
-Arrow,T-Shirt,XL,44,44,29,19.5,Regular,Garment
-Arrow,T-Shirt,XXL,47,47,30,20.5,Regular,Garment
-Arrow,T-Shirt,XXXL,50,50,31,21.5,Regular,Garment
-Bear House,T-Shirt,S,43.5,43.5,29,19,Regular,Garment
-Bear House,T-Shirt,M,45.5,45.5,29.8,19.8,Regular,Garment
-Bear House,T-Shirt,L,47.5,47.5,30.5,20.5,Regular,Garment
-Bear House,T-Shirt,XL,49.5,49.5,31.3,21.3,Regular,Garment
-Bear House,T-Shirt,XXL,52,52,32,22,Regular,Garment
-Bear House,T-Shirt,XXXL,54.5,54.5,32.5,22.8,Regular,Garment
-Being Human,T-Shirt,XS,35.04,35.04,26.38,15.55,Regular,Garment
-Being Human,T-Shirt,S,37.01,37.01,26.97,16.34,Regular,Garment
-Being Human,T-Shirt,M,38.98,38.98,27.56,17.13,Regular,Garment
-Being Human,T-Shirt,L,40.94,40.94,28.15,17.91,Regular,Garment
-Being Human,T-Shirt,XL,42.91,42.91,28.74,18.7,Regular,Garment
-Being Human,T-Shirt,XXL,44.88,44.88,29.33,19.49,Regular,Garment
-Being Human,T-Shirt,XXXL,46.85,46.85,29.92,20.28,Regular,Garment
-Being Human,T-Shirt,XXXXL,48.82,48.82,30.51,21.06,Regular,Garment
-Being Human,T-Shirt,XXXXXL,50.79,50.79,31.1,21.85,Regular,Garment
-Bewakoof,T-Shirt,S,42,42,29,,Oversized,Garment
-Bewakoof,T-Shirt,M,44,44,29.75,,Oversized,Garment
-Bewakoof,T-Shirt,L,46,46,30.5,,Oversized,Garment
-Bewakoof,T-Shirt,XL,48,48,31.25,,Oversized,Garment
-Bewakoof,T-Shirt,2XL,50,50,32,,Oversized,Garment
-Bewakoof,T-Shirt,3XL,52,52,32.75,,Oversized,Garment
-Bonkers Corner,T-Shirt,XXS,41,41,27,,Oversized,Garment
-Bonkers Corner,T-Shirt,XS,42,42,27.5,,Oversized,Garment
-Bonkers Corner,T-Shirt,S,44,44,28,,Oversized,Garment
-Bonkers Corner,T-Shirt,M,46,46,29,,Oversized,Garment
-Bonkers Corner,T-Shirt,L,48,48,30,,Oversized,Garment
-Bonkers Corner,T-Shirt,XL,51,51,30.5,,Oversized,Garment
-Bonkers Corner,T-Shirt,XXL,53,53,31,,Oversized,Garment
-Campus Sutra,T-Shirt,S,38,38,27,17.5,Regular,Body
-Campus Sutra,T-Shirt,M,40,40,28,18,Regular,Body
-Campus Sutra,T-Shirt,L,42,42,29,18.5,Regular,Body
-Campus Sutra,T-Shirt,XL,44,44,30,19,Regular,Body
-Crazymonk,T-Shirt,S,42,42,27.5,,Oversized,Garment
-Crazymonk,T-Shirt,M,44,44,28,,Oversized,Garment
-Crazymonk,T-Shirt,L,46,46,29,,Oversized,Garment
-Crazymonk,T-Shirt,XL,48,48,30,,Oversized,Garment
-Crazymonk,T-Shirt,XXL,50,50,30.5,,Oversized,Garment
-Crazymonk,T-Shirt,XXXL,52,52,31,,Oversized,Garment
-Crimsoune Club,T-Shirt,S,38,38,25,16,Oversized,Garment
-Crimsoune Club,T-Shirt,M,40,40,27,17,Oversized,Garment
-Crimsoune Club,T-Shirt,L,42,42,28,18,Oversized,Garment
-Crimsoune Club,T-Shirt,XL,44,44,28.5,29,Oversized,Garment
-Crimsoune Club,T-Shirt,XXL,46,46,30,20,Oversized,Garment
-Crimsoune Club,T-Shirt,XXXL,48,48,31,21,Oversized,Garment
-Crocodile,T-Shirt,S,39.4,39.4,27.2,16.3,Regular,Garment
-Crocodile,T-Shirt,M,40.9,40.9,27.6,16.9,Regular,Garment
-Crocodile,T-Shirt,L,42.5,42.5,28.3,17.7,Regular,Garment
-Crocodile,T-Shirt,XL,44.1,44.1,29.1,18.7,Regular,Garment
-Crocodile,T-Shirt,XXL,45.7,45.7,29.9,19.7,Regular,Garment
-Crocodile,T-Shirt,XXXL,47.2,47.2,30.7,20.7,Regular,Garment
-Cult,T-Shirt,S,39,39,27,,Regular,Garment
-Cult,T-Shirt,M,41,41,27.5,,Regular,Garment
-Cult,T-Shirt,L,43,43,28,,Regular,Garment
-Cult,T-Shirt,XL,45,45,28.5,,Regular,Garment
-Cult,T-Shirt,XXL,47,47,29,,Regular,Garment
-Damensch,T-Shirt,S,36,38,27.5,16.7,Regular,Body
-Damensch,T-Shirt,M,38,40,28,17.2,Regular,Body
-Damensch,T-Shirt,L,40,42,28.5,17.7,Regular,Body
-Damensch,T-Shirt,XL,42,44,29,18.2,Regular,Body
-Damensch,T-Shirt,XXL,44,46,29.5,18.7,Regular,Body
-Flying Machine,T-Shirt,S,42,42,28,19-Feb,Regular,Garment
-Flying Machine,T-Shirt,M,44,44,28.5,20,Regular,Garment
-Flying Machine,T-Shirt,L,45,45,29,20.7,Regular,Garment
-Flying Machine,T-Shirt,XL,49,49,29,21.8,Regular,Garment
-Flying Machine,T-Shirt,XXL,51,51,30.5,22.6,Regular,Garment
-Flying Machine,T-Shirt,3XL,53,53,30.5,23.3,Regular,Garment
-Highlander,T-Shirt,XS,41,41,28,20,Oversized,Garment
-Highlander,T-Shirt,S,43,43,28.5,20.5,Oversized,Garment
-Highlander,T-Shirt,M,45,45,29,21.5,Oversized,Garment
-Highlander,T-Shirt,L,47,47,29.5,22.5,Oversized,Garment
-Highlander,T-Shirt,XL,49,49,30,23.5,Oversized,Garment
-Highlander,T-Shirt,S,37.5,37.5,26.8,16.3,Regular,Garment
-Highlander,T-Shirt,M,39.5,39.5,27.5,17,Regular,Garment
-Highlander,T-Shirt,L,41.5,41.5,28.3,17.8,Regular,Garment
-Highlander,T-Shirt,XL,43.5,43.5,29,18.5,Regular,Garment
-HRX,T-Shirt,S,38,38,26,16,Regular,Garment
-HRX,T-Shirt,M,40,40,27,17,Regular,Garment
-HRX,T-Shirt,L,42,42,28,18,Regular,Garment
-HRX,T-Shirt,XL,44,44,29,19,Regular,Garment
-HRX,T-Shirt,XXL,47,47,30,20,Regular,Garment
-HRX,T-Shirt,XXXL,50,50,31,21,Regular,Garment
-Indian Terrain,T-Shirt,S,39.5,39.5,27,16.38,Regular,Garment
-Indian Terrain,T-Shirt,M,41.5,41.5,28,17.13,Regular,Garment
-Indian Terrain,T-Shirt,L,43.5,43.5,29,17.88,Regular,Garment
-Indian Terrain,T-Shirt,XL,46.5,46.5,29.75,18.88,Regular,Garment
-Indian Terrain,T-Shirt,XXL,50,50,30.5,19.63,Regular,Garment
-Indian Terrain,T-Shirt,XXXL,53.5,53.5,31.25,20.38,Regular,Garment
-Indian Terrain,T-Shirt,XXXXL,57,57,32,21.13,Regular,Garment
-Indian Terrain,T-Shirt,XXXXXL,60.5,60.5,32.75,21.88,Regular,Garment
-Indian Terrain,T-Shirt,XXXXXXL,64,64,33.5,22.63,Regular,Garment
-Indian Terrain,T-Shirt,S,38.5,38.5,26,16.38,Regular,Garment
-Indian Terrain,T-Shirt,M,41,41,27,17.13,Regular,Garment
-Indian Terrain,T-Shirt,L,43.5,43.5,28,17.88,Regular,Garment
-Indian Terrain,T-Shirt,XL,46,46,29,18.88,Regular,Garment
-Indian Terrain,T-Shirt,XXL,48.5,48.5,30,19.63,Regular,Garment
-Indian Terrain,T-Shirt,XXXL,51,51,30.75,20.38,Regular,Garment
-Indian Terrain,T-Shirt,XXXXL,53.5,53.5,31.5,21.13,Regular,Garment
-Indian Terrain,T-Shirt,XXXXXL,56,56,32.25,21.88,Regular,Garment
-Indian Terrain,T-Shirt,XXXXXXL,58.5,58.5,33,22.63,Regular,Garment
-Indian Terrain,T-Shirt,S,43,43,26.69,22.25,Relaxed,Garment
-Indian Terrain,T-Shirt,M,45.67,45.67,27.48,22.99,Relaxed,Garment
-Indian Terrain,T-Shirt,L,48.27,48.27,28.27,23.75,Relaxed,Garment
-Indian Terrain,T-Shirt,XL,50.76,50.76,29.06,24.5,Relaxed,Garment
-Indian Terrain,T-Shirt,XXL,53.5,53.5,29.84,25.38,Relaxed,Garment
-Indian Terrain,T-Shirt,XXXL,56.24,56.24,30.63,26.13,Relaxed,Garment
-Indian Terrain,T-Shirt,XXXXL,58.76,58.76,31.42,27,Relaxed,Garment
-Indian Terrain,T-Shirt,XXXXXL,61.26,61.26,32.2,27.75,Relaxed,Garment
-Indian Terrain,T-Shirt,XXXXXXL,64,64,32.99,28.5,Relaxed,Garment
-Indian Terrain,T-Shirt,S,38.5,38.5,27,16.15,Slim,Garment
-Indian Terrain,T-Shirt,M,40.5,40.5,28,16.9,Slim,Garment
-Indian Terrain,T-Shirt,L,42.5,42.5,29,17.65,Slim,Garment
-Indian Terrain,T-Shirt,XL,45.5,45.5,29.75,18.4,Slim,Garment
-Indian Terrain,T-Shirt,XXL,49,49,30.5,19.15,Slim,Garment
-Indian Terrain,T-Shirt,XXXL,52.5,52.5,31.25,19.9,Slim,Garment
-Indian Terrain,T-Shirt,XXXXL,56,56,32,20.65,Slim,Garment
-Indian Terrain,T-Shirt,XXXXXL,59.5,59.5,32.75,21.4,Slim,Garment
-Indian Terrain,T-Shirt,XXXXXXL,63,63,33.5,22.15,Slim,Garment
-Jockey,T-Shirt,S,31,33,,,Regular,Body
-Jockey,T-Shirt,M,35,37,,,Regular,Body
-Jockey,T-Shirt,L,39,41,,,Regular,Body
-Jockey,T-Shirt,XL,43,45,,,Regular,Body
-Jockey,T-Shirt,XXL,47,49,,,Regular,Body
-Levis,T-Shirt,XS,36,36,26.5,16,Slim,Garment
-Levis,T-Shirt,S,38.5,38.5,27.25,17,Slim,Garment
-Levis,T-Shirt,M,41,41,28,18,Slim,Garment
-Levis,T-Shirt,L,43.5,43.5,28.75,19,Slim,Garment
-Levis,T-Shirt,XL,46,46,29.5,20,Slim,Garment
-Levis,T-Shirt,XXL,48.5,48.5,30.25,21,Slim,Garment
-Levis,T-Shirt,XS,38.5,38.5,26,16.25,Regular,Garment
-Levis,T-Shirt,S,41,41,27,17.25,Crew Regular,Garment
-Levis,T-Shirt,M,43.5,43.5,28,18.25,Regular,Garment
-Levis,T-Shirt,L,46,46,29,19.25,Regular,Garment
-Levis,T-Shirt,XL,48.5,48.5,30,20.25,Regular,Garment
-Levis,T-Shirt,XXL,51,51,31,21.25,Regular,Garment
-Levis,T-Shirt,XS,43,43,26,19,Oversized,Garment
-Levis,T-Shirt,S,45.5,45.5,27,20,Oversized,Garment
-Levis,T-Shirt,M,48,48,28,21,Oversized,Garment
-Levis,T-Shirt,L,50.5,50.5,29,22,Oversized,Garment
-Levis,T-Shirt,XL,53,53,30,23,Oversized,Garment
-Louis Philippe,T-Shirt,M,45.67,45.67,27.56,20.47,Oversized,Garment
-Louis Philippe,T-Shirt,L,47.64,47.64,28.74,21.25,Oversized,Garment
-Louis Philippe,T-Shirt,XL,49.61,49.61,29.53,22.05,Oversized,Garment
-Louis Philippe,T-Shirt,XXL,51.57,51.57,30.71,22.83,Oversized,Garment
-Max Fashion,T-Shirt,XS,34,34,,15,Regular,Body
-Max Fashion,T-Shirt,S,36,36,,15.8,Regular,Body
-Max Fashion,T-Shirt,M,38,38,,16.5,Regular,Body
-Max Fashion,T-Shirt,L,40,40,,17.3,Regular,Body
-Max Fashion,T-Shirt,XL,42,42,,18,Regular,Body
-Max Fashion,T-Shirt,XXL,44,44,,18.8,Regular,Body
-Monte Carlo,T-Shirt,S,40,40,26,16,Regular,Garment
-Monte Carlo,T-Shirt,M,42,42,27,17,Regular,Garment
-Monte Carlo,T-Shirt,L,44,44,28,18,Regular,Garment
-Monte Carlo,T-Shirt,XL,46,46,29,19,Regular,Garment
-Monte Carlo,T-Shirt,XXL,48,48,30,20,Regular,Garment
-Monte Carlo,T-Shirt,XXXL,50,50,31,21,Regular,Garment
-Nobero,T-Shirt,S,38,38,26,16.25,Regular,Garment
-Nobero,T-Shirt,M,40,40,27,16.75,Regular,Garment
-Nobero,T-Shirt,L,42,42,28,17.25,Regular,Garment
-Nobero,T-Shirt,XL,44,44,29,17.75,Regular,Garment
-Nobero,T-Shirt,XXL,46,46,30,18.5,Regular,Garment
-Nobero,T-Shirt,XXXL,48,48,31,19,Regular,Garment
-Pepe Jeans,T-Shirt,S,44,44,26.8,21.3,Regular,Body
-Pepe Jeans,T-Shirt,M,45.5,45.5,27,22,Regular,Body
-Pepe Jeans,T-Shirt,L,47.3,47.3,27.5,23,Regular,Body
-Pepe Jeans,T-Shirt,XL,49.3,49.3,28,24,Regular,Body
-Pepe Jeans,T-Shirt,XXL,51,51,28.3,25,Regular,Body
-Pepe Jeans,T-Shirt,XXXL,53,53,28.8,26.3,Regular,Body
-Puma,T-Shirt,XXS,29,32,,,Regular,Body
-Puma,T-Shirt,XS,32,35,,,Regular,Body
-Puma,T-Shirt,S,35,38,,,Regular,Body
-Puma,T-Shirt,M,38,41,,,Regular,Body
-Puma,T-Shirt,L,41,45,,,Regular,Body
-Puma,T-Shirt,XL,45,48,,,Regular,Body
-Puma,T-Shirt,XXL,49,52,,,Regular,Body
-Rare Rabbit,T-Shirt,XS,39.4,39.37,27,16,Regular,Garment
-Rare Rabbit,T-Shirt,S,41.34,41.34,27,17,Regular,Garment
-Rare Rabbit,T-Shirt,M,43.31,43.31,28,17,Regular,Garment
-Rare Rabbit,T-Shirt,L,45.28,45.28,28,18,Regular,Garment
-Rare Rabbit,T-Shirt,XL,47.24,47.24,29,19,Regular,Garment
-Rare Rabbit,T-Shirt,XXL,49.21,49.21,30,20,Regular,Garment
-Rare Rabbit,T-Shirt,3XL,51.18,51.18,30,20,Regular,Garment
-Rare Rabbit,T-Shirt,XS,39.4,39.37,25.98,19,Oversized,Garment
-Rare Rabbit,T-Shirt,S,41.34,41.34,27.01,20,Oversized,Garment
-Rare Rabbit,T-Shirt,M,43.31,43.31,27.01,20,Oversized,Garment
-Rare Rabbit,T-Shirt,L,45.28,45.28,27.99,21,Oversized,Garment
-Rare Rabbit,T-Shirt,XL,47.24,47.24,29.02,22,Oversized,Garment
-Rare Rabbit,T-Shirt,XXL,49.21,49.21,30,23,Oversized,Garment
-Rare Rabbit,T-Shirt,XXXL,51.18,51.18,30,24,Oversized,Garment
-Roadster,T-Shirt,S,45,45,27,20.6,Regular,Garment
-Roadster,T-Shirt,M,47,47,27.5,21.5,Regular,Garment
-Roadster,T-Shirt,L,49,49,28,22.4,Regular,Garment
-Roadster,T-Shirt,XL,51.5,51.5,29,23.5,Regular,Garment
-Roadster,T-Shirt,XXL,54,54,30,24.6,Regular,Garment
-Snitch,T-Shirt,XS,36,36,26,15.5,Regular,Body
-Snitch,T-Shirt,S,38,38,27,16,Regular,Body
-Snitch,T-Shirt,M,40,40,28,16.5,Regular,Body
-Snitch,T-Shirt,L,42,42,29,17,Regular,Body
-Snitch,T-Shirt,XL,44,44,30,17.5,Regular,Body
-Snitch,T-Shirt,XXL,46,46,31,18,Regular,Body
-Snitch,T-Shirt,XXXL,52,52,30.63,20.81,Regular,Body
-Snitch,T-Shirt,XXXXL,54,54,31.13,21.63,Regular,Body
-Snitch,T-Shirt,XXXXXL,56,56,31.63,22.31,Regular,Body
-Snitch,T-Shirt,XXXXXXL,58,58,32.13,23.13,Regular,Body
-Souled Store,T-Shirt,XXS,34,36,24.5,17,Relaxed,Garment
-Souled Store,T-Shirt,XS,36,38,25.5,17.50,Relaxed,Garment
-Souled Store,T-Shirt,S,38,40,26.5,18,Relaxed,Garment
-Souled Store,T-Shirt,M,40,42,27.5,18.5,Relaxed,Garment
-Souled Store,T-Shirt,L,42,44,28.5,19,Relaxed,Garment
-Souled Store,T-Shirt,XL,44,47,29.5,20,Relaxed,Garment
-Souled Store,T-Shirt,XXL,46,49,30,20.5,Relaxed,Garment
-Souled Store,T-Shirt,XXXL,48,51,30,21,Relaxed,Garment
-Superdry,T-Shirt,XXS,34.5,34.5,26.8,15,Regular,Body
-Superdry,T-Shirt,XS,36.5,36.5,27,15.5,Regular,Body
-Superdry,T-Shirt,S,38.5,38.5,27.3,15.8,Regular,Body
-Superdry,T-Shirt,M,40.5,40.5,27.5,16,Regular,Body
-Superdry,T-Shirt,L,42.5,42.5,27.8,16.3,Regular,Body
-Superdry,T-Shirt,XL,44.5,44.5,28,16.8,Regular,Body
-Superdry,T-Shirt,XXL,46.5,46.5,28.3,17.5,Regular,Body
-Superdry,T-Shirt,XXXL,48.5,48.5,28.5,18,Regular,Body
-Superdry,T-Shirt,XXXXL,50.5,50.5,28.8,18.5,Regular,Body
-Technosport,T-Shirt,S,35.98,35.98,26.5,,Oversized,Garment
-Technosport,T-Shirt,M,37.99,37.99,27.48,,Oversized,Garment
-Technosport,T-Shirt,L,40.16,40.16,27.99,,Oversized,Garment
-Technosport,T-Shirt,XL,42.13,42.13,28.5,,Oversized,Garment
-Technosport,T-Shirt,XXL,44.09,44.09,29.02,,Oversized,Garment
-The Indian Garage Co,T-Shirt,S,36,38,26.8,17,Regular,Body
-The Indian Garage Co,T-Shirt,M,38,40,27.6,18,Regular,Body
-The Indian Garage Co,T-Shirt,L,40,42,28.3,18.5,Regular,Body
-The Indian Garage Co,T-Shirt,XL,42,44,29.1,19,Regular,Body
-The Indian Garage Co,T-Shirt,XXL,44,46,29.9,19.5,Regular,Body
-US Polo Assn,T-Shirt,S,39,39,26.5,16.3,Regular,Garment
-US Polo Assn,T-Shirt,M,41,41,27.5,17,Regular,Garment
-US Polo Assn,T-Shirt,L,43,43,28.5,17.8,Regular,Garment
-US Polo Assn,T-Shirt,XL,45,45,29.5,18.5,Regular,Garment
-US Polo Assn,T-Shirt,XXL,47,47,30.3,19.3,Regular,Garment
-Uniqlo,T-Shirt,S,31.5,34.65,,,Regular,Body
-Uniqlo,T-Shirt,M,34.65,37.8,,,Regular,Body
-Uniqlo,T-Shirt,L,37.8,40.94,,,Regular,Body
-Uniqlo,T-Shirt,XL,40.94,44.09,,,Regular,Body
-Uniqlo,T-Shirt,XXL,44.09,47.24,,,Regular,Body
-Van Heusen,T-Shirt,S,38.98,38.98,26.77,16.93,Regular,Garment
-Van Heusen,T-Shirt,M,40.94,40.94,27.56,17.72,Regular,Garment
-Van Heusen,T-Shirt,L,42.91,42.91,28.35,18.5,Regular,Garment
-Van Heusen,T-Shirt,XL,44.88,44.88,29.13,19.29,Regular,Garment
-Van Heusen,T-Shirt,XXL,46.85,46.85,29.92,20.08,Regular,Garment
-Westside,T-Shirt,XS,36,36,,16.8,Regular,Body
-Westside,T-Shirt,S,38,38,,17.4,Regular,Body
-Westside,T-Shirt,M,40,40,,18,Regular,Body
-Westside,T-Shirt,L,42,42,,18.6,Regular,Body
-Westside,T-Shirt,XL,44,44,,19.3,Regular,Body
-Westside,T-Shirt,XXL,46,46,,19.9,Regular,Body
-Westside,T-Shirt,XXXL,48,48,,20.5,Regular,Body
-Wrogn,T-Shirt,S,43,43,28.5,20,Regular,Garment Measurement
-Wrogn,T-Shirt,M,45,45,29,21,Regular,Garment Measurement
-Wrogn,T-Shirt,L,47,47,29.5,22,Oversized,Garment Measurement
-Wrogn,T-Shirt,XL,50,50,30,23,Oversized,Garment Measurement
-Wrogn,T-Shirt,XXL,53,53,30.5,24,Oversized,Garment Measurement
-Xyxx,T-Shirt,S,35,36,,,Regular,Body
-Xyxx,T-Shirt,M,37,38,,,Regular,Body
-Xyxx,T-Shirt,L,39,40,,,Regular,Body
-Xyxx,T-Shirt,XL,41,42,,,Regular,Body
-Xyxx,T-Shirt,XXL,43,44,,,Regular,Body
-Allen Solly,T-Shirt,S,38.19,38.19,26.77,16.93,Slim,Garment
-Allen Solly,T-Shirt,M,40.16,40.16,27.56,17.32,Slim,Garment
-Allen Solly,T-Shirt,L,42.13,42.13,28.74,17.72,Slim,Garment
-Allen Solly,T-Shirt,XL,45.28,45.28,29.53,18.5,Slim,Garment
-Allen Solly,T-Shirt,XXL,48.03,48.03,30.71,19.29,Slim,Garment
-Allen Solly,T-Shirt,XXXL,50,50,31.5,19.69,Slim,Garment
-Arrow,T-Shirt,S,38,38,26.5,16,Relaxed,Garment
-Arrow,T-Shirt,M,40,40,27,17,Relaxed,Garment
-Arrow,T-Shirt,L,42,42,27.5,18,Relaxed,Garment
-Arrow,T-Shirt,XL,44,44,28,19,Relaxed,Garment
-Arrow,T-Shirt,XXL,46,46,29.5,20,Relaxed,Garment
-Arrow,T-Shirt,XXXL,48,48,30,21,Relaxed,Garment
-Bear House,T-Shirt,S,43.8,43.8,29,20.3,Oversized,Garment
-Bear House,T-Shirt,M,45.8,45.8,29.8,20.8,Oversized,Garment
-Bear House,T-Shirt,L,47.8,47.8,30.5,21.5,Oversized,Garment
-Bear House,T-Shirt,XL,49.8,49.8,31.3,22,Oversized,Garment
-Bear House,T-Shirt,XXL,52,52,31.8,22.8,Oversized,Garment
-Bear House,T-Shirt,3XL,54.5,54.5,32,23.5,Oversized,Garment
-Bewakoof,T-Shirt,S,38,38,27.25,,Regular,Garment
-Bewakoof,T-Shirt,M,40,40,28,,Regular,Garment
-Bewakoof,T-Shirt,L,42,42,28.75,,Regular,Garment
-Bewakoof,T-Shirt,XL,44,44,29.5,,Regular,Garment
-Bewakoof,T-Shirt,2XL,46,46,30,,Regular,Garment
-Bewakoof,T-Shirt,3XL,48,48,30.5,,Regular,Garment
-Bewakoof,T-Shirt,4XL,51,51,31,,Regular,Garment
-Bewakoof,T-Shirt,5XL,54,54,31.5,,Regular,Garment
-Bewakoof,T-Shirt,6XL,57,57,32,,Regular,Garment
-Bewakoof,T-Shirt,S,44,44,29,,Super Loose,Garment
-Bewakoof,T-Shirt,M,46,46,29.75,,Super Loose,Garment
-Bewakoof,T-Shirt,L,48,48,30.5,,Super Loose,Garment
-Bewakoof,T-Shirt,XL,50,50,31.25,,Super Loose,Garment
-Bewakoof,T-Shirt,2XL,52,52,32,,Super Loose,Garment
-Bewakoof,T-Shirt,S,44,44,29,,Relaxed,Garment
-Bewakoof,T-Shirt,M,46,46,29.75,,Relaxed,Garment
-Bewakoof,T-Shirt,L,48,48,30.5,,Relaxed,Garment
-Bewakoof,T-Shirt,XL,50,50,31.25,,Relaxed,Garment
-Bewakoof,T-Shirt,2XL,52,52,32,,Relaxed,Garment
-Bewakoof,T-Shirt,S,35,35,26.75,,Slim,Garment
-Bewakoof,T-Shirt,M,37,37,27.5,,Slim,Garment
-Bewakoof,T-Shirt,L,39,39,28.25,,Slim,Garment
-Bewakoof,T-Shirt,XL,41,41,29,,Slim,Garment
-Bewakoof,T-Shirt,2XL,43,43,29.5,,Slim,Garment
-Bewakoof,T-Shirt,3XL,45,45,30,,Slim,Garment
-Bonkers Corner,T-Shirt,XS,36,36,25,,Regular,Garment
-Bonkers Corner,T-Shirt,S,38,38,26,,Regular,Garment
-Bonkers Corner,T-Shirt,M,40,40,27,,Regular,Garment
-Bonkers Corner,T-Shirt,L,42,42,28,,Regular,Garment
-Bonkers Corner,T-Shirt,XL,44,44,29,,Regular,Garment
-Bonkers Corner,T-Shirt,XXL,46,46,30,,Regular,Garment
-Campus Sutra,T-Shirt,S,38,38,27,17.5,Oversized,Body
-Campus Sutra,T-Shirt,M,40,40,28,18,Oversized,Body
-Campus Sutra,T-Shirt,L,42,42,29,18.5,Oversized,Body
-Campus Sutra,T-Shirt,XL,44,44,30,19,Oversized,Body
-Campus Sutra,T-Shirt,S,38,38,27,17.5,Relaxed,Body
-Campus Sutra,T-Shirt,M,40,40,28,18,Relaxed,Body
-Campus Sutra,T-Shirt,L,42,42,29,18.5,Relaxed,Body
-Campus Sutra,T-Shirt,XL,44,44,30,19,Relaxed,Body
-Campus Sutra,T-Shirt,S,38,38,27,17.5,Slim,Body
-Campus Sutra,T-Shirt,M,40,40,28,18,Slim,Body
-Campus Sutra,T-Shirt,L,42,42,29,18.5,Slim,Body
-Campus Sutra,T-Shirt,XL,44,44,30,19,Slim,Body
-Crimsoune Club,T-Shirt,S,38,38,25,16,Regular,Garment
-Crimsoune Club,T-Shirt,M,40,40,27,17,Regular,Garment
-Crimsoune Club,T-Shirt,L,42,42,28,18,Regular,Garment
-Crimsoune Club,T-Shirt,XL,44,44,28.5,19,Regular,Garment
-Crimsoune Club,T-Shirt,2XL,46,46,30,20,Regular,Garment
-Crimsoune Club,T-Shirt,3XL,48,48,31,21,Regular,Garment
-Crimsoune Club,T-Shirt,S,38,38,25,16,Slim,Garment
-Crimsoune Club,T-Shirt,M,40,40,27,17,Slim,Garment
-Crimsoune Club,T-Shirt,L,42,42,28,18,Slim,Garment
-Crimsoune Club,T-Shirt,XL,44,44,28.5,19,Slim,Garment
-Crimsoune Club,T-Shirt,2XL,46,46,30,20,Slim,Garment
-Crimsoune Club,T-Shirt,3XL,48,48,31,21,Slim,Garment
-Crocodile,T-Shirt,S,38,38,27,16,Comfort,Garment
-Crocodile,T-Shirt,M,40,40,27,17,Comfort,Garment
-Crocodile,T-Shirt,L,42,42,28,18,Comfort,Garment
-Crocodile,T-Shirt,XL,44,44,29,19,Comfort,Garment
-Crocodile,T-Shirt,XXL,46,46,30,20,Comfort,Garment
-Crocodile,T-Shirt,XXXL,48,48,30,21,Comfort,Garment
-Crocodile,T-Shirt,S,41,41,28,19,Oversized,Garment
-Crocodile,T-Shirt,M,43,43,29,20,Oversized,Garment
-Crocodile,T-Shirt,L,45,45,29,21,Oversized,Garment
-Crocodile,T-Shirt,XL,47,47,29,21,Oversized,Garment
-Crocodile,T-Shirt,XXL,49,49,30,21,Oversized,Garment
+Brand,Category,Size Label,Chest Min (Inches),Chest Max (Inches),Length (Inches),Shoulder (Inches),Fit Type,Measure Type (Body or Garment),Source URL,Product Name
+Allen Solly,T-Shirt,S,38.19,38.19,26.77,16.93,Snug,Garment,https://allensolly.abfrl.in/p/men-blue-print-crew-neck-t-shirt-39942703.html?source=plp,Snug Fit Crew Neck Tee
+Allen Solly,T-Shirt,M,40.16,40.16,27.56,17.32,Snug,Garment,https://allensolly.abfrl.in/p/men-blue-print-crew-neck-t-shirt-39942703.html?source=plp,Snug Fit Crew Neck Tee
+Allen Solly,T-Shirt,L,42.13,42.13,28.74,17.72,Snug,Garment,https://allensolly.abfrl.in/p/men-blue-print-crew-neck-t-shirt-39942703.html?source=plp,Snug Fit Crew Neck Tee
+Allen Solly,T-Shirt,XL,45.28,45.28,29.53,18.5,Snug,Garment,https://allensolly.abfrl.in/p/men-blue-print-crew-neck-t-shirt-39942703.html?source=plp,Snug Fit Crew Neck Tee
+Allen Solly,T-Shirt,2XL,48.03,48.03,30.71,19.29,Snug,Garment,https://allensolly.abfrl.in/p/men-blue-print-crew-neck-t-shirt-39942703.html?source=plp,Snug Fit Crew Neck Tee
+Allen Solly,T-Shirt,3XL,50,50,31.5,19.69,Snug,Garment,https://allensolly.abfrl.in/p/men-blue-print-crew-neck-t-shirt-39942703.html?source=plp,Snug Fit Crew Neck Tee
+Allen Solly,T-Shirt,S,40.55,40.55,26.77,19.69,Oversized,Garment,https://allensolly.abfrl.in/p/men-green-print-crew-neck-t-shirt-39946357.html?source=plp,Oversized Fit Crew Neck Tee
+Allen Solly,T-Shirt,M,42.52,42.52,27.56,20.08,Oversized,Garment,https://allensolly.abfrl.in/p/men-green-print-crew-neck-t-shirt-39946357.html?source=plp,Oversized Fit Crew Neck Tee
+Allen Solly,T-Shirt,L,44.49,44.49,28.74,20.47,Oversized,Garment,https://allensolly.abfrl.in/p/men-green-print-crew-neck-t-shirt-39946357.html?source=plp,Oversized Fit Crew Neck Tee
+Allen Solly,T-Shirt,XL,47.64,47.64,29.53,21.26,Oversized,Garment,https://allensolly.abfrl.in/p/men-green-print-crew-neck-t-shirt-39946357.html?source=plp,Oversized Fit Crew Neck Tee
+Allen Solly,T-Shirt,2XL,50.39,50.39,30.71,22.05,Oversized,Garment,https://allensolly.abfrl.in/p/men-green-print-crew-neck-t-shirt-39946357.html?source=plp,Oversized Fit Crew Neck Tee
+Allen Solly,T-Shirt,3XL,52.36,52.36,31.5,22.44,Oversized,Garment,https://allensolly.abfrl.in/p/men-green-print-crew-neck-t-shirt-39946357.html?source=plp,Oversized Fit Crew Neck Tee
+Allen Solly,T-Shirt,S,38.98,38.98,26.77,16.93,Regular,Garment,https://allensolly.abfrl.in/p/men-green-print-polo-neck-t-shirt-39946385.html?source=plp,Regular Fit Polo Neck Tee
+Allen Solly,T-Shirt,M,40.94,40.94,27.56,17.72,Regular,Garment,https://allensolly.abfrl.in/p/men-green-print-polo-neck-t-shirt-39946385.html?source=plp,Regular Fit Polo Neck Tee
+Allen Solly,T-Shirt,L,42.91,42.91,28.74,18.11,Regular,Garment,https://allensolly.abfrl.in/p/men-green-print-polo-neck-t-shirt-39946385.html?source=plp,Regular Fit Polo Neck Tee
+Allen Solly,T-Shirt,XL,46.06,46.06,29.53,18.9,Regular,Garment,https://allensolly.abfrl.in/p/men-green-print-polo-neck-t-shirt-39946385.html?source=plp,Regular Fit Polo Neck Tee
+Allen Solly,T-Shirt,2XL,48.82,48.82,30.71,19.69,Regular,Garment,https://allensolly.abfrl.in/p/men-green-print-polo-neck-t-shirt-39946385.html?source=plp,Regular Fit Polo Neck Tee
+Allen Solly,T-Shirt,3XL,50.79,50.79,31.5,20.08,Regular,Garment,https://allensolly.abfrl.in/p/men-green-print-polo-neck-t-shirt-39946385.html?source=plp,Regular Fit Polo Neck Tee
+Arrow,T-Shirt,XS,36,36,26,15,Relaxed,Garment,https://arrow.nnnow.com/arrow-newyork-relaxed-fit-graphic-printed-t-shirt-ZH9K3N1CY9E,Relaxed Fit Graphic Tee
+Arrow,T-Shirt,S,38,38,26.5,16,Relaxed,Garment,https://arrow.nnnow.com/arrow-newyork-relaxed-fit-graphic-printed-t-shirt-ZH9K3N1CY9E,Relaxed Fit Graphic Tee
+Arrow,T-Shirt,M,40,40,27,17,Relaxed,Garment,https://arrow.nnnow.com/arrow-newyork-relaxed-fit-graphic-printed-t-shirt-ZH9K3N1CY9E,Relaxed Fit Graphic Tee
+Arrow,T-Shirt,L,42,42,27.5,18,Relaxed,Garment,https://arrow.nnnow.com/arrow-newyork-relaxed-fit-graphic-printed-t-shirt-ZH9K3N1CY9E,Relaxed Fit Graphic Tee
+Arrow,T-Shirt,XL,44,44,28,19,Relaxed,Garment,https://arrow.nnnow.com/arrow-newyork-relaxed-fit-graphic-printed-t-shirt-ZH9K3N1CY9E,Relaxed Fit Graphic Tee
+Arrow,T-Shirt,2XL,46,46,29.5,20,Relaxed,Garment,https://arrow.nnnow.com/arrow-newyork-relaxed-fit-graphic-printed-t-shirt-ZH9K3N1CY9E,Relaxed Fit Graphic Tee
+Arrow,T-Shirt,3XL,48,48,30,21,Relaxed,Garment,https://arrow.nnnow.com/arrow-newyork-relaxed-fit-graphic-printed-t-shirt-ZH9K3N1CY9E,Relaxed Fit Graphic Tee
+Arrow,T-Shirt,4XL,50,50,31,22,Relaxed,Garment,https://arrow.nnnow.com/arrow-newyork-relaxed-fit-graphic-printed-t-shirt-ZH9K3N1CY9E,Relaxed Fit Graphic Tee
+Arrow,T-Shirt,5XL,52,52,31.5,23,Relaxed,Garment,https://arrow.nnnow.com/arrow-newyork-relaxed-fit-graphic-printed-t-shirt-ZH9K3N1CY9E,Relaxed Fit Graphic Tee
+Arrow,T-Shirt,XS,36,36,25,15.5,Regular,Garment,https://arrow.nnnow.com/arrow-sport-solid-black-white-beige-t-shirt-XQ0KXIU6VMV,Regular Fit Solid Tee
+Arrow,T-Shirt,S,38,38,26,16.5,Regular,Garment,https://arrow.nnnow.com/arrow-sport-solid-black-white-beige-t-shirt-XQ0KXIU6VMV,Regular Fit Solid Tee
+Arrow,T-Shirt,M,40,40,27,17.5,Regular,Garment,https://arrow.nnnow.com/arrow-sport-solid-black-white-beige-t-shirt-XQ0KXIU6VMV,Regular Fit Solid Tee
+Arrow,T-Shirt,L,42,42,28,18.5,Regular,Garment,https://arrow.nnnow.com/arrow-sport-solid-black-white-beige-t-shirt-XQ0KXIU6VMV,Regular Fit Solid Tee
+Arrow,T-Shirt,XL,44,44,29,19.5,Regular,Garment,https://arrow.nnnow.com/arrow-sport-solid-black-white-beige-t-shirt-XQ0KXIU6VMV,Regular Fit Solid Tee
+Arrow,T-Shirt,2XL,47,47,30,20.5,Regular,Garment,https://arrow.nnnow.com/arrow-sport-solid-black-white-beige-t-shirt-XQ0KXIU6VMV,Regular Fit Solid Tee
+Arrow,T-Shirt,3XL,50,50,31,21.5,Regular,Garment,https://arrow.nnnow.com/arrow-sport-solid-black-white-beige-t-shirt-XQ0KXIU6VMV,Regular Fit Solid Tee
+Arrow,T-Shirt,4XL,52,52,32,22.5,Regular,Garment,https://arrow.nnnow.com/arrow-sport-solid-black-white-beige-t-shirt-XQ0KXIU6VMV,Regular Fit Solid Tee
+Arrow,T-Shirt,5XL,54,54,33,23.5,Regular,Garment,https://arrow.nnnow.com/arrow-sport-solid-black-white-beige-t-shirt-XQ0KXIU6VMV,Regular Fit Solid Tee
+Bear House,T-Shirt,S,38.5,38.5,27.5,16,Slim,Garment,https://thebearhouse.com/products/intel-bk,Slim Fit Round Neck Tee
+Bear House,T-Shirt,M,40,40,28.5,17.5,Slim,Garment,https://thebearhouse.com/products/intel-bk,Slim Fit Round Neck Tee
+Bear House,T-Shirt,L,42.5,42.5,29,18,Slim,Garment,https://thebearhouse.com/products/intel-bk,Slim Fit Round Neck Tee
+Bear House,T-Shirt,XL,44,44,30,19,Slim,Garment,https://thebearhouse.com/products/intel-bk,Slim Fit Round Neck Tee
+Bear House,T-Shirt,2XL,46.5,46.5,30.8,19.8,Slim,Garment,https://thebearhouse.com/products/intel-bk,Slim Fit Round Neck Tee
+Bear House,T-Shirt,3XL,48,48,31.5,20.5,Slim,Garment,https://thebearhouse.com/products/intel-bk,Slim Fit Round Neck Tee
+Bear House,T-Shirt,S,43.8,43.8,29,20.3,Oversized,Garment,https://thebearhouse.com/products/vuzzo-ow,Oversized Graphic Tee
+Bear House,T-Shirt,M,45.8,45.8,29.8,20.8,Oversized,Garment,https://thebearhouse.com/products/vuzzo-ow,Oversized Graphic Tee
+Bear House,T-Shirt,L,47.8,47.8,30.5,21.5,Oversized,Garment,https://thebearhouse.com/products/vuzzo-ow,Oversized Graphic Tee
+Bear House,T-Shirt,XL,49.8,49.8,31.3,22,Oversized,Garment,https://thebearhouse.com/products/vuzzo-ow,Oversized Graphic Tee
+Bear House,T-Shirt,2XL,52,52,31.8,22.8,Oversized,Garment,https://thebearhouse.com/products/vuzzo-ow,Oversized Graphic Tee
+Bear House,T-Shirt,3XL,54.5,54.5,32,23.5,Oversized,Garment,https://thebearhouse.com/products/vuzzo-ow,Oversized Graphic Tee
+Bear House,T-Shirt,S,40,40,28,17.8,Regular,Garment,https://thebearhouse.com/products/brasilianas-lc,Regular Fit Crew Neck Tee
+Bear House,T-Shirt,M,42.5,42.5,28.8,18.5,Regular,Garment,https://thebearhouse.com/products/brasilianas-lc,Regular Fit Crew Neck Tee
+Bear House,T-Shirt,L,45,45,29.5,19.3,Regular,Garment,https://thebearhouse.com/products/brasilianas-lc,Regular Fit Crew Neck Tee
+Bear House,T-Shirt,XL,47.5,47.5,30.3,20,Regular,Garment,https://thebearhouse.com/products/brasilianas-lc,Regular Fit Crew Neck Tee
+Bear House,T-Shirt,2XL,49.5,49.5,31,20.8,Regular,Garment,https://thebearhouse.com/products/brasilianas-lc,Regular Fit Crew Neck Tee
+Bear House,T-Shirt,3XL,52,52,31,21.5,Regular,Garment,https://thebearhouse.com/products/brasilianas-lc,Regular Fit Crew Neck Tee
+Bear House,T-Shirt,S,40,40,27,16.8,Relaxed,Garment,https://thebearhouse.com/products/kibit-ny,Relaxed Fit Polo Tee
+Bear House,T-Shirt,M,41.8,41.8,27.5,17.3,Relaxed,Garment,https://thebearhouse.com/products/kibit-ny,Relaxed Fit Polo Tee
+Bear House,T-Shirt,L,43.8,43.8,28.5,18,Relaxed,Garment,https://thebearhouse.com/products/kibit-ny,Relaxed Fit Polo Tee
+Bear House,T-Shirt,XL,45.8,45.8,29,18.5,Relaxed,Garment,https://thebearhouse.com/products/kibit-ny,Relaxed Fit Polo Tee
+Bear House,T-Shirt,2XL,48,48,29.5,19.3,Relaxed,Garment,https://thebearhouse.com/products/kibit-ny,Relaxed Fit Polo Tee
+Bear House,T-Shirt,3XL,50.5,50.5,30,20,Relaxed,Garment,https://thebearhouse.com/products/kibit-ny,Relaxed Fit Polo Tee
+Being Human,T-Shirt,XS,39,39,26.4,18.9,Regular,,https://www.beinghumanclothing.com/products/being-human-clothing-men-regular-fit-crew-neck-t-shirts-true-blue-bhtslv21184-true-blue?variant=47065084952814,Regular Fit Tee
+Being Human,T-Shirt,S,40.9,40.9,27,19.7,Regular,,https://www.beinghumanclothing.com/products/being-human-clothing-men-regular-fit-crew-neck-t-shirts-true-blue-bhtslv21184-true-blue?variant=47065084952814,Regular Fit Tee
+Being Human,T-Shirt,M,42.9,42.9,27.6,20.5,Regular,,https://www.beinghumanclothing.com/products/being-human-clothing-men-regular-fit-crew-neck-t-shirts-true-blue-bhtslv21184-true-blue?variant=47065084952814,Regular Fit Tee
+Being Human,T-Shirt,L,46.1,46.1,28.1,22.1,Regular,,https://www.beinghumanclothing.com/products/being-human-clothing-men-regular-fit-crew-neck-t-shirts-true-blue-bhtslv21184-true-blue?variant=47065084952814,Regular Fit Tee
+Being Human,T-Shirt,XL,49.2,49.2,28.7,23.6,Regular,,https://www.beinghumanclothing.com/products/being-human-clothing-men-regular-fit-crew-neck-t-shirts-true-blue-bhtslv21184-true-blue?variant=47065084952814,Regular Fit Tee
+Being Human,T-Shirt,2XL,52.4,52.4,29.3,25.2,Regular,,https://www.beinghumanclothing.com/products/being-human-clothing-men-regular-fit-crew-neck-t-shirts-true-blue-bhtslv21184-true-blue?variant=47065084952814,Regular Fit Tee
+Being Human,T-Shirt,3XL,54.7,54.7,30.1,26.4,Regular,,https://www.beinghumanclothing.com/products/being-human-clothing-men-regular-fit-crew-neck-t-shirts-true-blue-bhtslv21184-true-blue?variant=47065084952814,Regular Fit Tee
+Being Human,T-Shirt,4XL,57.1,57.1,30.9,27.6,Regular,,https://www.beinghumanclothing.com/products/being-human-clothing-men-regular-fit-crew-neck-t-shirts-true-blue-bhtslv21184-true-blue?variant=47065084952814,Regular Fit Tee
+Being Human,T-Shirt,5XL,59.5,59.5,31.9,28.7,Regular,,https://www.beinghumanclothing.com/products/being-human-clothing-men-regular-fit-crew-neck-t-shirts-true-blue-bhtslv21184-true-blue?variant=47065084952814,Regular Fit Tee
+Being Human,T-Shirt,XS,39,39,26.4,18.9,Semi,,https://www.beinghumanclothing.com/products/being-human-clothing-men-semi-fit-t-shirts-powder-pink-bhts24022-powder-pink?variant=47066070614254,Semi Fit Tee
+Being Human,T-Shirt,S,40.9,40.9,27,19.7,Semi,,https://www.beinghumanclothing.com/products/being-human-clothing-men-semi-fit-t-shirts-powder-pink-bhts24022-powder-pink?variant=47066070614254,Semi Fit Tee
+Being Human,T-Shirt,M,42.9,42.9,27.6,20.5,Semi,,https://www.beinghumanclothing.com/products/being-human-clothing-men-semi-fit-t-shirts-powder-pink-bhts24022-powder-pink?variant=47066070614254,Semi Fit Tee
+Being Human,T-Shirt,L,46.1,46.1,28.1,22.1,Semi,,https://www.beinghumanclothing.com/products/being-human-clothing-men-semi-fit-t-shirts-powder-pink-bhts24022-powder-pink?variant=47066070614254,Semi Fit Tee
+Being Human,T-Shirt,XL,49.2,49.2,28.7,23.6,Semi,,https://www.beinghumanclothing.com/products/being-human-clothing-men-semi-fit-t-shirts-powder-pink-bhts24022-powder-pink?variant=47066070614254,Semi Fit Tee
+Being Human,T-Shirt,2XL,52.4,52.4,29.3,25.2,Semi,,https://www.beinghumanclothing.com/products/being-human-clothing-men-semi-fit-t-shirts-powder-pink-bhts24022-powder-pink?variant=47066070614254,Semi Fit Tee
+Being Human,T-Shirt,3XL,54.7,54.7,30.1,26.4,Semi,,https://www.beinghumanclothing.com/products/being-human-clothing-men-semi-fit-t-shirts-powder-pink-bhts24022-powder-pink?variant=47066070614254,Semi Fit Tee
+Being Human,T-Shirt,4XL,57.1,57.1,30.9,27.6,Semi,,https://www.beinghumanclothing.com/products/being-human-clothing-men-semi-fit-t-shirts-powder-pink-bhts24022-powder-pink?variant=47066070614254,Semi Fit Tee
+Being Human,T-Shirt,5XL,59.5,59.5,31.9,28.7,Semi,,https://www.beinghumanclothing.com/products/being-human-clothing-men-semi-fit-t-shirts-powder-pink-bhts24022-powder-pink?variant=47066070614254,Semi Fit Tee
+Being Human,T-Shirt,XS,41.3,41.3,,9.8,Oversized,,https://www.beinghumanclothing.com/products/black-oversized-fit-mens-short-sleeves-crew-neck-t-shirt-by-being-human-clothing-bhts26289-black?variant=48036309663982,Oversized Fit Tee
+Being Human,T-Shirt,S,43.3,43.3,,10.1,Oversized,,https://www.beinghumanclothing.com/products/black-oversized-fit-mens-short-sleeves-crew-neck-t-shirt-by-being-human-clothing-bhts26289-black?variant=48036309663982,Oversized Fit Tee
+Being Human,T-Shirt,M,45.2,45.2,,10.5,Oversized,,https://www.beinghumanclothing.com/products/black-oversized-fit-mens-short-sleeves-crew-neck-t-shirt-by-being-human-clothing-bhts26289-black?variant=48036309663982,Oversized Fit Tee
+Being Human,T-Shirt,L,47.2,47.2,,10.9,Oversized,,https://www.beinghumanclothing.com/products/black-oversized-fit-mens-short-sleeves-crew-neck-t-shirt-by-being-human-clothing-bhts26289-black?variant=48036309663982,Oversized Fit Tee
+Being Human,T-Shirt,XL,49.1,49.1,,11.3,Oversized,,https://www.beinghumanclothing.com/products/black-oversized-fit-mens-short-sleeves-crew-neck-t-shirt-by-being-human-clothing-bhts26289-black?variant=48036309663982,Oversized Fit Tee
+Being Human,T-Shirt,2XL,51.1,51.1,,11.7,Oversized,,https://www.beinghumanclothing.com/products/black-oversized-fit-mens-short-sleeves-crew-neck-t-shirt-by-being-human-clothing-bhts26289-black?variant=48036309663982,Oversized Fit Tee
+Being Human,T-Shirt,3XL,53,53,,12.1,Oversized,,https://www.beinghumanclothing.com/products/black-oversized-fit-mens-short-sleeves-crew-neck-t-shirt-by-being-human-clothing-bhts26289-black?variant=48036309663982,Oversized Fit Tee
+Being Human,T-Shirt,XS,35,35,26,15.9,Moderno,,https://www.beinghumanclothing.com/products/wine-solid-moderno-fit-short-sleeve-crew-neck-mens-tshirt-by-being-human-clothing-bhts26202-wine?variant=49444096868590,Moderno Fit Tee
+Being Human,T-Shirt,S,38.2,38.2,27,16.7,Moderno,,https://www.beinghumanclothing.com/products/wine-solid-moderno-fit-short-sleeve-crew-neck-mens-tshirt-by-being-human-clothing-bhts26202-wine?variant=49444096868590,Moderno Fit Tee
+Being Human,T-Shirt,M,41.3,41.3,28,17.5,Moderno,,https://www.beinghumanclothing.com/products/wine-solid-moderno-fit-short-sleeve-crew-neck-mens-tshirt-by-being-human-clothing-bhts26202-wine?variant=49444096868590,Moderno Fit Tee
+Being Human,T-Shirt,L,44.5,44.5,28.9,18.3,Moderno,,https://www.beinghumanclothing.com/products/wine-solid-moderno-fit-short-sleeve-crew-neck-mens-tshirt-by-being-human-clothing-bhts26202-wine?variant=49444096868590,Moderno Fit Tee
+Being Human,T-Shirt,XL,47.6,47.6,29.9,19.1,Moderno,,https://www.beinghumanclothing.com/products/wine-solid-moderno-fit-short-sleeve-crew-neck-mens-tshirt-by-being-human-clothing-bhts26202-wine?variant=49444096868590,Moderno Fit Tee
+Being Human,T-Shirt,2XL,50.8,50.8,30.9,19.9,Moderno,,https://www.beinghumanclothing.com/products/wine-solid-moderno-fit-short-sleeve-crew-neck-mens-tshirt-by-being-human-clothing-bhts26202-wine?variant=49444096868590,Moderno Fit Tee
+Being Human,T-Shirt,3XL,53,53,31.9,20.7,Moderno,,https://www.beinghumanclothing.com/products/wine-solid-moderno-fit-short-sleeve-crew-neck-mens-tshirt-by-being-human-clothing-bhts26202-wine?variant=49444096868590,Moderno Fit Tee
+Being Human,T-Shirt,4XL,55.5,55.5,32.9,21.5,Moderno,,https://www.beinghumanclothing.com/products/wine-solid-moderno-fit-short-sleeve-crew-neck-mens-tshirt-by-being-human-clothing-bhts26202-wine?variant=49444096868590,Moderno Fit Tee
+Being Human,T-Shirt,5XL,57.9,57.9,33.9,22.2,Moderno,,https://www.beinghumanclothing.com/products/wine-solid-moderno-fit-short-sleeve-crew-neck-mens-tshirt-by-being-human-clothing-bhts26202-wine?variant=49444096868590,Moderno Fit Tee
+Being Human,T-Shirt,XS,39,39,26.4,18.9,Easy,,https://www.beinghumanclothing.com/products/heart-green-moderno-fit-mens-short-sleeves-crew-neck-t-shirt-by-being-human-clothing-bhts26287-mint?variant=48024840765678,Easy Fit Tee
+Being Human,T-Shirt,S,40.9,40.9,27,19.7,Easy,,https://www.beinghumanclothing.com/products/heart-green-moderno-fit-mens-short-sleeves-crew-neck-t-shirt-by-being-human-clothing-bhts26287-mint?variant=48024840765678,Easy Fit Tee
+Being Human,T-Shirt,M,42.9,42.9,27.6,20.5,Easy,,https://www.beinghumanclothing.com/products/heart-green-moderno-fit-mens-short-sleeves-crew-neck-t-shirt-by-being-human-clothing-bhts26287-mint?variant=48024840765678,Easy Fit Tee
+Being Human,T-Shirt,L,46.1,46.1,28.1,22.1,Easy,,https://www.beinghumanclothing.com/products/heart-green-moderno-fit-mens-short-sleeves-crew-neck-t-shirt-by-being-human-clothing-bhts26287-mint?variant=48024840765678,Easy Fit Tee
+Being Human,T-Shirt,XL,49.2,49.2,28.7,23.6,Easy,,https://www.beinghumanclothing.com/products/heart-green-moderno-fit-mens-short-sleeves-crew-neck-t-shirt-by-being-human-clothing-bhts26287-mint?variant=48024840765678,Easy Fit Tee
+Being Human,T-Shirt,2XL,52.4,52.4,29.3,25.2,Easy,,https://www.beinghumanclothing.com/products/heart-green-moderno-fit-mens-short-sleeves-crew-neck-t-shirt-by-being-human-clothing-bhts26287-mint?variant=48024840765678,Easy Fit Tee
+Being Human,T-Shirt,3XL,54.7,54.7,30.1,26.4,Easy,,https://www.beinghumanclothing.com/products/heart-green-moderno-fit-mens-short-sleeves-crew-neck-t-shirt-by-being-human-clothing-bhts26287-mint?variant=48024840765678,Easy Fit Tee
+Being Human,T-Shirt,4XL,57.1,57.1,30.9,27.6,Easy,,https://www.beinghumanclothing.com/products/heart-green-moderno-fit-mens-short-sleeves-crew-neck-t-shirt-by-being-human-clothing-bhts26287-mint?variant=48024840765678,Easy Fit Tee
+Being Human,T-Shirt,5XL,59.5,59.5,31.9,28.7,Easy,,https://www.beinghumanclothing.com/products/heart-green-moderno-fit-mens-short-sleeves-crew-neck-t-shirt-by-being-human-clothing-bhts26287-mint?variant=48024840765678,Easy Fit Tee
+Being Human,T-Shirt,XS,39,39,26.4,18.9,Slim,,https://www.beinghumanclothing.com/products/being-human-clothing-men-blue-textured-shorts-bhts25009-navy?variant=47060527382766,Slim Fit Tee
+Being Human,T-Shirt,S,40.9,40.9,27,19.7,Slim,,https://www.beinghumanclothing.com/products/being-human-clothing-men-blue-textured-shorts-bhts25009-navy?variant=47060527382766,Slim Fit Tee
+Being Human,T-Shirt,M,42.9,42.9,27.6,20.5,Slim,,https://www.beinghumanclothing.com/products/being-human-clothing-men-blue-textured-shorts-bhts25009-navy?variant=47060527382766,Slim Fit Tee
+Being Human,T-Shirt,L,46.1,46.1,28.1,22.1,Slim,,https://www.beinghumanclothing.com/products/being-human-clothing-men-blue-textured-shorts-bhts25009-navy?variant=47060527382766,Slim Fit Tee
+Being Human,T-Shirt,XL,49.2,49.2,28.7,23.6,Slim,,https://www.beinghumanclothing.com/products/being-human-clothing-men-blue-textured-shorts-bhts25009-navy?variant=47060527382766,Slim Fit Tee
+Being Human,T-Shirt,2XL,52.4,52.4,29.3,25.2,Slim,,https://www.beinghumanclothing.com/products/being-human-clothing-men-blue-textured-shorts-bhts25009-navy?variant=47060527382766,Slim Fit Tee
+Being Human,T-Shirt,3XL,54.7,54.7,30.1,26.4,Slim,,https://www.beinghumanclothing.com/products/being-human-clothing-men-blue-textured-shorts-bhts25009-navy?variant=47060527382766,Slim Fit Tee
+Being Human,T-Shirt,4XL,57.1,57.1,30.9,27.6,Slim,,https://www.beinghumanclothing.com/products/being-human-clothing-men-blue-textured-shorts-bhts25009-navy?variant=47060527382766,Slim Fit Tee
+Being Human,T-Shirt,5XL,59.5,59.5,31.9,28.7,Slim,,https://www.beinghumanclothing.com/products/being-human-clothing-men-blue-textured-shorts-bhts25009-navy?variant=47060527382766,Slim Fit Tee
+Bewakoof,T-Shirt,S,42,42,29,,Oversized,Garment,,https://www.bewakoof.com/p/black-half-sleeve-relaxed-fit-t-shirt?bottomsheet=sizechart
+Bewakoof,T-Shirt,M,44,44,29.75,,Oversized,Garment,,https://www.bewakoof.com/p/black-half-sleeve-relaxed-fit-t-shirt?bottomsheet=sizechart
+Bewakoof,T-Shirt,L,46,46,30.5,,Oversized,Garment,,https://www.bewakoof.com/p/black-half-sleeve-relaxed-fit-t-shirt?bottomsheet=sizechart
+Bewakoof,T-Shirt,XL,48,48,31.25,,Oversized,Garment,,https://www.bewakoof.com/p/black-half-sleeve-relaxed-fit-t-shirt?bottomsheet=sizechart
+Bewakoof,T-Shirt,2XL,50,50,32,,Oversized,Garment,,https://www.bewakoof.com/p/black-half-sleeve-relaxed-fit-t-shirt?bottomsheet=sizechart
+Bewakoof,T-Shirt,3XL,52,52,32.75,,Oversized,Garment,,https://www.bewakoof.com/p/black-half-sleeve-relaxed-fit-t-shirt?bottomsheet=sizechart
+Bewakoof,T-Shirt,S,38,38,27.5,,Regular,Garment,,https://www.bewakoof.com/p/mens-green-avengers-dooms-day-typography-tshirt?bottomsheet=sizechart
+Bewakoof,T-Shirt,M,40,40,28,,Regular,Garment,,https://www.bewakoof.com/p/mens-green-avengers-dooms-day-typography-tshirt?bottomsheet=sizechart
+Bewakoof,T-Shirt,L,42,42,28.5,,Regular,Garment,,https://www.bewakoof.com/p/mens-green-avengers-dooms-day-typography-tshirt?bottomsheet=sizechart
+Bewakoof,T-Shirt,XL,44,44,29,,Regular,Garment,,https://www.bewakoof.com/p/mens-green-avengers-dooms-day-typography-tshirt?bottomsheet=sizechart
+Bewakoof,T-Shirt,2XL,46,46,29.5,,Regular,Garment,,https://www.bewakoof.com/p/mens-green-avengers-dooms-day-typography-tshirt?bottomsheet=sizechart
+Bewakoof,T-Shirt,3XL,48,48,30,,Regular,Garment,,https://www.bewakoof.com/p/mens-green-avengers-dooms-day-typography-tshirt?bottomsheet=sizechart
+Bonkers Corner,T-Shirt,XXS,41,41,27,,Oversized Fit,Garment,https://www.bonkerscorner.com/collections/oversized-t-shirt-men/products/mafia-vibe-oversized-t-shirt,Mafia Vibe Oversized Tee
+Bonkers Corner,T-Shirt,XS,42,42,27.5,,Oversized Fit,Garment,https://www.bonkerscorner.com/collections/oversized-t-shirt-men/products/mafia-vibe-oversized-t-shirt,Mafia Vibe Oversized Tee
+Bonkers Corner,T-Shirt,S,44,44,28,,Oversized Fit,Garment,https://www.bonkerscorner.com/collections/oversized-t-shirt-men/products/mafia-vibe-oversized-t-shirt,Mafia Vibe Oversized Tee
+Bonkers Corner,T-Shirt,M,46,46,29,,Oversized Fit,Garment,https://www.bonkerscorner.com/collections/oversized-t-shirt-men/products/mafia-vibe-oversized-t-shirt,Mafia Vibe Oversized Tee
+Bonkers Corner,T-Shirt,L,48,48,30,,Oversized Fit,Garment,https://www.bonkerscorner.com/collections/oversized-t-shirt-men/products/mafia-vibe-oversized-t-shirt,Mafia Vibe Oversized Tee
+Bonkers Corner,T-Shirt,XL,51,51,30.5,,Oversized Fit,Garment,https://www.bonkerscorner.com/collections/oversized-t-shirt-men/products/mafia-vibe-oversized-t-shirt,Mafia Vibe Oversized Tee
+Bonkers Corner,T-Shirt,XXL,53,53,31,,Oversized Fit,Garment,https://www.bonkerscorner.com/collections/oversized-t-shirt-men/products/mafia-vibe-oversized-t-shirt,Mafia Vibe Oversized Tee
+Bonkers Corner,T-Shirt,XS,36,36,25,,Regular Fit,Garment,https://www.bonkerscorner.com/products/navy-blue-regular-fit-t-shirt,Navy Blue Regular Fit Tee
+Bonkers Corner,T-Shirt,S,38,38,26,,Regular Fit,Garment,https://www.bonkerscorner.com/products/navy-blue-regular-fit-t-shirt,Navy Blue Regular Fit Tee
+Bonkers Corner,T-Shirt,M,40,40,27,,Regular Fit,Garment,https://www.bonkerscorner.com/products/navy-blue-regular-fit-t-shirt,Navy Blue Regular Fit Tee
+Bonkers Corner,T-Shirt,L,42,42,28,,Regular Fit,Garment,https://www.bonkerscorner.com/products/navy-blue-regular-fit-t-shirt,Navy Blue Regular Fit Tee
+Bonkers Corner,T-Shirt,XL,44,44,29,,Regular Fit,Garment,https://www.bonkerscorner.com/products/navy-blue-regular-fit-t-shirt,Navy Blue Regular Fit Tee
+Bonkers Corner,T-Shirt,XXL,46,46,30,,Regular Fit,Garment,https://www.bonkerscorner.com/products/navy-blue-regular-fit-t-shirt,Navy Blue Regular Fit Tee
+CAHOOT,T-Shirt,S,38,38,27,17.5,Oversized,Garment,https://www.myntra.com/tshirts/cahoot/cahoot-men-graphic-printed-round-neck-cotton-oversized-t-shirt/35699520/buy,Oversized Graphic Tee
+CAHOOT,T-Shirt,M,40,40,27,18,Oversized,Garment,https://www.myntra.com/tshirts/cahoot/cahoot-men-graphic-printed-round-neck-cotton-oversized-t-shirt/35699520/buy,Oversized Graphic Tee
+CAHOOT,T-Shirt,L,42,42,27,18.5,Oversized,Garment,https://www.myntra.com/tshirts/cahoot/cahoot-men-graphic-printed-round-neck-cotton-oversized-t-shirt/35699520/buy,Oversized Graphic Tee
+CAHOOT,T-Shirt,XL,44,44,27,19,Oversized,Garment,https://www.myntra.com/tshirts/cahoot/cahoot-men-graphic-printed-round-neck-cotton-oversized-t-shirt/35699520/buy,Oversized Graphic Tee
+CAHOOT,T-Shirt,S,38,38,27,17.5,Slim,Garment,https://www.myntra.com/tshirts/cahoot/cahoot-men-polo-collar-slim-fit-t-shirt/41286831/buy,Slim Fit Polo Tee
+CAHOOT,T-Shirt,M,40,40,27.5,18,Slim,Garment,https://www.myntra.com/tshirts/cahoot/cahoot-men-polo-collar-slim-fit-t-shirt/41286831/buy,Slim Fit Polo Tee
+CAHOOT,T-Shirt,L,42,42,28,18.5,Slim,Garment,https://www.myntra.com/tshirts/cahoot/cahoot-men-polo-collar-slim-fit-t-shirt/41286831/buy,Slim Fit Polo Tee
+CAHOOT,T-Shirt,XL,44,44,28.5,19,Slim,Garment,https://www.myntra.com/tshirts/cahoot/cahoot-men-polo-collar-slim-fit-t-shirt/41286831/buy,Slim Fit Polo Tee
+CAHOOT,T-Shirt,S,38,38,27,17.5,Relaxed,Garment,https://www.myntra.com/tshirts/cahoot/cahoot-polo-collar-pockets-cotton-t-shirt/33653906/buy,Relaxed Fit Polo Tee
+CAHOOT,T-Shirt,M,40,40,28,18,Relaxed,Garment,https://www.myntra.com/tshirts/cahoot/cahoot-polo-collar-pockets-cotton-t-shirt/33653906/buy,Relaxed Fit Polo Tee
+CAHOOT,T-Shirt,L,42,42,29,18.5,Relaxed,Garment,https://www.myntra.com/tshirts/cahoot/cahoot-polo-collar-pockets-cotton-t-shirt/33653906/buy,Relaxed Fit Polo Tee
+CAHOOT,T-Shirt,XL,44,44,30,19,Relaxed,Garment,https://www.myntra.com/tshirts/cahoot/cahoot-polo-collar-pockets-cotton-t-shirt/33653906/buy,Relaxed Fit Polo Tee
+CAHOOT,T-Shirt,S,38,38,27,17.5,Regular,Garment,https://www.myntra.com/tshirts/cahoot/cahoot-men-solid-polo-collar-cotton-t-shirt/32193183/buy,Regular Fit Polo Tee
+CAHOOT,T-Shirt,M,40,40,28,18,Regular,Garment,https://www.myntra.com/tshirts/cahoot/cahoot-men-solid-polo-collar-cotton-t-shirt/32193183/buy,Regular Fit Polo Tee
+CAHOOT,T-Shirt,L,42,42,29,18.5,Regular,Garment,https://www.myntra.com/tshirts/cahoot/cahoot-men-solid-polo-collar-cotton-t-shirt/32193183/buy,Regular Fit Polo Tee
+CAHOOT,T-Shirt,XL,44,44,30,19,Regular,Garment,https://www.myntra.com/tshirts/cahoot/cahoot-men-solid-polo-collar-cotton-t-shirt/32193183/buy,Regular Fit Polo Tee
+Crazymonk,T-Shirt,S,38,38,26,16.25,Regular,Garment,https://crazymonk.in/products/cm-royal-gallop-navy-rts,Royal Gallop Regular Tee
+Crazymonk,T-Shirt,M,40,40,27,16.75,Regular,Garment,https://crazymonk.in/products/cm-royal-gallop-navy-rts,Royal Gallop Regular Tee
+Crazymonk,T-Shirt,L,42,42,28,17.25,Regular,Garment,https://crazymonk.in/products/cm-royal-gallop-navy-rts,Royal Gallop Regular Tee
+Crazymonk,T-Shirt,XL,44,44,29,17.75,Regular,Garment,https://crazymonk.in/products/cm-royal-gallop-navy-rts,Royal Gallop Regular Tee
+Crazymonk,T-Shirt,2XL,46,46,30,18.5,Regular,Garment,https://crazymonk.in/products/cm-royal-gallop-navy-rts,Royal Gallop Regular Tee
+Crazymonk,T-Shirt,S,42,42,27.5,,Oversized,Garment,https://crazymonk.in/products/cm-torque-legends-multi-ots,Torque Legends Oversized Tee
+Crazymonk,T-Shirt,M,44,44,28,,Oversized,Garment,https://crazymonk.in/products/cm-torque-legends-multi-ots,Torque Legends Oversized Tee
+Crazymonk,T-Shirt,L,46,46,29,,Oversized,Garment,https://crazymonk.in/products/cm-torque-legends-multi-ots,Torque Legends Oversized Tee
+Crazymonk,T-Shirt,XL,48,48,30,,Oversized,Garment,https://crazymonk.in/products/cm-torque-legends-multi-ots,Torque Legends Oversized Tee
+Crazymonk,T-Shirt,2XL,50,50,30.5,,Oversized,Garment,https://crazymonk.in/products/cm-torque-legends-multi-ots,Torque Legends Oversized Tee
+Crazymonk,T-Shirt,3XL,52,52,31,,Oversized,Garment,https://crazymonk.in/products/cm-torque-legends-multi-ots,Torque Legends Oversized Tee
+Crimsoune Club,T-Shirt,S,38,38,25,16,Slim,Garment,https://www.crimsouneclub.com/collections/men-t-shirts/products/beige-printed-t-shirt-tsh4035-1,Beige Printed Tee
+Crimsoune Club,T-Shirt,M,39,39,27,17,Slim,Garment,https://www.crimsouneclub.com/collections/men-t-shirts/products/beige-printed-t-shirt-tsh4035-1,Beige Printed Tee
+Crimsoune Club,T-Shirt,L,40,40,28,18,Slim,Garment,https://www.crimsouneclub.com/collections/men-t-shirts/products/beige-printed-t-shirt-tsh4035-1,Beige Printed Tee
+Crimsoune Club,T-Shirt,XL,42,42,28.5,19,Slim,Garment,https://www.crimsouneclub.com/collections/men-t-shirts/products/beige-printed-t-shirt-tsh4035-1,Beige Printed Tee
+Crimsoune Club,T-Shirt,2XL,44,44,30,20,Slim,Garment,https://www.crimsouneclub.com/collections/men-t-shirts/products/beige-printed-t-shirt-tsh4035-1,Beige Printed Tee
+Crimsoune Club,T-Shirt,3XL,46,46,31,21,Slim,Garment,https://www.crimsouneclub.com/collections/men-t-shirts/products/beige-printed-t-shirt-tsh4035-1,Beige Printed Tee
+Crimsoune Club,T-Shirt,S,38,38,25,16,Regular,Garment,https://www.crimsouneclub.com/collections/men-t-shirts/products/purple-floral-print-polo-neck-t-shirt-tsh3897-2,Purple Floral Polo Tee
+Crimsoune Club,T-Shirt,M,39,39,27,17,Regular,Garment,https://www.crimsouneclub.com/collections/men-t-shirts/products/purple-floral-print-polo-neck-t-shirt-tsh3897-2,Purple Floral Polo Tee
+Crimsoune Club,T-Shirt,L,40,40,28,18,Regular,Garment,https://www.crimsouneclub.com/collections/men-t-shirts/products/purple-floral-print-polo-neck-t-shirt-tsh3897-2,Purple Floral Polo Tee
+Crimsoune Club,T-Shirt,XL,42,42,28.5,19,Regular,Garment,https://www.crimsouneclub.com/collections/men-t-shirts/products/purple-floral-print-polo-neck-t-shirt-tsh3897-2,Purple Floral Polo Tee
+Crimsoune Club,T-Shirt,2XL,44,44,30,20,Regular,Garment,https://www.crimsouneclub.com/collections/men-t-shirts/products/purple-floral-print-polo-neck-t-shirt-tsh3897-2,Purple Floral Polo Tee
+Crimsoune Club,T-Shirt,3XL,46,46,31,21,Regular,Garment,https://www.crimsouneclub.com/collections/men-t-shirts/products/purple-floral-print-polo-neck-t-shirt-tsh3897-2,Purple Floral Polo Tee
+Crocodile,T-Shirt,S,38,38,27,16,Comfort,Garment,https://crocodile.in/collections/t-shirts/products/heavy-luxe-solid-tee-in-rust,Heavy Luxe Solid Tee
+Crocodile,T-Shirt,M,40,40,27,17,Comfort,Garment,https://crocodile.in/collections/t-shirts/products/heavy-luxe-solid-tee-in-rust,Heavy Luxe Solid Tee
+Crocodile,T-Shirt,L,42,42,28,18,Comfort,Garment,https://crocodile.in/collections/t-shirts/products/heavy-luxe-solid-tee-in-rust,Heavy Luxe Solid Tee
+Crocodile,T-Shirt,XL,44,44,29,19,Comfort,Garment,https://crocodile.in/collections/t-shirts/products/heavy-luxe-solid-tee-in-rust,Heavy Luxe Solid Tee
+Crocodile,T-Shirt,2XL,46,46,30,20,Comfort,Garment,https://crocodile.in/collections/t-shirts/products/heavy-luxe-solid-tee-in-rust,Heavy Luxe Solid Tee
+Crocodile,T-Shirt,3XL,48,48,30,21,Comfort,Garment,https://crocodile.in/collections/t-shirts/products/heavy-luxe-solid-tee-in-rust,Heavy Luxe Solid Tee
+Crocodile,T-Shirt,S,41,41,28,19,Oversized,Garment,https://crocodile.in/collections/t-shirts/products/varsity-fade-jersey-tee-in-navy,Varsity Fade Jersey Tee
+Crocodile,T-Shirt,M,43,43,29,20,Oversized,Garment,https://crocodile.in/collections/t-shirts/products/varsity-fade-jersey-tee-in-navy,Varsity Fade Jersey Tee
+Crocodile,T-Shirt,L,45,45,29,21,Oversized,Garment,https://crocodile.in/collections/t-shirts/products/varsity-fade-jersey-tee-in-navy,Varsity Fade Jersey Tee
+Crocodile,T-Shirt,XL,47,47,29,21,Oversized,Garment,https://crocodile.in/collections/t-shirts/products/varsity-fade-jersey-tee-in-navy,Varsity Fade Jersey Tee
+Crocodile,T-Shirt,2XL,49,49,30,21,Oversized,Garment,https://crocodile.in/collections/t-shirts/products/varsity-fade-jersey-tee-in-navy,Varsity Fade Jersey Tee
+Cult,T-Shirt,S,36,37,27,,Regular,Garment,,https://cultstore.com/products/men-s-teal-high-energy-performance-polo-t-shirt
+Cult,T-Shirt,M,38,39,27.5,,Regular,Garment,,https://cultstore.com/products/men-s-teal-high-energy-performance-polo-t-shirt
+Cult,T-Shirt,L,40,41,28,,Regular,Garment,,https://cultstore.com/products/men-s-teal-high-energy-performance-polo-t-shirt
+Cult,T-Shirt,XL,42,43,28.5,,Regular,Garment,,https://cultstore.com/products/men-s-teal-high-energy-performance-polo-t-shirt
+Cult,T-Shirt,2XL,44,45,29,,Regular,Garment,,https://cultstore.com/products/men-s-teal-high-energy-performance-polo-t-shirt
+Cult,T-Shirt,3XL,46,47,29.5,,Regular,Garment,,https://cultstore.com/products/men-s-teal-high-energy-performance-polo-t-shirt
+Damensch,T-Shirt,S,36,38,27.5,16.7,Regular,Body,,https://www.damensch.com/p/breeeze-solid-t-shirt-sleek-grey
+Damensch,T-Shirt,M,38,40,28,17.2,Regular,Body,,https://www.damensch.com/p/breeeze-solid-t-shirt-sleek-grey
+Damensch,T-Shirt,L,40,42,28.5,17.7,Regular,Body,,https://www.damensch.com/p/breeeze-solid-t-shirt-sleek-grey
+Damensch,T-Shirt,XL,42,44,29,18.2,Regular,Body,,https://www.damensch.com/p/breeeze-solid-t-shirt-sleek-grey
+Damensch,T-Shirt,2XL,44,46,29.5,18.7,Regular,Body,,https://www.damensch.com/p/breeeze-solid-t-shirt-sleek-grey
+Flying Machine,T-Shirt,XS,38,38,27.5,15.5,Slim,Garment,https://flyingmachine.nnnow.com/flying-machine-graphic-print-cotton-t-shirt-HKKX0YHC5XV,Graphic Print Glow In The Dark Tee
+Flying Machine,T-Shirt,S,39,39,28,16.25,Slim,Garment,https://flyingmachine.nnnow.com/flying-machine-graphic-print-cotton-t-shirt-HKKX0YHC5XV,Graphic Print Glow In The Dark Tee
+Flying Machine,T-Shirt,M,41,41,28.5,17,Slim,Garment,https://flyingmachine.nnnow.com/flying-machine-graphic-print-cotton-t-shirt-HKKX0YHC5XV,Graphic Print Glow In The Dark Tee
+Flying Machine,T-Shirt,L,43,43,29,17.75,Slim,Garment,https://flyingmachine.nnnow.com/flying-machine-graphic-print-cotton-t-shirt-HKKX0YHC5XV,Graphic Print Glow In The Dark Tee
+Flying Machine,T-Shirt,XL,46,46,29.5,18.875,Slim,Garment,https://flyingmachine.nnnow.com/flying-machine-graphic-print-cotton-t-shirt-HKKX0YHC5XV,Graphic Print Glow In The Dark Tee
+Flying Machine,T-Shirt,2XL,48,48,30,19.625,Slim,Garment,https://flyingmachine.nnnow.com/flying-machine-graphic-print-cotton-t-shirt-HKKX0YHC5XV,Graphic Print Glow In The Dark Tee
+Flying Machine,T-Shirt,3XL,50,50,30.5,20.375,Slim,Garment,https://flyingmachine.nnnow.com/flying-machine-graphic-print-cotton-t-shirt-HKKX0YHC5XV,Graphic Print Glow In The Dark Tee
+Flying Machine,T-Shirt,XS,38,38,27.5,15.5,Regular,Garment,,Crew Neck Graphic Printed Tee
+Flying Machine,T-Shirt,S,39,39,28,16.25,Regular,Garment,,Crew Neck Graphic Printed Tee
+Flying Machine,T-Shirt,M,41,41,28.5,17,Regular,Garment,,Crew Neck Graphic Printed Tee
+Flying Machine,T-Shirt,L,43,43,29,17.75,Regular,Garment,,Crew Neck Graphic Printed Tee
+Flying Machine,T-Shirt,XL,46,46,29.5,18.875,Regular,Garment,,Crew Neck Graphic Printed Tee
+Flying Machine,T-Shirt,2XL,48,48,30,19.625,Regular,Garment,,Crew Neck Graphic Printed Tee
+Flying Machine,T-Shirt,3XL,50,50,30.5,20.375,Regular,Garment,,Crew Neck Graphic Printed Tee
+Flying Machine,T-Shirt,XS,21.75,21.75,28,19,Oversized,Garment,https://flyingmachine.nnnow.com/flying-machine-oversized-fit-printed-t-shirt-X35EK0CZHBB,Oversized Fit Graphic Printed Tee
+Flying Machine,T-Shirt,S,22.75,22.75,28.5,20,Oversized,Garment,https://flyingmachine.nnnow.com/flying-machine-oversized-fit-printed-t-shirt-X35EK0CZHBB,Oversized Fit Graphic Printed Tee
+Flying Machine,T-Shirt,M,23.75,23.75,29,21,Oversized,Garment,https://flyingmachine.nnnow.com/flying-machine-oversized-fit-printed-t-shirt-X35EK0CZHBB,Oversized Fit Graphic Printed Tee
+Flying Machine,T-Shirt,L,24.75,24.75,29.5,22,Oversized,Garment,https://flyingmachine.nnnow.com/flying-machine-oversized-fit-printed-t-shirt-X35EK0CZHBB,Oversized Fit Graphic Printed Tee
+Flying Machine,T-Shirt,XL,25.75,25.75,30,23,Oversized,Garment,https://flyingmachine.nnnow.com/flying-machine-oversized-fit-printed-t-shirt-X35EK0CZHBB,Oversized Fit Graphic Printed Tee
+Flying Machine,T-Shirt,XS,20.5,20.5,27.5,16.25,Relaxed,Garment,https://flyingmachine.nnnow.com/flying-machine-vertical-striped-digitopia-t-shirt-JMMMKXSSU1S,Vertical Striped Digitopia Tee
+Flying Machine,T-Shirt,S,21,21,28,17,Relaxed,Garment,https://flyingmachine.nnnow.com/flying-machine-vertical-striped-digitopia-t-shirt-JMMMKXSSU1S,Vertical Striped Digitopia Tee
+Flying Machine,T-Shirt,M,22,22,28.5,17.75,Relaxed,Garment,https://flyingmachine.nnnow.com/flying-machine-vertical-striped-digitopia-t-shirt-JMMMKXSSU1S,Vertical Striped Digitopia Tee
+Flying Machine,T-Shirt,L,23,23,29,18.5,Relaxed,Garment,https://flyingmachine.nnnow.com/flying-machine-vertical-striped-digitopia-t-shirt-JMMMKXSSU1S,Vertical Striped Digitopia Tee
+Flying Machine,T-Shirt,XL,24.5,24.5,29.5,19.8,Relaxed,Garment,https://flyingmachine.nnnow.com/flying-machine-vertical-striped-digitopia-t-shirt-JMMMKXSSU1S,Vertical Striped Digitopia Tee
+Flying Machine,T-Shirt,2XL,25.5,25.5,30,20.8,Relaxed,Garment,https://flyingmachine.nnnow.com/flying-machine-vertical-striped-digitopia-t-shirt-JMMMKXSSU1S,Vertical Striped Digitopia Tee
+Flying Machine,T-Shirt,3XL,26.5,26.5,30.5,21.8,Relaxed,Garment,https://flyingmachine.nnnow.com/flying-machine-vertical-striped-digitopia-t-shirt-JMMMKXSSU1S,Vertical Striped Digitopia Tee
+HIGHLANDER,T-Shirt,S,41,41,27.5,17.3,Regular,Garment,https://www.myntra.com/tshirts/highlander/highlander-men-polo-collar-t-shirt/33005681/buy,Men Polo Collar T-shirt
+HIGHLANDER,T-Shirt,M,43,43,28,18,Regular,Garment,https://www.myntra.com/tshirts/highlander/highlander-men-polo-collar-t-shirt/33005681/buy,Men Polo Collar T-shirt
+HIGHLANDER,T-Shirt,L,45,45,28.5,18.8,Regular,Garment,https://www.myntra.com/tshirts/highlander/highlander-men-polo-collar-t-shirt/33005681/buy,Men Polo Collar T-shirt
+HIGHLANDER,T-Shirt,XL,47,47,29,19.5,Regular,Garment,https://www.myntra.com/tshirts/highlander/highlander-men-polo-collar-t-shirt/33005681/buy,Men Polo Collar T-shirt
+HIGHLANDER,T-Shirt,XS,43,43,28.5,20.5,Oversized,Garment,https://www.myntra.com/tshirts/highlander/highlander-solid-drop-shoulder-sleeves-cotton-oversized-t-shirt/33611054/buy,Solid Drop-Shoulder Oversized Tee
+HIGHLANDER,T-Shirt,S,45,45,28.5,21.5,Oversized,Garment,https://www.myntra.com/tshirts/highlander/highlander-solid-drop-shoulder-sleeves-cotton-oversized-t-shirt/33611054/buy,Solid Drop-Shoulder Oversized Tee
+HIGHLANDER,T-Shirt,M,47,47,28.5,22.5,Oversized,Garment,https://www.myntra.com/tshirts/highlander/highlander-solid-drop-shoulder-sleeves-cotton-oversized-t-shirt/33611054/buy,Solid Drop-Shoulder Oversized Tee
+HIGHLANDER,T-Shirt,L,49,49,28.5,23.5,Oversized,Garment,https://www.myntra.com/tshirts/highlander/highlander-solid-drop-shoulder-sleeves-cotton-oversized-t-shirt/33611054/buy,Solid Drop-Shoulder Oversized Tee
+HIGHLANDER,T-Shirt,XL,51,51,28.5,24.5,Oversized,Garment,https://www.myntra.com/tshirts/highlander/highlander-solid-drop-shoulder-sleeves-cotton-oversized-t-shirt/33611054/buy,Solid Drop-Shoulder Oversized Tee
+HIGHLANDER,T-Shirt,S,40.5,40.5,27.5,17.3,Relaxed,Garment,https://www.myntra.com/tshirts/highlander/highlander-men-relaxed-fit-half-sleeve-half-placket-polo-collar-t-shirt/29859154/buy,Relaxed Fit Half Placket Polo Tee
+HIGHLANDER,T-Shirt,M,42.5,42.5,28,18,Relaxed,Garment,https://www.myntra.com/tshirts/highlander/highlander-men-relaxed-fit-half-sleeve-half-placket-polo-collar-t-shirt/29859154/buy,Relaxed Fit Half Placket Polo Tee
+HIGHLANDER,T-Shirt,L,44.5,44.5,28.5,18.8,Relaxed,Garment,https://www.myntra.com/tshirts/highlander/highlander-men-relaxed-fit-half-sleeve-half-placket-polo-collar-t-shirt/29859154/buy,Relaxed Fit Half Placket Polo Tee
+HIGHLANDER,T-Shirt,XL,46.5,46.5,29,19.5,Relaxed,Garment,https://www.myntra.com/tshirts/highlander/highlander-men-relaxed-fit-half-sleeve-half-placket-polo-collar-t-shirt/29859154/buy,Relaxed Fit Half Placket Polo Tee
+HIGHLANDER,T-Shirt,S,38,38,26.8,16.3,Slim,Garment,https://www.myntra.com/tshirts/highlander/highlander-horizontal-striped-polo-collar-t-shirt/23258280/buy,Horizontal Striped Polo Collar Tee
+HIGHLANDER,T-Shirt,M,40,40,27.5,17,Slim,Garment,https://www.myntra.com/tshirts/highlander/highlander-horizontal-striped-polo-collar-t-shirt/23258280/buy,Horizontal Striped Polo Collar Tee
+HIGHLANDER,T-Shirt,L,42,42,28.5,17.8,Slim,Garment,https://www.myntra.com/tshirts/highlander/highlander-horizontal-striped-polo-collar-t-shirt/23258280/buy,Horizontal Striped Polo Collar Tee
+HIGHLANDER,T-Shirt,XL,44,44,29.5,18.5,Slim,Garment,https://www.myntra.com/tshirts/highlander/highlander-horizontal-striped-polo-collar-t-shirt/23258280/buy,Horizontal Striped Polo Collar Tee
+HRX,T-Shirt,S,20.5,20.5,28.5,20,Oversized,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-brand-logo-printed-pure-cotton-oversized-t-shirt/40678610/buy,Brand Logo Pure Cotton Oversized Tee
+HRX,T-Shirt,M,21.5,21.5,29,21,Oversized,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-brand-logo-printed-pure-cotton-oversized-t-shirt/40678610/buy,Brand Logo Pure Cotton Oversized Tee
+HRX,T-Shirt,L,22.5,22.5,29.5,22,Oversized,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-brand-logo-printed-pure-cotton-oversized-t-shirt/40678610/buy,Brand Logo Pure Cotton Oversized Tee
+HRX,T-Shirt,XL,23.5,23.5,30,23,Oversized,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-brand-logo-printed-pure-cotton-oversized-t-shirt/40678610/buy,Brand Logo Pure Cotton Oversized Tee
+HRX,T-Shirt,2XL,24.5,24.5,30.5,24,Oversized,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-brand-logo-printed-pure-cotton-oversized-t-shirt/40678610/buy,Brand Logo Pure Cotton Oversized Tee
+HRX,T-Shirt,M,42,42,28.5,17,Regular,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-men-brand-logo-t-shirt/48850842/buy,Men Brand Logo Tee
+HRX,T-Shirt,L,44,44,29,17.5,Regular,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-men-brand-logo-t-shirt/48850842/buy,Men Brand Logo Tee
+HRX,T-Shirt,XL,46,46,29.5,18,Regular,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-men-brand-logo-t-shirt/48850842/buy,Men Brand Logo Tee
+HRX,T-Shirt,2XL,48,48,30,18.5,Regular,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-men-brand-logo-t-shirt/48850842/buy,Men Brand Logo Tee
+HRX,T-Shirt,S,42,42,28.5,18.8,Relaxed,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-drop-shoulder-sleeves-relaxed-fit-training-t-shirt/32045390/buy,Drop-Shoulder Relaxed Fit Training Tee
+HRX,T-Shirt,M,44,44,29,19.5,Relaxed,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-drop-shoulder-sleeves-relaxed-fit-training-t-shirt/32045390/buy,Drop-Shoulder Relaxed Fit Training Tee
+HRX,T-Shirt,L,46.5,46.5,29.5,20.3,Relaxed,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-drop-shoulder-sleeves-relaxed-fit-training-t-shirt/32045390/buy,Drop-Shoulder Relaxed Fit Training Tee
+HRX,T-Shirt,XL,49.5,49.5,30,21.3,Relaxed,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-drop-shoulder-sleeves-relaxed-fit-training-t-shirt/32045390/buy,Drop-Shoulder Relaxed Fit Training Tee
+HRX,T-Shirt,2XL,52.5,52.5,30.5,22.3,Relaxed,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-drop-shoulder-sleeves-relaxed-fit-training-t-shirt/32045390/buy,Drop-Shoulder Relaxed Fit Training Tee
+HRX,T-Shirt,S,37,37,27.5,16,Slim,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-men-polo-collar-slim-fit-t-shirt-with-reflective-detail/26121828/buy,Men Polo Collar Slim Fit Tee
+HRX,T-Shirt,M,39,39,28,16.5,Slim,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-men-polo-collar-slim-fit-t-shirt-with-reflective-detail/26121828/buy,Men Polo Collar Slim Fit Tee
+HRX,T-Shirt,L,41,41,28.5,17.5,Slim,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-men-polo-collar-slim-fit-t-shirt-with-reflective-detail/26121828/buy,Men Polo Collar Slim Fit Tee
+HRX,T-Shirt,XL,43.5,43.5,29,18.5,Slim,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-men-polo-collar-slim-fit-t-shirt-with-reflective-detail/26121828/buy,Men Polo Collar Slim Fit Tee
+HRX,T-Shirt,2XL,46.5,46.5,29.5,19.5,Slim,Garment,https://www.myntra.com/tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-men-polo-collar-slim-fit-t-shirt-with-reflective-detail/26121828/buy,Men Polo Collar Slim Fit Tee
+Indian Terrain,T-Shirt,S,39.5,39.5,27,16.38,Regular,Garment,,
+Indian Terrain,T-Shirt,M,41.5,41.5,28,17.13,Regular,Garment,,
+Indian Terrain,T-Shirt,L,43.5,43.5,29,17.88,Regular,Garment,,
+Indian Terrain,T-Shirt,XL,46.5,46.5,29.75,18.88,Regular,Garment,,
+Indian Terrain,T-Shirt,2XL,50,50,30.5,19.63,Regular,Garment,,
+Indian Terrain,T-Shirt,3XL,53.5,53.5,31.25,20.38,Regular,Garment,,
+Indian Terrain,T-Shirt,4XL,57,57,32,21.13,Regular,Garment,,
+Indian Terrain,T-Shirt,5XL,60.5,60.5,32.75,21.88,Regular,Garment,,
+Indian Terrain,T-Shirt,6XL,64,64,33.5,22.63,Regular,Garment,,
+Indian Terrain,T-Shirt,S,39.5,39.5,27,16.4,Relaxed,Garment,,
+Indian Terrain,T-Shirt,M,41.5,41.5,28,17.15,Relaxed,Garment,,
+Indian Terrain,T-Shirt,L,43.46,43.46,29,17.9,Relaxed,Garment,,
+Indian Terrain,T-Shirt,XL,46.5,46.5,29.75,18.9,Relaxed,Garment,,
+Indian Terrain,T-Shirt,2XL,49.96,49.96,30.5,19.65,Relaxed,Garment,,
+Indian Terrain,T-Shirt,3XL,53.46,53.46,31.25,20.4,Relaxed,Garment,,
+Indian Terrain,T-Shirt,4XL,56.96,56.96,32,21.15,Relaxed,Garment,,
+Indian Terrain,T-Shirt,5XL,60.46,60.46,32.75,21.9,Relaxed,Garment,,
+Indian Terrain,T-Shirt,6XL,63.96,63.96,33.5,22.65,Relaxed,Garment,,
+Jockey,T-Shirt,S,31,33,,,Oversized,Body,https://www.jockey.in/products/super-combed-cotton-rich-graphic-printed-oversized-t-shirt-china-blue-mz01,Super Combed Oversized Tee (MZ01)
+Jockey,T-Shirt,M,35,37,,,Oversized,Body,https://www.jockey.in/products/super-combed-cotton-rich-graphic-printed-oversized-t-shirt-china-blue-mz01,Super Combed Oversized Tee (MZ01)
+Jockey,T-Shirt,L,39,41,,,Oversized,Body,https://www.jockey.in/products/super-combed-cotton-rich-graphic-printed-oversized-t-shirt-china-blue-mz01,Super Combed Oversized Tee (MZ01)
+Jockey,T-Shirt,XL,43,45,,,Oversized,Body,https://www.jockey.in/products/super-combed-cotton-rich-graphic-printed-oversized-t-shirt-china-blue-mz01,Super Combed Oversized Tee (MZ01)
+Jockey,T-Shirt,2XL,47,49,,,Oversized,Body,https://www.jockey.in/products/super-combed-cotton-rich-graphic-printed-oversized-t-shirt-china-blue-mz01,Super Combed Oversized Tee (MZ01)
+Jockey,T-Shirt,S,31,33,,,Relaxed,Body,https://www.jockey.in/products/super-combed-cotton-rich-relaxed-fit-graphic-printed-t-shirt-shanghai-red-um81,Super Combed Relaxed Fit Tee (UM81)
+Jockey,T-Shirt,M,35,37,,,Relaxed,Body,https://www.jockey.in/products/super-combed-cotton-rich-relaxed-fit-graphic-printed-t-shirt-shanghai-red-um81,Super Combed Relaxed Fit Tee (UM81)
+Jockey,T-Shirt,L,39,41,,,Relaxed,Body,https://www.jockey.in/products/super-combed-cotton-rich-relaxed-fit-graphic-printed-t-shirt-shanghai-red-um81,Super Combed Relaxed Fit Tee (UM81)
+Jockey,T-Shirt,XL,43,45,,,Relaxed,Body,https://www.jockey.in/products/super-combed-cotton-rich-relaxed-fit-graphic-printed-t-shirt-shanghai-red-um81,Super Combed Relaxed Fit Tee (UM81)
+Jockey,T-Shirt,2XL,47,49,,,Relaxed,Body,https://www.jockey.in/products/super-combed-cotton-rich-relaxed-fit-graphic-printed-t-shirt-shanghai-red-um81,Super Combed Relaxed Fit Tee (UM81)
+Levi's,T-Shirt,XXS,36.5,36.5,27.5,16.75,Standard,Garment,https://levi.in/collections/men-t-shirt-polo/products/levis-france-mens-ringer-tee-006gw0002?variant=51681569177890,Levi's® France Men's Ringer Tee
+Levi's,T-Shirt,XS,39,39,28.25,17.5,Standard,Garment,https://levi.in/collections/men-t-shirt-polo/products/levis-france-mens-ringer-tee-006gw0002?variant=51681569177890,Levi's® France Men's Ringer Tee
+Levi's,T-Shirt,S,41.5,41.5,29,18.25,Standard,Garment,https://levi.in/collections/men-t-shirt-polo/products/levis-france-mens-ringer-tee-006gw0002?variant=51681569177890,Levi's® France Men's Ringer Tee
+Levi's,T-Shirt,M,44.5,44.5,29.75,19,Standard,Garment,https://levi.in/collections/men-t-shirt-polo/products/levis-france-mens-ringer-tee-006gw0002?variant=51681569177890,Levi's® France Men's Ringer Tee
+Levi's,T-Shirt,L,47.5,47.5,30.5,19.75,Standard,Garment,https://levi.in/collections/men-t-shirt-polo/products/levis-france-mens-ringer-tee-006gw0002?variant=51681569177890,Levi's® France Men's Ringer Tee
+Levi's,T-Shirt,XL,50.5,50.5,31.25,20.5,Standard,Garment,https://levi.in/collections/men-t-shirt-polo/products/levis-france-mens-ringer-tee-006gw0002?variant=51681569177890,Levi's® France Men's Ringer Tee
+Levi's,T-Shirt,2XL,54.5,54.5,32,21.25,Standard,Garment,https://levi.in/collections/men-t-shirt-polo/products/levis-france-mens-ringer-tee-006gw0002?variant=51681569177890,Levi's® France Men's Ringer Tee
+Levi's,T-Shirt,3XL,58.5,58.5,32.75,22,Standard,Garment,https://levi.in/collections/men-t-shirt-polo/products/levis-france-mens-ringer-tee-006gw0002?variant=51681569177890,Levi's® France Men's Ringer Tee
+Levi's,T-Shirt,XXS,36,36,25,15.25,Regular,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-regular-fit-t-shirt-a79730466,Men's Solid Regular Fit T-Shirt
+Levi's,T-Shirt,XS,38.5,38.5,26,16.25,Regular,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-regular-fit-t-shirt-a79730466,Men's Solid Regular Fit T-Shirt
+Levi's,T-Shirt,S,41,41,27,17.25,Regular,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-regular-fit-t-shirt-a79730466,Men's Solid Regular Fit T-Shirt
+Levi's,T-Shirt,M,43.5,43.5,28,18.25,Regular,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-regular-fit-t-shirt-a79730466,Men's Solid Regular Fit T-Shirt
+Levi's,T-Shirt,L,46,46,29,19.25,Regular,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-regular-fit-t-shirt-a79730466,Men's Solid Regular Fit T-Shirt
+Levi's,T-Shirt,XL,48.5,48.5,30,20.25,Regular,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-regular-fit-t-shirt-a79730466,Men's Solid Regular Fit T-Shirt
+Levi's,T-Shirt,2XL,51,51,31,21.25,Regular,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-regular-fit-t-shirt-a79730466,Men's Solid Regular Fit T-Shirt
+Levi's,T-Shirt,3XL,53.5,53.5,32,22.25,Regular,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-regular-fit-t-shirt-a79730466,Men's Solid Regular Fit T-Shirt
+Levi's,T-Shirt,4XL,56.5,56.5,32.62,23.5,Regular,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-regular-fit-t-shirt-a79730466,Men's Solid Regular Fit T-Shirt
+Levi's,T-Shirt,5XL,59.5,59.5,33.25,24.75,Regular,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-regular-fit-t-shirt-a79730466,Men's Solid Regular Fit T-Shirt
+Levi's,T-Shirt,XS,36,36,26.5,16,Slim,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-slim-fit-jersey-t-shirt-169601547,Men's Solid Slim Fit Jersey T-Shirt
+Levi's,T-Shirt,S,38.5,38.5,27.25,17,Slim,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-slim-fit-jersey-t-shirt-169601547,Men's Solid Slim Fit Jersey T-Shirt
+Levi's,T-Shirt,M,41,41,28,18,Slim,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-slim-fit-jersey-t-shirt-169601547,Men's Solid Slim Fit Jersey T-Shirt
+Levi's,T-Shirt,L,43.5,43.5,28.75,19,Slim,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-slim-fit-jersey-t-shirt-169601547,Men's Solid Slim Fit Jersey T-Shirt
+Levi's,T-Shirt,XL,46,46,29.5,20,Slim,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-slim-fit-jersey-t-shirt-169601547,Men's Solid Slim Fit Jersey T-Shirt
+Levi's,T-Shirt,2XL,48.5,48.5,30.25,21,Slim,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-slim-fit-jersey-t-shirt-169601547,Men's Solid Slim Fit Jersey T-Shirt
+Levi's,T-Shirt,XS,41,41,26,19,Loose,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-graphic-print-loose-fit-t-shirt-006rh0002,Men's Graphic Print Loose Fit T-Shirt
+Levi's,T-Shirt,S,43.5,43.5,27,20,Loose,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-graphic-print-loose-fit-t-shirt-006rh0002,Men's Graphic Print Loose Fit T-Shirt
+Levi's,T-Shirt,M,46,46,28,21,Loose,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-graphic-print-loose-fit-t-shirt-006rh0002,Men's Graphic Print Loose Fit T-Shirt
+Levi's,T-Shirt,L,48.5,48.5,29,22,Loose,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-graphic-print-loose-fit-t-shirt-006rh0002,Men's Graphic Print Loose Fit T-Shirt
+Levi's,T-Shirt,XL,51,51,30,23,Loose,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-graphic-print-loose-fit-t-shirt-006rh0002,Men's Graphic Print Loose Fit T-Shirt
+Levi's,T-Shirt,2XL,53.5,53.5,31,24,Loose,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-graphic-print-loose-fit-t-shirt-006rh0002,Men's Graphic Print Loose Fit T-Shirt
+Levi's,T-Shirt,XS,41,41,24.5,19,Oversized,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-boxy-fit-jersey-t-shirt-004pw0024,Men's Solid Boxy Fit Jersey T-Shirt
+Levi's,T-Shirt,S,43.5,43.5,25.5,20,Oversized,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-boxy-fit-jersey-t-shirt-004pw0024,Men's Solid Boxy Fit Jersey T-Shirt
+Levi's,T-Shirt,M,46,46,26.5,21,Oversized,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-boxy-fit-jersey-t-shirt-004pw0024,Men's Solid Boxy Fit Jersey T-Shirt
+Levi's,T-Shirt,L,48.5,48.5,27.5,22,Oversized,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-boxy-fit-jersey-t-shirt-004pw0024,Men's Solid Boxy Fit Jersey T-Shirt
+Levi's,T-Shirt,XL,51,51,28.5,23,Oversized,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-boxy-fit-jersey-t-shirt-004pw0024,Men's Solid Boxy Fit Jersey T-Shirt
+Levi's,T-Shirt,2XL,53.5,53.5,29.5,24,Oversized,Garment,https://levi.in/collections/men-t-shirt-polo/products/mens-solid-boxy-fit-jersey-t-shirt-004pw0024,Men's Solid Boxy Fit Jersey T-Shirt
+Louis Philippe,T-Shirt,S,38.19,38.19,26.77,,Slim,Garment,https://louisphilippe.abfrl.in/p/men-pink-solid-round-neck-t-shirt-40615892.html?source=plp,Men Pink Solid Round Neck Tee
+Louis Philippe,T-Shirt,M,40.16,40.16,27.56,,Slim,Garment,https://louisphilippe.abfrl.in/p/men-pink-solid-round-neck-t-shirt-40615892.html?source=plp,Men Pink Solid Round Neck Tee
+Louis Philippe,T-Shirt,L,42.13,42.13,28.74,,Slim,Garment,https://louisphilippe.abfrl.in/p/men-pink-solid-round-neck-t-shirt-40615892.html?source=plp,Men Pink Solid Round Neck Tee
+Louis Philippe,T-Shirt,XL,44.09,44.09,29.53,,Slim,Garment,https://louisphilippe.abfrl.in/p/men-pink-solid-round-neck-t-shirt-40615892.html?source=plp,Men Pink Solid Round Neck Tee
+Louis Philippe,T-Shirt,2XL,46.06,46.06,30.71,,Slim,Garment,https://louisphilippe.abfrl.in/p/men-pink-solid-round-neck-t-shirt-40615892.html?source=plp,Men Pink Solid Round Neck Tee
+Louis Philippe,T-Shirt,3XL,48.03,48.03,31.5,,Slim,Garment,https://louisphilippe.abfrl.in/p/men-pink-solid-round-neck-t-shirt-40615892.html?source=plp,Men Pink Solid Round Neck Tee
+Louis Philippe,T-Shirt,S,43.7,43.7,26.77,,Oversized,Garment,https://louisphilippe.abfrl.in/p/men-black-solid-round-neck-t-shirt-40619759.html?source=plp,Men Black Boxy Fit Crew Neck Tee
+Louis Philippe,T-Shirt,M,45.67,45.67,27.56,,Oversized,Garment,https://louisphilippe.abfrl.in/p/men-black-solid-round-neck-t-shirt-40619759.html?source=plp,Men Black Boxy Fit Crew Neck Tee
+Louis Philippe,T-Shirt,L,47.64,47.64,28.74,,Oversized,Garment,https://louisphilippe.abfrl.in/p/men-black-solid-round-neck-t-shirt-40619759.html?source=plp,Men Black Boxy Fit Crew Neck Tee
+Louis Philippe,T-Shirt,XL,49.61,49.61,29.53,,Oversized,Garment,https://louisphilippe.abfrl.in/p/men-black-solid-round-neck-t-shirt-40619759.html?source=plp,Men Black Boxy Fit Crew Neck Tee
+Louis Philippe,T-Shirt,2XL,51.57,51.57,30.71,,Oversized,Garment,https://louisphilippe.abfrl.in/p/men-black-solid-round-neck-t-shirt-40619759.html?source=plp,Men Black Boxy Fit Crew Neck Tee
+Louis Philippe,T-Shirt,3XL,53.54,53.54,31.5,,Oversized,Garment,https://louisphilippe.abfrl.in/p/men-black-solid-round-neck-t-shirt-40619759.html?source=plp,Men Black Boxy Fit Crew Neck Tee
+Louis Philippe,T-Shirt,XS,38.19,38.19,25.98,16.14,Custom,Garment,https://louisphilippe.abfrl.in/p/men-navy-solid-collar-neck-t-shirt-40588472.html?source=plp,Men Navy Solid Polo Neck Tee
+Louis Philippe,T-Shirt,S,40.16,40.16,26.77,16.93,Custom,Garment,https://louisphilippe.abfrl.in/p/men-navy-solid-collar-neck-t-shirt-40588472.html?source=plp,Men Navy Solid Polo Neck Tee
+Louis Philippe,T-Shirt,M,42.13,42.13,27.56,17.72,Custom,Garment,https://louisphilippe.abfrl.in/p/men-navy-solid-collar-neck-t-shirt-40588472.html?source=plp,Men Navy Solid Polo Neck Tee
+Louis Philippe,T-Shirt,L,44.09,44.09,28.74,18.5,Custom,Garment,https://louisphilippe.abfrl.in/p/men-navy-solid-collar-neck-t-shirt-40588472.html?source=plp,Men Navy Solid Polo Neck Tee
+Louis Philippe,T-Shirt,XL,47.24,47.24,29.13,19.29,Custom,Garment,https://louisphilippe.abfrl.in/p/men-navy-solid-collar-neck-t-shirt-40588472.html?source=plp,Men Navy Solid Polo Neck Tee
+Louis Philippe,T-Shirt,2XL,50.39,50.39,29.92,20.08,Custom,Garment,https://louisphilippe.abfrl.in/p/men-navy-solid-collar-neck-t-shirt-40588472.html?source=plp,Men Navy Solid Polo Neck Tee
+Louis Philippe,T-Shirt,3XL,53.54,53.54,30.71,20.87,Custom,Garment,https://louisphilippe.abfrl.in/p/men-navy-solid-collar-neck-t-shirt-40588472.html?source=plp,Men Navy Solid Polo Neck Tee
+Louis Philippe,T-Shirt,M,39.37,39.37,27.17,16.93,Regular,Garment,https://louisphilippe.abfrl.in/p/men-blue-textured-polo-neck-t-shirt-40091691.html?source=plp,Men Blue Textured Polo Neck Tee
+Louis Philippe,T-Shirt,L,41.34,41.34,27.56,17.32,Regular,Garment,https://louisphilippe.abfrl.in/p/men-blue-textured-polo-neck-t-shirt-40091691.html?source=plp,Men Blue Textured Polo Neck Tee
+Louis Philippe,T-Shirt,XL,43.31,43.31,27.95,17.72,Regular,Garment,https://louisphilippe.abfrl.in/p/men-blue-textured-polo-neck-t-shirt-40091691.html?source=plp,Men Blue Textured Polo Neck Tee
+Louis Philippe,T-Shirt,2XL,45.28,45.28,28.74,18.11,Regular,Garment,https://louisphilippe.abfrl.in/p/men-blue-textured-polo-neck-t-shirt-40091691.html?source=plp,Men Blue Textured Polo Neck Tee
+Louis Philippe,T-Shirt,3XL,47.24,47.24,29.13,18.5,Regular,Garment,https://louisphilippe.abfrl.in/p/men-blue-textured-polo-neck-t-shirt-40091691.html?source=plp,Men Blue Textured Polo Neck Tee
+Louis Philippe,T-Shirt,S,43.7,43.7,26.77,,Relaxed,Garment,https://louisphilippe.abfrl.in/p/men-blue-embroidered-crew-neck-t-shirt-40553026.html?source=plp,Men Blue Embroidered Crew Neck Tee
+Louis Philippe,T-Shirt,M,45.67,45.67,27.56,,Relaxed,Garment,https://louisphilippe.abfrl.in/p/men-blue-embroidered-crew-neck-t-shirt-40553026.html?source=plp,Men Blue Embroidered Crew Neck Tee
+Louis Philippe,T-Shirt,L,47.64,47.64,28.74,,Relaxed,Garment,https://louisphilippe.abfrl.in/p/men-blue-embroidered-crew-neck-t-shirt-40553026.html?source=plp,Men Blue Embroidered Crew Neck Tee
+Louis Philippe,T-Shirt,XL,49.61,49.61,29.53,,Relaxed,Garment,https://louisphilippe.abfrl.in/p/men-blue-embroidered-crew-neck-t-shirt-40553026.html?source=plp,Men Blue Embroidered Crew Neck Tee
+Louis Philippe,T-Shirt,2XL,51.57,51.57,30.71,,Relaxed,Garment,https://louisphilippe.abfrl.in/p/men-blue-embroidered-crew-neck-t-shirt-40553026.html?source=plp,Men Blue Embroidered Crew Neck Tee
+Louis Philippe,T-Shirt,3XL,53.54,53.54,31.5,,Relaxed,Garment,https://louisphilippe.abfrl.in/p/men-blue-embroidered-crew-neck-t-shirt-40553026.html?source=plp,Men Blue Embroidered Crew Neck Tee
+Max Fashion,T-Shirt,XS,34,34,,15,Oversized,Body,https://www.maxfashion.in/in/en/SHOP-Max-Grey-URB-N-Men-Avengers-Oversized-T-shirt-For-Men/p/1100096652-Grey-GREY,URB_N Avengers Oversized Tee
+Max Fashion,T-Shirt,S,36,36,,15.8,Oversized,Body,https://www.maxfashion.in/in/en/SHOP-Max-Grey-URB-N-Men-Avengers-Oversized-T-shirt-For-Men/p/1100096652-Grey-GREY,URB_N Avengers Oversized Tee
+Max Fashion,T-Shirt,M,38,38,,16.5,Oversized,Body,https://www.maxfashion.in/in/en/SHOP-Max-Grey-URB-N-Men-Avengers-Oversized-T-shirt-For-Men/p/1100096652-Grey-GREY,URB_N Avengers Oversized Tee
+Max Fashion,T-Shirt,L,40,40,,17.3,Oversized,Body,https://www.maxfashion.in/in/en/SHOP-Max-Grey-URB-N-Men-Avengers-Oversized-T-shirt-For-Men/p/1100096652-Grey-GREY,URB_N Avengers Oversized Tee
+Max Fashion,T-Shirt,XL,42,42,,18,Oversized,Body,https://www.maxfashion.in/in/en/SHOP-Max-Grey-URB-N-Men-Avengers-Oversized-T-shirt-For-Men/p/1100096652-Grey-GREY,URB_N Avengers Oversized Tee
+Max Fashion,T-Shirt,2XL,44,44,,18.8,Oversized,Body,https://www.maxfashion.in/in/en/SHOP-Max-Grey-URB-N-Men-Avengers-Oversized-T-shirt-For-Men/p/1100096652-Grey-GREY,URB_N Avengers Oversized Tee
+Max Fashion,T-Shirt,3XL,46.8,46.8,,19.3,Oversized,Body,https://www.maxfashion.in/in/en/SHOP-Max-Grey-URB-N-Men-Avengers-Oversized-T-shirt-For-Men/p/1100096652-Grey-GREY,URB_N Avengers Oversized Tee
+Max Fashion,T-Shirt,4XL,48.8,48.8,,19.8,Oversized,Body,https://www.maxfashion.in/in/en/SHOP-Max-Grey-URB-N-Men-Avengers-Oversized-T-shirt-For-Men/p/1100096652-Grey-GREY,URB_N Avengers Oversized Tee
+Max Fashion,T-Shirt,XS,34,34,,15,Slim,Body,https://www.maxfashion.in/in/en/SHOP-Max-Blue-Men-Striped-Slim-Fit-Polo-T-shirt-For-Men/p/1000012597504-White-WHITE,Men Striped Slim Fit Polo Tee
+Max Fashion,T-Shirt,S,36,36,,15.8,Slim,Body,https://www.maxfashion.in/in/en/SHOP-Max-Blue-Men-Striped-Slim-Fit-Polo-T-shirt-For-Men/p/1000012597504-White-WHITE,Men Striped Slim Fit Polo Tee
+Max Fashion,T-Shirt,M,38,38,,16.5,Slim,Body,https://www.maxfashion.in/in/en/SHOP-Max-Blue-Men-Striped-Slim-Fit-Polo-T-shirt-For-Men/p/1000012597504-White-WHITE,Men Striped Slim Fit Polo Tee
+Max Fashion,T-Shirt,L,40,40,,17.3,Slim,Body,https://www.maxfashion.in/in/en/SHOP-Max-Blue-Men-Striped-Slim-Fit-Polo-T-shirt-For-Men/p/1000012597504-White-WHITE,Men Striped Slim Fit Polo Tee
+Max Fashion,T-Shirt,XL,42,42,,18,Slim,Body,https://www.maxfashion.in/in/en/SHOP-Max-Blue-Men-Striped-Slim-Fit-Polo-T-shirt-For-Men/p/1000012597504-White-WHITE,Men Striped Slim Fit Polo Tee
+Max Fashion,T-Shirt,2XL,44,44,,18.8,Slim,Body,https://www.maxfashion.in/in/en/SHOP-Max-Blue-Men-Striped-Slim-Fit-Polo-T-shirt-For-Men/p/1000012597504-White-WHITE,Men Striped Slim Fit Polo Tee
+Max Fashion,T-Shirt,XS,34,34,,15,Regular,Body,https://www.maxfashion.in/in/en/SHOP-Max-Blue-Men-Textured-Regular-Fit-Polo-T-shirt-For-Men/p/1000015485382-Purple-WINE,Men Textured Regular Fit Polo Tee
+Max Fashion,T-Shirt,S,36,36,,15.8,Regular,Body,https://www.maxfashion.in/in/en/SHOP-Max-Blue-Men-Textured-Regular-Fit-Polo-T-shirt-For-Men/p/1000015485382-Purple-WINE,Men Textured Regular Fit Polo Tee
+Max Fashion,T-Shirt,M,38,38,,16.5,Regular,Body,https://www.maxfashion.in/in/en/SHOP-Max-Blue-Men-Textured-Regular-Fit-Polo-T-shirt-For-Men/p/1000015485382-Purple-WINE,Men Textured Regular Fit Polo Tee
+Max Fashion,T-Shirt,L,40,40,,17.3,Regular,Body,https://www.maxfashion.in/in/en/SHOP-Max-Blue-Men-Textured-Regular-Fit-Polo-T-shirt-For-Men/p/1000015485382-Purple-WINE,Men Textured Regular Fit Polo Tee
+Max Fashion,T-Shirt,XL,42,42,,18,Regular,Body,https://www.maxfashion.in/in/en/SHOP-Max-Blue-Men-Textured-Regular-Fit-Polo-T-shirt-For-Men/p/1000015485382-Purple-WINE,Men Textured Regular Fit Polo Tee
+Max Fashion,T-Shirt,2XL,44,44,,18.8,Regular,Body,https://www.maxfashion.in/in/en/SHOP-Max-Blue-Men-Textured-Regular-Fit-Polo-T-shirt-For-Men/p/1000015485382-Purple-WINE,Men Textured Regular Fit Polo Tee
+Max Fashion,T-Shirt,3XL,46.8,46.8,,19.3,Regular,Body,https://www.maxfashion.in/in/en/SHOP-Max-Blue-Men-Textured-Regular-Fit-Polo-T-shirt-For-Men/p/1000015485382-Purple-WINE,Men Textured Regular Fit Polo Tee
+Max Fashion,T-Shirt,4XL,48.8,48.8,,19.8,Regular,Body,https://www.maxfashion.in/in/en/SHOP-Max-Blue-Men-Textured-Regular-Fit-Polo-T-shirt-For-Men/p/1000015485382-Purple-WINE,Men Textured Regular Fit Polo Tee
+Monte Carlo,T-Shirt,S,37,37,26.5,15.25,Slim,Garment,https://www.montecarlo.in/products/men-white-solid-v-neck-half-sleeve-t-shirt-2240101913-2,Men White Solid V Neck Tee
+Monte Carlo,T-Shirt,M,39,39,27,16.25,Slim,Garment,https://www.montecarlo.in/products/men-white-solid-v-neck-half-sleeve-t-shirt-2240101913-2,Men White Solid V Neck Tee
+Monte Carlo,T-Shirt,L,41,41,28,17.25,Slim,Garment,https://www.montecarlo.in/products/men-white-solid-v-neck-half-sleeve-t-shirt-2240101913-2,Men White Solid V Neck Tee
+Monte Carlo,T-Shirt,XL,43,43,29,18.25,Slim,Garment,https://www.montecarlo.in/products/men-white-solid-v-neck-half-sleeve-t-shirt-2240101913-2,Men White Solid V Neck Tee
+Monte Carlo,T-Shirt,2XL,45,45,30,19.25,Slim,Garment,https://www.montecarlo.in/products/men-white-solid-v-neck-half-sleeve-t-shirt-2240101913-2,Men White Solid V Neck Tee
+Monte Carlo,T-Shirt,3XL,47,47,31,20.25,Slim,Garment,https://www.montecarlo.in/products/men-white-solid-v-neck-half-sleeve-t-shirt-2240101913-2,Men White Solid V Neck Tee
+Monte Carlo,T-Shirt,S,38,38,26.5,16,Smart,Garment,https://www.montecarlo.in/products/men-white-solid-collar-half-sleeve-t-shirt-2240102022-1,Men White Solid Collar Tee
+Monte Carlo,T-Shirt,M,40,40,27.5,17,Smart,Garment,https://www.montecarlo.in/products/men-white-solid-collar-half-sleeve-t-shirt-2240102022-1,Men White Solid Collar Tee
+Monte Carlo,T-Shirt,L,42,42,28.5,18,Smart,Garment,https://www.montecarlo.in/products/men-white-solid-collar-half-sleeve-t-shirt-2240102022-1,Men White Solid Collar Tee
+Monte Carlo,T-Shirt,XL,44,44,29.5,19,Smart,Garment,https://www.montecarlo.in/products/men-white-solid-collar-half-sleeve-t-shirt-2240102022-1,Men White Solid Collar Tee
+Monte Carlo,T-Shirt,2XL,46,46,30.5,20,Smart,Garment,https://www.montecarlo.in/products/men-white-solid-collar-half-sleeve-t-shirt-2240102022-1,Men White Solid Collar Tee
+Monte Carlo,T-Shirt,3XL,48,48,31.5,21,Smart,Garment,https://www.montecarlo.in/products/men-white-solid-collar-half-sleeve-t-shirt-2240102022-1,Men White Solid Collar Tee
+Monte Carlo,T-Shirt,4XL,50,50,31.5,22,Smart,Garment,https://www.montecarlo.in/products/men-white-solid-collar-half-sleeve-t-shirt-2240102022-1,Men White Solid Collar Tee
+Monte Carlo,T-Shirt,S,41,41,27.5,15.5,Oversized,Garment,https://www.montecarlo.in/products/men-camel-brown-printed-v-neck-half-sleeve-t-shirt-2250102989-1,Men Camel Brown Printed Round Neck Tee
+Monte Carlo,T-Shirt,M,43,43,28.25,16.5,Oversized,Garment,https://www.montecarlo.in/products/men-camel-brown-printed-v-neck-half-sleeve-t-shirt-2250102989-1,Men Camel Brown Printed Round Neck Tee
+Monte Carlo,T-Shirt,L,45,45,29,17.5,Oversized,Garment,https://www.montecarlo.in/products/men-camel-brown-printed-v-neck-half-sleeve-t-shirt-2250102989-1,Men Camel Brown Printed Round Neck Tee
+Monte Carlo,T-Shirt,XL,47,47,29.75,18.5,Oversized,Garment,https://www.montecarlo.in/products/men-camel-brown-printed-v-neck-half-sleeve-t-shirt-2250102989-1,Men Camel Brown Printed Round Neck Tee
+Monte Carlo,T-Shirt,2XL,49,49,30.5,19.5,Oversized,Garment,https://www.montecarlo.in/products/men-camel-brown-printed-v-neck-half-sleeve-t-shirt-2250102989-1,Men Camel Brown Printed Round Neck Tee
+Monte Carlo,T-Shirt,3XL,51,51,31.25,20.5,Oversized,Garment,https://www.montecarlo.in/products/men-camel-brown-printed-v-neck-half-sleeve-t-shirt-2250102989-1,Men Camel Brown Printed Round Neck Tee
+Monte Carlo,T-Shirt,S,37,37,26.5,15.5,Regular,Garment,https://www.montecarlo.in/products/men-green-solid-collar-half-sleeve-t-shirt-2250102938-6,Men Green Solid Collar Tee
+Monte Carlo,T-Shirt,M,39,39,27.5,16.5,Regular,Garment,https://www.montecarlo.in/products/men-green-solid-collar-half-sleeve-t-shirt-2250102938-6,Men Green Solid Collar Tee
+Monte Carlo,T-Shirt,L,41,41,28.5,17.5,Regular,Garment,https://www.montecarlo.in/products/men-green-solid-collar-half-sleeve-t-shirt-2250102938-6,Men Green Solid Collar Tee
+Monte Carlo,T-Shirt,XL,43,43,29.5,18.5,Regular,Garment,https://www.montecarlo.in/products/men-green-solid-collar-half-sleeve-t-shirt-2250102938-6,Men Green Solid Collar Tee
+Monte Carlo,T-Shirt,2XL,45,45,30.5,19.5,Regular,Garment,https://www.montecarlo.in/products/men-green-solid-collar-half-sleeve-t-shirt-2250102938-6,Men Green Solid Collar Tee
+Monte Carlo,T-Shirt,3XL,47,47,31.5,20.5,Regular,Garment,https://www.montecarlo.in/products/men-green-solid-collar-half-sleeve-t-shirt-2250102938-6,Men Green Solid Collar Tee
+Nobero,T-Shirt,S,38,38,26,16.25,Regular,Garment,,https://nobero.com/products/plain-classic-fit-t-shirt-50?variant=46484517060774
+Nobero,T-Shirt,M,40,40,27,16.75,Regular,Garment,,https://nobero.com/products/plain-classic-fit-t-shirt-50?variant=46484517060774
+Nobero,T-Shirt,L,42,42,28,17.25,Regular,Garment,,https://nobero.com/products/plain-classic-fit-t-shirt-50?variant=46484517060774
+Nobero,T-Shirt,XL,44,44,29,17.75,Regular,Garment,,https://nobero.com/products/plain-classic-fit-t-shirt-50?variant=46484517060774
+Nobero,T-Shirt,2XL,46,46,30,18.5,Regular,Garment,,https://nobero.com/products/plain-classic-fit-t-shirt-50?variant=46484517060774
+Nobero,T-Shirt,3XL,48,48,31,19,Regular,Garment,,https://nobero.com/products/plain-classic-fit-t-shirt-50?variant=46484517060774
+Pepe Jeans,T-Shirt,S,38.6,38.6,25.2,15.7,Slim,Garment,https://www.pepejeans.in/men-olive-abstract-print-short-sleeve-t-shirt/8905875464273.html,Men Olive Abstract Print Tee
+Pepe Jeans,T-Shirt,M,40.2,40.2,26,16.5,Slim,Garment,https://www.pepejeans.in/men-olive-abstract-print-short-sleeve-t-shirt/8905875464273.html,Men Olive Abstract Print Tee
+Pepe Jeans,T-Shirt,L,41.7,41.7,26.8,17.3,Slim,Garment,https://www.pepejeans.in/men-olive-abstract-print-short-sleeve-t-shirt/8905875464273.html,Men Olive Abstract Print Tee
+Pepe Jeans,T-Shirt,XL,43.3,43.3,27.6,18.1,Slim,Garment,https://www.pepejeans.in/men-olive-abstract-print-short-sleeve-t-shirt/8905875464273.html,Men Olive Abstract Print Tee
+Pepe Jeans,T-Shirt,2XL,44.9,44.9,28.3,18.9,Slim,Garment,https://www.pepejeans.in/men-olive-abstract-print-short-sleeve-t-shirt/8905875464273.html,Men Olive Abstract Print Tee
+Pepe Jeans,T-Shirt,3XL,46.5,46.5,58.3,19.7,Slim,Garment,https://www.pepejeans.in/men-olive-abstract-print-short-sleeve-t-shirt/8905875464273.html,Men Olive Abstract Print Tee
+Pepe Jeans,T-Shirt,S,44.9,44.9,26.8,20.1,Oversized,Garment,https://www.pepejeans.in/beige-back-print-short-sleeve-oversized-t-shirt/8905875261155.html,Beige Back Print Oversized Tee
+Pepe Jeans,T-Shirt,M,46.9,46.9,27.6,21.1,Oversized,Garment,https://www.pepejeans.in/beige-back-print-short-sleeve-oversized-t-shirt/8905875261155.html,Beige Back Print Oversized Tee
+Pepe Jeans,T-Shirt,L,48.8,48.8,28.3,22,Oversized,Garment,https://www.pepejeans.in/beige-back-print-short-sleeve-oversized-t-shirt/8905875261155.html,Beige Back Print Oversized Tee
+Pepe Jeans,T-Shirt,XL,50.8,50.8,29.1,23,Oversized,Garment,https://www.pepejeans.in/beige-back-print-short-sleeve-oversized-t-shirt/8905875261155.html,Beige Back Print Oversized Tee
+Pepe Jeans,T-Shirt,2XL,52.8,52.8,29.9,24,Oversized,Garment,https://www.pepejeans.in/beige-back-print-short-sleeve-oversized-t-shirt/8905875261155.html,Beige Back Print Oversized Tee
+Pepe Jeans,T-Shirt,3XL,54.7,54.7,30.7,25,Oversized,Garment,https://www.pepejeans.in/beige-back-print-short-sleeve-oversized-t-shirt/8905875261155.html,Beige Back Print Oversized Tee
+Pepe Jeans,T-Shirt,S,37.8,37.8,26,16.1,Regular,Garment,https://www.pepejeans.in/men-grey-printed-slim-fit-t-shirt/8905875783008.html,Men Grey Printed Slim Fit Tee
+Pepe Jeans,T-Shirt,M,39.8,39.8,27,17.1,Regular,Garment,https://www.pepejeans.in/men-grey-printed-slim-fit-t-shirt/8905875783008.html,Men Grey Printed Slim Fit Tee
+Pepe Jeans,T-Shirt,L,41.7,41.7,27.9,18.1,Regular,Garment,https://www.pepejeans.in/men-grey-printed-slim-fit-t-shirt/8905875783008.html,Men Grey Printed Slim Fit Tee
+Pepe Jeans,T-Shirt,XL,43.7,43.7,28.9,19.1,Regular,Garment,https://www.pepejeans.in/men-grey-printed-slim-fit-t-shirt/8905875783008.html,Men Grey Printed Slim Fit Tee
+Pepe Jeans,T-Shirt,2XL,46.9,46.9,29.9,20.1,Regular,Garment,https://www.pepejeans.in/men-grey-printed-slim-fit-t-shirt/8905875783008.html,Men Grey Printed Slim Fit Tee
+Pepe Jeans,T-Shirt,3XL,50,50,30.9,21.1,Regular,Garment,https://www.pepejeans.in/men-grey-printed-slim-fit-t-shirt/8905875783008.html,Men Grey Printed Slim Fit Tee
+Pepe Jeans,T-Shirt,S,44,44,27,19,Relaxed,Garment,https://www.pepejeans.in/men-black-all-over-print-short-sleeve-t-shirt/8905875431039.html,Men Black All Over Print Tee
+Pepe Jeans,T-Shirt,M,45.5,45.5,28,19.8,Relaxed,Garment,https://www.pepejeans.in/men-black-all-over-print-short-sleeve-t-shirt/8905875431039.html,Men Black All Over Print Tee
+Pepe Jeans,T-Shirt,L,47.3,47.3,28.8,20.5,Relaxed,Garment,https://www.pepejeans.in/men-black-all-over-print-short-sleeve-t-shirt/8905875431039.html,Men Black All Over Print Tee
+Pepe Jeans,T-Shirt,XL,48.8,48.8,29.5,21.3,Relaxed,Garment,https://www.pepejeans.in/men-black-all-over-print-short-sleeve-t-shirt/8905875431039.html,Men Black All Over Print Tee
+Pepe Jeans,T-Shirt,2XL,52,52,30.8,22,Relaxed,Garment,https://www.pepejeans.in/men-black-all-over-print-short-sleeve-t-shirt/8905875431039.html,Men Black All Over Print Tee
+Pepe Jeans,T-Shirt,3XL,55,55,31.8,22.8,Relaxed,Garment,https://www.pepejeans.in/men-black-all-over-print-short-sleeve-t-shirt/8905875431039.html,Men Black All Over Print Tee
+PUMA,T-Shirt,XS,35.8,35.8,28,15.7,Regular,Garment,https://in.puma.com/in/en/pd/house-of-graphics-mens-photoprint-tee/696482?swatch=81,House of Graphics Men's Photoprint Tee
+PUMA,T-Shirt,S,39,39,28.3,16.5,Regular,Garment,https://in.puma.com/in/en/pd/house-of-graphics-mens-photoprint-tee/696482?swatch=81,House of Graphics Men's Photoprint Tee
+PUMA,T-Shirt,M,42.1,42.1,28.7,17.3,Regular,Garment,https://in.puma.com/in/en/pd/house-of-graphics-mens-photoprint-tee/696482?swatch=81,House of Graphics Men's Photoprint Tee
+PUMA,T-Shirt,L,45.3,45.3,29.5,18.1,Regular,Garment,https://in.puma.com/in/en/pd/house-of-graphics-mens-photoprint-tee/696482?swatch=81,House of Graphics Men's Photoprint Tee
+PUMA,T-Shirt,XL,49.2,49.2,30.3,18.9,Regular,Garment,https://in.puma.com/in/en/pd/house-of-graphics-mens-photoprint-tee/696482?swatch=81,House of Graphics Men's Photoprint Tee
+PUMA,T-Shirt,2XL,53.1,53.1,31.1,19.7,Regular,Garment,https://in.puma.com/in/en/pd/house-of-graphics-mens-photoprint-tee/696482?swatch=81,House of Graphics Men's Photoprint Tee
+PUMA,T-Shirt,3XL,57.1,57.1,32,20.5,Regular,Garment,https://in.puma.com/in/en/pd/house-of-graphics-mens-photoprint-tee/696482?swatch=81,House of Graphics Men's Photoprint Tee
+PUMA,T-Shirt,XS,38.2,38.2,28.7,,Relaxed,Garment,https://in.puma.com/in/en/pd/puma-sport-mens-relaxed-colourblocked-tee/694328?swatch=01,PUMA Sport Men's Relaxed Colourblocked Tee
+PUMA,T-Shirt,S,41.3,41.3,29.1,,Relaxed,Garment,https://in.puma.com/in/en/pd/puma-sport-mens-relaxed-colourblocked-tee/694328?swatch=01,PUMA Sport Men's Relaxed Colourblocked Tee
+PUMA,T-Shirt,M,44.5,44.5,29.5,,Relaxed,Garment,https://in.puma.com/in/en/pd/puma-sport-mens-relaxed-colourblocked-tee/694328?swatch=01,PUMA Sport Men's Relaxed Colourblocked Tee
+PUMA,T-Shirt,L,47.6,47.6,30.3,,Relaxed,Garment,https://in.puma.com/in/en/pd/puma-sport-mens-relaxed-colourblocked-tee/694328?swatch=01,PUMA Sport Men's Relaxed Colourblocked Tee
+PUMA,T-Shirt,XL,51.6,51.6,31.1,,Relaxed,Garment,https://in.puma.com/in/en/pd/puma-sport-mens-relaxed-colourblocked-tee/694328?swatch=01,PUMA Sport Men's Relaxed Colourblocked Tee
+PUMA,T-Shirt,2XL,55.5,55.5,31.9,,Relaxed,Garment,https://in.puma.com/in/en/pd/puma-sport-mens-relaxed-colourblocked-tee/694328?swatch=01,PUMA Sport Men's Relaxed Colourblocked Tee
+PUMA,T-Shirt,3XL,59.4,59.4,32.8,,Relaxed,Garment,https://in.puma.com/in/en/pd/puma-sport-mens-relaxed-colourblocked-tee/694328?swatch=01,PUMA Sport Men's Relaxed Colourblocked Tee
+PUMA,T-Shirt,4XL,63.4,63.4,33.8,,Relaxed,Garment,https://in.puma.com/in/en/pd/puma-sport-mens-relaxed-colourblocked-tee/694328?swatch=01,PUMA Sport Men's Relaxed Colourblocked Tee
+PUMA,T-Shirt,XXS,30.3,30.3,27.6,13.8,Slim,Garment,https://in.puma.com/in/en/pd/teams-cricket-mens-slim-fit-tee/607096?swatch=02,Teams Cricket Men's Slim Fit Tee
+PUMA,T-Shirt,XS,33.5,33.5,28,14.6,Slim,Garment,https://in.puma.com/in/en/pd/teams-cricket-mens-slim-fit-tee/607096?swatch=02,Teams Cricket Men's Slim Fit Tee
+PUMA,T-Shirt,S,36.6,36.6,28.3,15.4,Slim,Garment,https://in.puma.com/in/en/pd/teams-cricket-mens-slim-fit-tee/607096?swatch=02,Teams Cricket Men's Slim Fit Tee
+PUMA,T-Shirt,M,39.8,39.8,28.7,16.1,Slim,Garment,https://in.puma.com/in/en/pd/teams-cricket-mens-slim-fit-tee/607096?swatch=02,Teams Cricket Men's Slim Fit Tee
+PUMA,T-Shirt,L,42.9,42.9,29.5,16.9,Slim,Garment,https://in.puma.com/in/en/pd/teams-cricket-mens-slim-fit-tee/607096?swatch=02,Teams Cricket Men's Slim Fit Tee
+PUMA,T-Shirt,XL,46.9,46.9,30.3,17.7,Slim,Garment,https://in.puma.com/in/en/pd/teams-cricket-mens-slim-fit-tee/607096?swatch=02,Teams Cricket Men's Slim Fit Tee
+PUMA,T-Shirt,2XL,50.8,50.8,31.1,18.5,Slim,Garment,https://in.puma.com/in/en/pd/teams-cricket-mens-slim-fit-tee/607096?swatch=02,Teams Cricket Men's Slim Fit Tee
+PUMA,T-Shirt,3XL,54.7,54.7,32,19.3,Slim,Garment,https://in.puma.com/in/en/pd/teams-cricket-mens-slim-fit-tee/607096?swatch=02,Teams Cricket Men's Slim Fit Tee
+PUMA,T-Shirt,4XL,58.7,58.7,33,20.1,Slim,Garment,https://in.puma.com/in/en/pd/teams-cricket-mens-slim-fit-tee/607096?swatch=02,Teams Cricket Men's Slim Fit Tee
+PUMA,T-Shirt,5XL,62.6,62.6,33.9,20.9,Slim,Garment,https://in.puma.com/in/en/pd/teams-cricket-mens-slim-fit-tee/607096?swatch=02,Teams Cricket Men's Slim Fit Tee
+PUMA,T-Shirt,6XL,66.5,66.5,34.9,21.7,Slim,Garment,https://in.puma.com/in/en/pd/teams-cricket-mens-slim-fit-tee/607096?swatch=02,Teams Cricket Men's Slim Fit Tee
+Rare Rabbit,T-Shirt,XS,39.4,39.4,27,16,Slim,Garment,https://thehouseofrare.com/products/knobel-mens-t-shirt-black,Knobel Placement Print Tee
+Rare Rabbit,T-Shirt,S,40.9,40.9,27,17,Slim,Garment,https://thehouseofrare.com/products/knobel-mens-t-shirt-black,Knobel Placement Print Tee
+Rare Rabbit,T-Shirt,M,42.5,42.5,28,17,Slim,Garment,https://thehouseofrare.com/products/knobel-mens-t-shirt-black,Knobel Placement Print Tee
+Rare Rabbit,T-Shirt,L,44.1,44.1,28,18,Slim,Garment,https://thehouseofrare.com/products/knobel-mens-t-shirt-black,Knobel Placement Print Tee
+Rare Rabbit,T-Shirt,XL,45.7,45.7,29,19,Slim,Garment,https://thehouseofrare.com/products/knobel-mens-t-shirt-black,Knobel Placement Print Tee
+Rare Rabbit,T-Shirt,2XL,47.2,47.2,30,20,Slim,Garment,https://thehouseofrare.com/products/knobel-mens-t-shirt-black,Knobel Placement Print Tee
+Rare Rabbit,T-Shirt,3XL,48.8,48.8,30,20,Slim,Garment,https://thehouseofrare.com/products/knobel-mens-t-shirt-black,Knobel Placement Print Tee
+Rare Rabbit,T-Shirt,XS,39.4,39.4,27,16,Regular,Garment,https://thehouseofrare.com/products/trace-1-mens-t-shirt-dark-green,Trace-1 Placement Patch Tee
+Rare Rabbit,T-Shirt,S,40.9,40.9,27,17,Regular,Garment,https://thehouseofrare.com/products/trace-1-mens-t-shirt-dark-green,Trace-1 Placement Patch Tee
+Rare Rabbit,T-Shirt,M,42.5,42.5,28,17,Regular,Garment,https://thehouseofrare.com/products/trace-1-mens-t-shirt-dark-green,Trace-1 Placement Patch Tee
+Rare Rabbit,T-Shirt,L,44.1,44.1,28,18,Regular,Garment,https://thehouseofrare.com/products/trace-1-mens-t-shirt-dark-green,Trace-1 Placement Patch Tee
+Rare Rabbit,T-Shirt,XL,45.7,45.7,29,19,Regular,Garment,https://thehouseofrare.com/products/trace-1-mens-t-shirt-dark-green,Trace-1 Placement Patch Tee
+Rare Rabbit,T-Shirt,2XL,47.2,47.2,30,20,Regular,Garment,https://thehouseofrare.com/products/trace-1-mens-t-shirt-dark-green,Trace-1 Placement Patch Tee
+Rare Rabbit,T-Shirt,3XL,48.8,48.8,30,20,Regular,Garment,https://thehouseofrare.com/products/trace-1-mens-t-shirt-dark-green,Trace-1 Placement Patch Tee
+Rare Rabbit,T-Shirt,XS,39.4,39.4,26,19,Oversized,Garment,https://thehouseofrare.com/products/ther-mens-t-shirt-navy,Ther Signature Print Heavy Jersey Tee
+Rare Rabbit,T-Shirt,S,41.3,41.3,27,20,Oversized,Garment,https://thehouseofrare.com/products/ther-mens-t-shirt-navy,Ther Signature Print Heavy Jersey Tee
+Rare Rabbit,T-Shirt,M,43.3,43.3,27,20,Oversized,Garment,https://thehouseofrare.com/products/ther-mens-t-shirt-navy,Ther Signature Print Heavy Jersey Tee
+Rare Rabbit,T-Shirt,L,45.3,45.3,28,21,Oversized,Garment,https://thehouseofrare.com/products/ther-mens-t-shirt-navy,Ther Signature Print Heavy Jersey Tee
+Rare Rabbit,T-Shirt,XL,47.2,47.2,29,22,Oversized,Garment,https://thehouseofrare.com/products/ther-mens-t-shirt-navy,Ther Signature Print Heavy Jersey Tee
+Rare Rabbit,T-Shirt,2XL,49.2,49.2,30,23,Oversized,Garment,https://thehouseofrare.com/products/ther-mens-t-shirt-navy,Ther Signature Print Heavy Jersey Tee
+Rare Rabbit,T-Shirt,3XL,51.2,51.2,30,24,Oversized,Garment,https://thehouseofrare.com/products/ther-mens-t-shirt-navy,Ther Signature Print Heavy Jersey Tee
+Rare Rabbit,T-Shirt,XS,39.4,39.4,27,18,Relaxed,Garment,https://thehouseofrare.com/products/pokyo-men-t-shirt-pastel-yellow,Pokyo Abstract Graphic Tee
+Rare Rabbit,T-Shirt,S,41.3,41.3,27,19,Relaxed,Garment,https://thehouseofrare.com/products/pokyo-men-t-shirt-pastel-yellow,Pokyo Abstract Graphic Tee
+Rare Rabbit,T-Shirt,M,43.3,43.3,28,19,Relaxed,Garment,https://thehouseofrare.com/products/pokyo-men-t-shirt-pastel-yellow,Pokyo Abstract Graphic Tee
+Rare Rabbit,T-Shirt,L,45.3,45.3,28,20,Relaxed,Garment,https://thehouseofrare.com/products/pokyo-men-t-shirt-pastel-yellow,Pokyo Abstract Graphic Tee
+Rare Rabbit,T-Shirt,XL,47.2,47.2,29,21,Relaxed,Garment,https://thehouseofrare.com/products/pokyo-men-t-shirt-pastel-yellow,Pokyo Abstract Graphic Tee
+Rare Rabbit,T-Shirt,2XL,49.2,49.2,30,22,Relaxed,Garment,https://thehouseofrare.com/products/pokyo-men-t-shirt-pastel-yellow,Pokyo Abstract Graphic Tee
+Rare Rabbit,T-Shirt,3XL,51.2,51.2,31,22,Relaxed,Garment,https://thehouseofrare.com/products/pokyo-men-t-shirt-pastel-yellow,Pokyo Abstract Graphic Tee
+Roadster,T-Shirt,XS,40,40,28,20.5,Oversized,Garment,https://www.myntra.com/tshirts/roadster/the-roadster-lifestyle-co-drop-shoulder-sleeves-cotton-oversized-t-shirt/25127836/buy,Drop-Shoulder Cotton Oversized Tee
+Roadster,T-Shirt,S,42,42,28.5,21.3,Oversized,Garment,https://www.myntra.com/tshirts/roadster/the-roadster-lifestyle-co-drop-shoulder-sleeves-cotton-oversized-t-shirt/25127836/buy,Drop-Shoulder Cotton Oversized Tee
+Roadster,T-Shirt,M,44,44,29,22,Oversized,Garment,https://www.myntra.com/tshirts/roadster/the-roadster-lifestyle-co-drop-shoulder-sleeves-cotton-oversized-t-shirt/25127836/buy,Drop-Shoulder Cotton Oversized Tee
+Roadster,T-Shirt,L,46,46,29.5,22.8,Oversized,Garment,https://www.myntra.com/tshirts/roadster/the-roadster-lifestyle-co-drop-shoulder-sleeves-cotton-oversized-t-shirt/25127836/buy,Drop-Shoulder Cotton Oversized Tee
+Roadster,T-Shirt,XL,48.5,48.5,30,23.6,Oversized,Garment,https://www.myntra.com/tshirts/roadster/the-roadster-lifestyle-co-drop-shoulder-sleeves-cotton-oversized-t-shirt/25127836/buy,Drop-Shoulder Cotton Oversized Tee
+Roadster,T-Shirt,2XL,51,51,30.5,24.5,Oversized,Garment,https://www.myntra.com/tshirts/roadster/the-roadster-lifestyle-co-drop-shoulder-sleeves-cotton-oversized-t-shirt/25127836/buy,Drop-Shoulder Cotton Oversized Tee
+Roadster,T-Shirt,S,38,38,27.5,16.3,Regular,Garment,https://www.myntra.com/tshirts/roadster/roadster-men-white-pure-cotton-t-shirt/9793513/buy,Men White Pure Cotton Tee
+Roadster,T-Shirt,M,40,40,28,17,Regular,Garment,https://www.myntra.com/tshirts/roadster/roadster-men-white-pure-cotton-t-shirt/9793513/buy,Men White Pure Cotton Tee
+Roadster,T-Shirt,L,42,42,28.5,17.8,Regular,Garment,https://www.myntra.com/tshirts/roadster/roadster-men-white-pure-cotton-t-shirt/9793513/buy,Men White Pure Cotton Tee
+Roadster,T-Shirt,XL,44.5,44.5,29,18.6,Regular,Garment,https://www.myntra.com/tshirts/roadster/roadster-men-white-pure-cotton-t-shirt/9793513/buy,Men White Pure Cotton Tee
+Roadster,T-Shirt,2XL,47,47,29.5,19.5,Regular,Garment,https://www.myntra.com/tshirts/roadster/roadster-men-white-pure-cotton-t-shirt/9793513/buy,Men White Pure Cotton Tee
+Roadster,T-Shirt,3XL,49,49,30,20.4,Regular,Garment,https://www.myntra.com/tshirts/roadster/roadster-men-white-pure-cotton-t-shirt/9793513/buy,Men White Pure Cotton Tee
+Roadster,T-Shirt,S,42,42,27.5,20.3,Relaxed,Garment,https://www.myntra.com/tshirts/roadster/the-roadster-life-co-pure-cotton-washed-drop-shoulder-sleeves-relaxed-fit-t-shirt/30162917/buy,Washed Drop-Shoulder Relaxed Fit Tee
+Roadster,T-Shirt,M,44,44,28,21,Relaxed,Garment,https://www.myntra.com/tshirts/roadster/the-roadster-life-co-pure-cotton-washed-drop-shoulder-sleeves-relaxed-fit-t-shirt/30162917/buy,Washed Drop-Shoulder Relaxed Fit Tee
+Roadster,T-Shirt,L,46,46,28.5,21.8,Relaxed,Garment,https://www.myntra.com/tshirts/roadster/the-roadster-life-co-pure-cotton-washed-drop-shoulder-sleeves-relaxed-fit-t-shirt/30162917/buy,Washed Drop-Shoulder Relaxed Fit Tee
+Roadster,T-Shirt,XL,48.5,48.5,29,22.6,Relaxed,Garment,https://www.myntra.com/tshirts/roadster/the-roadster-life-co-pure-cotton-washed-drop-shoulder-sleeves-relaxed-fit-t-shirt/30162917/buy,Washed Drop-Shoulder Relaxed Fit Tee
+Roadster,T-Shirt,2XL,51,51,29.5,23.5,Relaxed,Garment,https://www.myntra.com/tshirts/roadster/the-roadster-life-co-pure-cotton-washed-drop-shoulder-sleeves-relaxed-fit-t-shirt/30162917/buy,Washed Drop-Shoulder Relaxed Fit Tee
+Roadster,T-Shirt,XS,36,36,27,16,Slim,Garment,https://www.myntra.com/tshirts/roadster/roadster-men-grey--black-printed-round-neck--cotton-t-shirt/10938454/buy,Men Grey & Black Printed Slim Fit Tee
+Roadster,T-Shirt,S,38,38,27.5,16.3,Slim,Garment,https://www.myntra.com/tshirts/roadster/roadster-men-grey--black-printed-round-neck--cotton-t-shirt/10938454/buy,Men Grey & Black Printed Slim Fit Tee
+Roadster,T-Shirt,M,40,40,28,17,Slim,Garment,https://www.myntra.com/tshirts/roadster/roadster-men-grey--black-printed-round-neck--cotton-t-shirt/10938454/buy,Men Grey & Black Printed Slim Fit Tee
+Roadster,T-Shirt,L,42,42,28.5,17.8,Slim,Garment,https://www.myntra.com/tshirts/roadster/roadster-men-grey--black-printed-round-neck--cotton-t-shirt/10938454/buy,Men Grey & Black Printed Slim Fit Tee
+Roadster,T-Shirt,XL,44.5,44.5,29,18.6,Slim,Garment,https://www.myntra.com/tshirts/roadster/roadster-men-grey--black-printed-round-neck--cotton-t-shirt/10938454/buy,Men Grey & Black Printed Slim Fit Tee
+Snitch,T-Shirt,S,42,42,29,22,Relaxed,Garment,https://www.snitch.com/men-t-shirts/relaxed-fit-polo-core-lab-crochet-t-shirt-4mcrt0012-01/8814314324130/buy,Crochet Knit Core Lab Polo Tee
+Snitch,T-Shirt,M,44,44,29,22.5,Relaxed,Garment,https://www.snitch.com/men-t-shirts/relaxed-fit-polo-core-lab-crochet-t-shirt-4mcrt0012-01/8814314324130/buy,Crochet Knit Core Lab Polo Tee
+Snitch,T-Shirt,L,46,46,30,23.5,Relaxed,Garment,https://www.snitch.com/men-t-shirts/relaxed-fit-polo-core-lab-crochet-t-shirt-4mcrt0012-01/8814314324130/buy,Crochet Knit Core Lab Polo Tee
+Snitch,T-Shirt,XL,48,48,31,24.5,Relaxed,Garment,https://www.snitch.com/men-t-shirts/relaxed-fit-polo-core-lab-crochet-t-shirt-4mcrt0012-01/8814314324130/buy,Crochet Knit Core Lab Polo Tee
+Snitch,T-Shirt,2XL,50,50,31.5,25.5,Relaxed,Garment,https://www.snitch.com/men-t-shirts/relaxed-fit-polo-core-lab-crochet-t-shirt-4mcrt0012-01/8814314324130/buy,Crochet Knit Core Lab Polo Tee
+Snitch,T-Shirt,XS,38,38,26,16.5,Regular,Garment,https://www.snitch.com/men-t-shirts/100-cotton-regular-fit-ribbed-t-shirt-4pl136-01/9233084580002/buy,Self-Design Flat Knit Polo Tee
+Snitch,T-Shirt,S,40,40,26.5,17.25,Regular,Garment,https://www.snitch.com/men-t-shirts/100-cotton-regular-fit-ribbed-t-shirt-4pl136-01/9233084580002/buy,Self-Design Flat Knit Polo Tee
+Snitch,T-Shirt,M,42,42,27.5,18,Regular,Garment,https://www.snitch.com/men-t-shirts/100-cotton-regular-fit-ribbed-t-shirt-4pl136-01/9233084580002/buy,Self-Design Flat Knit Polo Tee
+Snitch,T-Shirt,L,44,44,28,18.75,Regular,Garment,https://www.snitch.com/men-t-shirts/100-cotton-regular-fit-ribbed-t-shirt-4pl136-01/9233084580002/buy,Self-Design Flat Knit Polo Tee
+Snitch,T-Shirt,XL,46,46,29,19.5,Regular,Garment,https://www.snitch.com/men-t-shirts/100-cotton-regular-fit-ribbed-t-shirt-4pl136-01/9233084580002/buy,Self-Design Flat Knit Polo Tee
+Snitch,T-Shirt,S,42,42,29.5,22,Oversized,Garment,https://www.snitch.com/men-t-shirts/oversized-graphic-t-shirt-4rn0006-01/10436976476322/buy,Always On Point Oversized Tee
+Snitch,T-Shirt,M,44,44,29,22.5,Oversized,Garment,https://www.snitch.com/men-t-shirts/oversized-graphic-t-shirt-4rn0006-01/10436976476322/buy,Always On Point Oversized Tee
+Snitch,T-Shirt,L,46,46,30,23.5,Oversized,Garment,https://www.snitch.com/men-t-shirts/oversized-graphic-t-shirt-4rn0006-01/10436976476322/buy,Always On Point Oversized Tee
+Snitch,T-Shirt,XL,48,48,31,24.5,Oversized,Garment,https://www.snitch.com/men-t-shirts/oversized-graphic-t-shirt-4rn0006-01/10436976476322/buy,Always On Point Oversized Tee
+Snitch,T-Shirt,2XL,50,50,31.5,25.5,Oversized,Garment,https://www.snitch.com/men-t-shirts/oversized-graphic-t-shirt-4rn0006-01/10436976476322/buy,Always On Point Oversized Tee
+Snitch,T-Shirt,XS,36,36,26,15.5,Slim,Garment,https://www.snitch.com/men-t-shirts/green-embroidered-polo-slim-fit-t-shirt-4mst2660-01/8633961545890/buy,Tennis Club Green Embroidered Polo Tee
+Snitch,T-Shirt,S,38,38,27,16,Slim,Garment,https://www.snitch.com/men-t-shirts/green-embroidered-polo-slim-fit-t-shirt-4mst2660-01/8633961545890/buy,Tennis Club Green Embroidered Polo Tee
+Snitch,T-Shirt,M,40,40,28,16.5,Slim,Garment,https://www.snitch.com/men-t-shirts/green-embroidered-polo-slim-fit-t-shirt-4mst2660-01/8633961545890/buy,Tennis Club Green Embroidered Polo Tee
+Snitch,T-Shirt,L,42,42,29,17,Slim,Garment,https://www.snitch.com/men-t-shirts/green-embroidered-polo-slim-fit-t-shirt-4mst2660-01/8633961545890/buy,Tennis Club Green Embroidered Polo Tee
+Snitch,T-Shirt,XL,44,44,30,17.5,Slim,Garment,https://www.snitch.com/men-t-shirts/green-embroidered-polo-slim-fit-t-shirt-4mst2660-01/8633961545890/buy,Tennis Club Green Embroidered Polo Tee
+Snitch,T-Shirt,2XL,46,46,30.5,18,Slim,Garment,https://www.snitch.com/men-t-shirts/green-embroidered-polo-slim-fit-t-shirt-4mst2660-01/8633961545890/buy,Tennis Club Green Embroidered Polo Tee
+Souled Store,T-Shirt,XXS,40,40,26,19.75,Oversized,Garment,https://www.thesouledstore.com/product/marvel-human-torch-men-oversized-hs-t-shirts?gte=1,Marvel: Human Torch Oversized Tee
+Souled Store,T-Shirt,XS,42,42,26.5,20.5,Oversized,Garment,https://www.thesouledstore.com/product/marvel-human-torch-men-oversized-hs-t-shirts?gte=1,Marvel: Human Torch Oversized Tee
+Souled Store,T-Shirt,S,44,44,27.5,21.25,Oversized,Garment,https://www.thesouledstore.com/product/marvel-human-torch-men-oversized-hs-t-shirts?gte=1,Marvel: Human Torch Oversized Tee
+Souled Store,T-Shirt,M,46,46,28.5,22,Oversized,Garment,https://www.thesouledstore.com/product/marvel-human-torch-men-oversized-hs-t-shirts?gte=1,Marvel: Human Torch Oversized Tee
+Souled Store,T-Shirt,L,48,48,29,23,Oversized,Garment,https://www.thesouledstore.com/product/marvel-human-torch-men-oversized-hs-t-shirts?gte=1,Marvel: Human Torch Oversized Tee
+Souled Store,T-Shirt,XL,50,50,30,24,Oversized,Garment,https://www.thesouledstore.com/product/marvel-human-torch-men-oversized-hs-t-shirts?gte=1,Marvel: Human Torch Oversized Tee
+Souled Store,T-Shirt,2XL,52,52,30.5,25,Oversized,Garment,https://www.thesouledstore.com/product/marvel-human-torch-men-oversized-hs-t-shirts?gte=1,Marvel: Human Torch Oversized Tee
+Souled Store,T-Shirt,3XL,54,54,31,26,Oversized,Garment,https://www.thesouledstore.com/product/marvel-human-torch-men-oversized-hs-t-shirts?gte=1,Marvel: Human Torch Oversized Tee
+Souled Store,T-Shirt,XXS,34,34,25,16.25,Relaxed,Garment,https://www.thesouledstore.com/product/solids-brown-wood-men-relaxed-fit-t-shirts?gte=1,Cloudknit: Rich Brown Relaxed Fit Tee
+Souled Store,T-Shirt,XS,36,36,26,16.75,Relaxed,Garment,https://www.thesouledstore.com/product/solids-brown-wood-men-relaxed-fit-t-shirts?gte=1,Cloudknit: Rich Brown Relaxed Fit Tee
+Souled Store,T-Shirt,S,38,38,27,17.25,Relaxed,Garment,https://www.thesouledstore.com/product/solids-brown-wood-men-relaxed-fit-t-shirts?gte=1,Cloudknit: Rich Brown Relaxed Fit Tee
+Souled Store,T-Shirt,M,40,40,28,17.75,Relaxed,Garment,https://www.thesouledstore.com/product/solids-brown-wood-men-relaxed-fit-t-shirts?gte=1,Cloudknit: Rich Brown Relaxed Fit Tee
+Souled Store,T-Shirt,L,42,42,29,18.25,Relaxed,Garment,https://www.thesouledstore.com/product/solids-brown-wood-men-relaxed-fit-t-shirts?gte=1,Cloudknit: Rich Brown Relaxed Fit Tee
+Souled Store,T-Shirt,XL,45,45,30,19.25,Relaxed,Garment,https://www.thesouledstore.com/product/solids-brown-wood-men-relaxed-fit-t-shirts?gte=1,Cloudknit: Rich Brown Relaxed Fit Tee
+Souled Store,T-Shirt,2XL,47,47,30.5,19.75,Relaxed,Garment,https://www.thesouledstore.com/product/solids-brown-wood-men-relaxed-fit-t-shirts?gte=1,Cloudknit: Rich Brown Relaxed Fit Tee
+Souled Store,T-Shirt,3XL,49,49,30.5,20.25,Relaxed,Garment,https://www.thesouledstore.com/product/solids-brown-wood-men-relaxed-fit-t-shirts?gte=1,Cloudknit: Rich Brown Relaxed Fit Tee
+Souled Store,T-Shirt,XS,37,37,25.5,17,Regular,Garment,https://www.thesouledstore.com/product/iron-man-endgame-men-classic-fit-t-shirts?gte=1,Endgame: Iron Man Classic Fit Tee
+Souled Store,T-Shirt,S,39,39,26.5,17.5,Regular,Garment,https://www.thesouledstore.com/product/iron-man-endgame-men-classic-fit-t-shirts?gte=1,Endgame: Iron Man Classic Fit Tee
+Souled Store,T-Shirt,M,41,41,27.5,18,Regular,Garment,https://www.thesouledstore.com/product/iron-man-endgame-men-classic-fit-t-shirts?gte=1,Endgame: Iron Man Classic Fit Tee
+Souled Store,T-Shirt,L,43,43,28.5,18.5,Regular,Garment,https://www.thesouledstore.com/product/iron-man-endgame-men-classic-fit-t-shirts?gte=1,Endgame: Iron Man Classic Fit Tee
+Souled Store,T-Shirt,XL,46,46,29,19.5,Regular,Garment,https://www.thesouledstore.com/product/iron-man-endgame-men-classic-fit-t-shirts?gte=1,Endgame: Iron Man Classic Fit Tee
+Souled Store,T-Shirt,2XL,48,48,29.5,20,Regular,Garment,https://www.thesouledstore.com/product/iron-man-endgame-men-classic-fit-t-shirts?gte=1,Endgame: Iron Man Classic Fit Tee
+Souled Store,T-Shirt,3XL,50,50,29.5,20.5,Regular,Garment,https://www.thesouledstore.com/product/iron-man-endgame-men-classic-fit-t-shirts?gte=1,Endgame: Iron Man Classic Fit Tee
+Superdry,T-Shirt,XXS,34.5,34.5,26.8,15,Regular,Body,,
+Superdry,T-Shirt,XS,36.5,36.5,27,15.5,Regular,Body,,
+Superdry,T-Shirt,S,38.5,38.5,27.3,15.8,Regular,Body,,
+Superdry,T-Shirt,M,40.5,40.5,27.5,16,Regular,Body,,
+Superdry,T-Shirt,L,42.5,42.5,27.8,16.3,Regular,Body,,
+Superdry,T-Shirt,XL,44.5,44.5,28,16.8,Regular,Body,,
+Superdry,T-Shirt,2XL,46.5,46.5,28.3,17.5,Regular,Body,,
+Superdry,T-Shirt,3XL,48.5,48.5,28.5,18,Regular,Body,,
+Superdry,T-Shirt,4XL,50.5,50.5,28.8,18.5,Regular,Body,,
+Superdry,T-Shirt,XXS,38,38,26.8,17.5,Relaxed,Body,https://superdry.in/product/vl-tokyo-relaxed-tee-13458089,VL Tokyo Relaxed Tee
+Superdry,T-Shirt,XS,40,40,27,18,Relaxed,Body,https://superdry.in/product/vl-tokyo-relaxed-tee-13458089,VL Tokyo Relaxed Tee
+Superdry,T-Shirt,S,42,42,27.3,18.5,Relaxed,Body,https://superdry.in/product/vl-tokyo-relaxed-tee-13458089,VL Tokyo Relaxed Tee
+Superdry,T-Shirt,M,44,44,27.5,19,Relaxed,Body,https://superdry.in/product/vl-tokyo-relaxed-tee-13458089,VL Tokyo Relaxed Tee
+Superdry,T-Shirt,L,46,46,27.8,19.5,Relaxed,Body,https://superdry.in/product/vl-tokyo-relaxed-tee-13458089,VL Tokyo Relaxed Tee
+Superdry,T-Shirt,XL,48,48,28,20,Relaxed,Body,https://superdry.in/product/vl-tokyo-relaxed-tee-13458089,VL Tokyo Relaxed Tee
+Superdry,T-Shirt,2XL,50,50,28,20.5,Relaxed,Body,https://superdry.in/product/vl-tokyo-relaxed-tee-13458089,VL Tokyo Relaxed Tee
+Superdry,T-Shirt,3XL,52,52,28.5,21,Relaxed,Body,https://superdry.in/product/vl-tokyo-relaxed-tee-13458089,VL Tokyo Relaxed Tee
+Superdry,T-Shirt,4XL,54,54,28.8,21.5,Relaxed,Body,https://superdry.in/product/vl-tokyo-relaxed-tee-13458089,VL Tokyo Relaxed Tee
+TechnoSport,T-Shirt,S,39,39,27,19,Oversized,Garment,https://www.technosport.in/products/men-oversized-fit-crew-neck-tshirt-cloudflex-chocolate-a/11420,Men Solid Oversized Crew Neck Tee
+TechnoSport,T-Shirt,M,41,41,28,20,Oversized,Garment,https://www.technosport.in/products/men-oversized-fit-crew-neck-tshirt-cloudflex-chocolate-a/11420,Men Solid Oversized Crew Neck Tee
+TechnoSport,T-Shirt,L,43,43,29,21,Oversized,Garment,https://www.technosport.in/products/men-oversized-fit-crew-neck-tshirt-cloudflex-chocolate-a/11420,Men Solid Oversized Crew Neck Tee
+TechnoSport,T-Shirt,XL,46,46,30,22,Oversized,Garment,https://www.technosport.in/products/men-oversized-fit-crew-neck-tshirt-cloudflex-chocolate-a/11420,Men Solid Oversized Crew Neck Tee
+TechnoSport,T-Shirt,2XL,48,48,30,24,Oversized,Garment,https://www.technosport.in/products/men-oversized-fit-crew-neck-tshirt-cloudflex-chocolate-a/11420,Men Solid Oversized Crew Neck Tee
+TechnoSport,T-Shirt,S,38,38,28,17,Regular,Garment,https://www.technosport.in/products/men-regular-fit-round-neck-tshirt-technocool-plus-red-smudge/10902,Men Abstract Print Regular Fit Tee
+TechnoSport,T-Shirt,M,40,40,28,17,Regular,Garment,https://www.technosport.in/products/men-regular-fit-round-neck-tshirt-technocool-plus-red-smudge/10902,Men Abstract Print Regular Fit Tee
+TechnoSport,T-Shirt,L,42,42,29,18,Regular,Garment,https://www.technosport.in/products/men-regular-fit-round-neck-tshirt-technocool-plus-red-smudge/10902,Men Abstract Print Regular Fit Tee
+TechnoSport,T-Shirt,XL,44,44,30,18,Regular,Garment,https://www.technosport.in/products/men-regular-fit-round-neck-tshirt-technocool-plus-red-smudge/10902,Men Abstract Print Regular Fit Tee
+TechnoSport,T-Shirt,2XL,46,46,31,19,Regular,Garment,https://www.technosport.in/products/men-regular-fit-round-neck-tshirt-technocool-plus-red-smudge/10902,Men Abstract Print Regular Fit Tee
+TechnoSport,T-Shirt,S,37,37,27,16,Relaxed,Garment,https://www.technosport.in/products/men-relaxed-fit-crew-neck-tshirt-cloudflex-gulf-coast/10202,Men Oversized Drop-Shoulder Relaxed Fit Tee
+TechnoSport,T-Shirt,M,39,39,28,17,Relaxed,Garment,https://www.technosport.in/products/men-relaxed-fit-crew-neck-tshirt-cloudflex-gulf-coast/10202,Men Oversized Drop-Shoulder Relaxed Fit Tee
+TechnoSport,T-Shirt,L,41,41,29,17,Relaxed,Garment,https://www.technosport.in/products/men-relaxed-fit-crew-neck-tshirt-cloudflex-gulf-coast/10202,Men Oversized Drop-Shoulder Relaxed Fit Tee
+TechnoSport,T-Shirt,XL,43,43,30,17,Relaxed,Garment,https://www.technosport.in/products/men-relaxed-fit-crew-neck-tshirt-cloudflex-gulf-coast/10202,Men Oversized Drop-Shoulder Relaxed Fit Tee
+TechnoSport,T-Shirt,2XL,45,45,30,17,Relaxed,Garment,https://www.technosport.in/products/men-relaxed-fit-crew-neck-tshirt-cloudflex-gulf-coast/10202,Men Oversized Drop-Shoulder Relaxed Fit Tee
+TechnoSport,T-Shirt,S,37,37,27,16,Slim,Garment,https://www.technosport.in/products/men-slim-fit-round-neck-tshirt-technocool-plus-black/11694,Men Solid Slim Fit Round Neck Tee
+TechnoSport,T-Shirt,M,39,39,28,17,Slim,Garment,https://www.technosport.in/products/men-slim-fit-round-neck-tshirt-technocool-plus-black/11694,Men Solid Slim Fit Round Neck Tee
+TechnoSport,T-Shirt,L,41,41,29,17,Slim,Garment,https://www.technosport.in/products/men-slim-fit-round-neck-tshirt-technocool-plus-black/11694,Men Solid Slim Fit Round Neck Tee
+TechnoSport,T-Shirt,XL,43,43,30,17,Slim,Garment,https://www.technosport.in/products/men-slim-fit-round-neck-tshirt-technocool-plus-black/11694,Men Solid Slim Fit Round Neck Tee
+TechnoSport,T-Shirt,2XL,45,45,30,18,Slim,Garment,https://www.technosport.in/products/men-slim-fit-round-neck-tshirt-technocool-plus-black/11694,Men Solid Slim Fit Round Neck Tee
+TechnoSport,T-Shirt,3XL,48,48,31,19,Slim,Garment,https://www.technosport.in/products/men-slim-fit-round-neck-tshirt-technocool-plus-black/11694,Men Solid Slim Fit Round Neck Tee
+TechnoSport,T-Shirt,4XL,51,51,32,20,Slim,Garment,https://www.technosport.in/products/men-slim-fit-round-neck-tshirt-technocool-plus-black/11694,Men Solid Slim Fit Round Neck Tee
+TechnoSport,T-Shirt,5XL,54,54,32,21,Slim,Garment,https://www.technosport.in/products/men-slim-fit-round-neck-tshirt-technocool-plus-black/11694,Men Solid Slim Fit Round Neck Tee
+The Indian Garage Co.,T-Shirt,S,40,40,27.5,19.75,Relaxed,Garment,https://tigc.in/products/men-s-black-relaxed-fit-printed-casual-t-shirt-0825-rx-wbte-05,Black Relaxed Fit Ombre Printed Tee
+The Indian Garage Co.,T-Shirt,M,42,42,28,20.5,Relaxed,Garment,https://tigc.in/products/men-s-black-relaxed-fit-printed-casual-t-shirt-0825-rx-wbte-05,Black Relaxed Fit Ombre Printed Tee
+The Indian Garage Co.,T-Shirt,L,44,44,28.5,21.25,Relaxed,Garment,https://tigc.in/products/men-s-black-relaxed-fit-printed-casual-t-shirt-0825-rx-wbte-05,Black Relaxed Fit Ombre Printed Tee
+The Indian Garage Co.,T-Shirt,XL,46.5,46.5,29.25,22,Relaxed,Garment,https://tigc.in/products/men-s-black-relaxed-fit-printed-casual-t-shirt-0825-rx-wbte-05,Black Relaxed Fit Ombre Printed Tee
+The Indian Garage Co.,T-Shirt,2XL,49,49,30,22.75,Relaxed,Garment,https://tigc.in/products/men-s-black-relaxed-fit-printed-casual-t-shirt-0825-rx-wbte-05,Black Relaxed Fit Ombre Printed Tee
+The Indian Garage Co.,T-Shirt,S,40,40,27.5,17.25,Regular,Garment,https://tigc.in/products/aw23-otee-05-8-violet-lights,Men's Purple Regular Fit Solid Tee
+The Indian Garage Co.,T-Shirt,M,42,42,28,18,Regular,Garment,https://tigc.in/products/aw23-otee-05-8-violet-lights,Men's Purple Regular Fit Solid Tee
+The Indian Garage Co.,T-Shirt,L,44,44,28.5,18.75,Regular,Garment,https://tigc.in/products/aw23-otee-05-8-violet-lights,Men's Purple Regular Fit Solid Tee
+The Indian Garage Co.,T-Shirt,XL,46,46,29,19.5,Regular,Garment,https://tigc.in/products/aw23-otee-05-8-violet-lights,Men's Purple Regular Fit Solid Tee
+The Indian Garage Co.,T-Shirt,S,38.5,38.5,27.5,17.25,Slim,Garment,https://tigc.in/products/men-s-white-slim-fit-solid-casual-t-shirt-0126-sl-hl-te-01,Men's White Slim Fit Solid Tee
+The Indian Garage Co.,T-Shirt,M,40.5,40.5,28,18,Slim,Garment,https://tigc.in/products/men-s-white-slim-fit-solid-casual-t-shirt-0126-sl-hl-te-01,Men's White Slim Fit Solid Tee
+The Indian Garage Co.,T-Shirt,L,42.5,42.5,28.5,18.75,Slim,Garment,https://tigc.in/products/men-s-white-slim-fit-solid-casual-t-shirt-0126-sl-hl-te-01,Men's White Slim Fit Solid Tee
+The Indian Garage Co.,T-Shirt,XL,44.5,44.5,29,19.5,Slim,Garment,https://tigc.in/products/men-s-white-slim-fit-solid-casual-t-shirt-0126-sl-hl-te-01,Men's White Slim Fit Solid Tee
+The Indian Garage Co.,T-Shirt,2XL,46.5,46.5,29.5,20.25,Slim,Garment,https://tigc.in/products/men-s-white-slim-fit-solid-casual-t-shirt-0126-sl-hl-te-01,Men's White Slim Fit Solid Tee
+The Indian Garage Co.,T-Shirt,S,46,46,29,19.5,Oversized,Garment,https://tigc.in/products/men-half-sleeves-oversized-fit-rust-t-shirt-1224-tsrnof-10c-rust,Men's Rust Oversized Fit Flat Knit Tee
+The Indian Garage Co.,T-Shirt,M,48,48,29.8,20.5,Oversized,Garment,https://tigc.in/products/men-half-sleeves-oversized-fit-rust-t-shirt-1224-tsrnof-10c-rust,Men's Rust Oversized Fit Flat Knit Tee
+The Indian Garage Co.,T-Shirt,L,50,50,30.6,21.5,Oversized,Garment,https://tigc.in/products/men-half-sleeves-oversized-fit-rust-t-shirt-1224-tsrnof-10c-rust,Men's Rust Oversized Fit Flat Knit Tee
+The Indian Garage Co.,T-Shirt,XL,52,52,31.4,22.5,Oversized,Garment,https://tigc.in/products/men-half-sleeves-oversized-fit-rust-t-shirt-1224-tsrnof-10c-rust,Men's Rust Oversized Fit Flat Knit Tee
+The Indian Garage Co.,T-Shirt,2XL,54,54,32.2,23.5,Oversized,Garment,https://tigc.in/products/men-half-sleeves-oversized-fit-rust-t-shirt-1224-tsrnof-10c-rust,Men's Rust Oversized Fit Flat Knit Tee
+U.S. Polo Assn.,T-Shirt,XS,36,36,25,15.5,Regular,Garment,https://uspoloassn.in/products/menswear-solid-regular-fit-active-t-shirt-6rrtd65hv27,Solid Regular Fit Active Tee
+U.S. Polo Assn.,T-Shirt,S,38,38,26,16.5,Regular,Garment,https://uspoloassn.in/products/menswear-solid-regular-fit-active-t-shirt-6rrtd65hv27,Solid Regular Fit Active Tee
+U.S. Polo Assn.,T-Shirt,M,40,40,27,17.5,Regular,Garment,https://uspoloassn.in/products/menswear-solid-regular-fit-active-t-shirt-6rrtd65hv27,Solid Regular Fit Active Tee
+U.S. Polo Assn.,T-Shirt,L,42,42,28,18.5,Regular,Garment,https://uspoloassn.in/products/menswear-solid-regular-fit-active-t-shirt-6rrtd65hv27,Solid Regular Fit Active Tee
+U.S. Polo Assn.,T-Shirt,XL,44,44,29,19.5,Regular,Garment,https://uspoloassn.in/products/menswear-solid-regular-fit-active-t-shirt-6rrtd65hv27,Solid Regular Fit Active Tee
+U.S. Polo Assn.,T-Shirt,2XL,47,47,30,20.5,Regular,Garment,https://uspoloassn.in/products/menswear-solid-regular-fit-active-t-shirt-6rrtd65hv27,Solid Regular Fit Active Tee
+U.S. Polo Assn.,T-Shirt,3XL,50,50,31,21.5,Regular,Garment,https://uspoloassn.in/products/menswear-solid-regular-fit-active-t-shirt-6rrtd65hv27,Solid Regular Fit Active Tee
+U.S. Polo Assn.,T-Shirt,4XL,52,52,32,22.5,Regular,Garment,https://uspoloassn.in/products/menswear-solid-regular-fit-active-t-shirt-6rrtd65hv27,Solid Regular Fit Active Tee
+U.S. Polo Assn.,T-Shirt,5XL,54,54,33,23.5,Regular,Garment,https://uspoloassn.in/products/menswear-solid-regular-fit-active-t-shirt-6rrtd65hv27,Solid Regular Fit Active Tee
+U.S. Polo Assn.,T-Shirt,S,32,34,26,16.5,Comfort,Body,https://uspoloassn.in/products/menswear-crew-neck-comfort-fit-oee08-lounge-t-shirt-pack-of-1-pxrkldmd1x0,Crew Neck Comfort Fit OEE08 Lounge Tee
+U.S. Polo Assn.,T-Shirt,M,36,38,27,17.5,Comfort,Body,https://uspoloassn.in/products/menswear-crew-neck-comfort-fit-oee08-lounge-t-shirt-pack-of-1-pxrkldmd1x0,Crew Neck Comfort Fit OEE08 Lounge Tee
+U.S. Polo Assn.,T-Shirt,L,40,42,28,18,Comfort,Body,https://uspoloassn.in/products/menswear-crew-neck-comfort-fit-oee08-lounge-t-shirt-pack-of-1-pxrkldmd1x0,Crew Neck Comfort Fit OEE08 Lounge Tee
+U.S. Polo Assn.,T-Shirt,XL,44,46,29,19,Comfort,Body,https://uspoloassn.in/products/menswear-crew-neck-comfort-fit-oee08-lounge-t-shirt-pack-of-1-pxrkldmd1x0,Crew Neck Comfort Fit OEE08 Lounge Tee
+U.S. Polo Assn.,T-Shirt,2XL,48,50,30,19.5,Comfort,Body,https://uspoloassn.in/products/menswear-crew-neck-comfort-fit-oee08-lounge-t-shirt-pack-of-1-pxrkldmd1x0,Crew Neck Comfort Fit OEE08 Lounge Tee
+U.S. Polo Assn.,T-Shirt,S,38,38,26,16,Slim,Garment,https://uspoloassn.in/products/menswear-graphic-brand-printed-slim-fit-t-shirt-6skdl3sis4s,Graphic Brand Printed Slim Fit Tee
+U.S. Polo Assn.,T-Shirt,M,40,40,27,17,Slim,Garment,https://uspoloassn.in/products/menswear-graphic-brand-printed-slim-fit-t-shirt-6skdl3sis4s,Graphic Brand Printed Slim Fit Tee
+U.S. Polo Assn.,T-Shirt,L,42,42,28,18,Slim,Garment,https://uspoloassn.in/products/menswear-graphic-brand-printed-slim-fit-t-shirt-6skdl3sis4s,Graphic Brand Printed Slim Fit Tee
+U.S. Polo Assn.,T-Shirt,XL,44,44,29,19,Slim,Garment,https://uspoloassn.in/products/menswear-graphic-brand-printed-slim-fit-t-shirt-6skdl3sis4s,Graphic Brand Printed Slim Fit Tee
+U.S. Polo Assn.,T-Shirt,2XL,47,47,30,20,Slim,Garment,https://uspoloassn.in/products/menswear-graphic-brand-printed-slim-fit-t-shirt-6skdl3sis4s,Graphic Brand Printed Slim Fit Tee
+U.S. Polo Assn.,T-Shirt,3XL,50,50,31,21,Slim,Garment,https://uspoloassn.in/products/menswear-graphic-brand-printed-slim-fit-t-shirt-6skdl3sis4s,Graphic Brand Printed Slim Fit Tee
+U.S. Polo Assn.,T-Shirt,XS,18,18,25,13.5,Muscle,Garment,https://uspoloassn.in/products/menswear-graphic-brand-printed-muscle-fit-t-shirt-gn9rh3wbce3,Graphic Brand Printed Muscle Fit Tee
+U.S. Polo Assn.,T-Shirt,S,19,19,26,14.5,Muscle,Garment,https://uspoloassn.in/products/menswear-graphic-brand-printed-muscle-fit-t-shirt-gn9rh3wbce3,Graphic Brand Printed Muscle Fit Tee
+U.S. Polo Assn.,T-Shirt,M,20,20,27,15.5,Muscle,Garment,https://uspoloassn.in/products/menswear-graphic-brand-printed-muscle-fit-t-shirt-gn9rh3wbce3,Graphic Brand Printed Muscle Fit Tee
+U.S. Polo Assn.,T-Shirt,L,21,21,28,16.5,Muscle,Garment,https://uspoloassn.in/products/menswear-graphic-brand-printed-muscle-fit-t-shirt-gn9rh3wbce3,Graphic Brand Printed Muscle Fit Tee
+U.S. Polo Assn.,T-Shirt,XL,22,22,29,17.5,Muscle,Garment,https://uspoloassn.in/products/menswear-graphic-brand-printed-muscle-fit-t-shirt-gn9rh3wbce3,Graphic Brand Printed Muscle Fit Tee
+U.S. Polo Assn.,T-Shirt,2XL,23.5,23.5,30,18.5,Muscle,Garment,https://uspoloassn.in/products/menswear-graphic-brand-printed-muscle-fit-t-shirt-gn9rh3wbce3,Graphic Brand Printed Muscle Fit Tee
+U.S. Polo Assn.,T-Shirt,3XL,25,25,31,19.5,Muscle,Garment,https://uspoloassn.in/products/menswear-graphic-brand-printed-muscle-fit-t-shirt-gn9rh3wbce3,Graphic Brand Printed Muscle Fit Tee
+U.S. Polo Assn.,T-Shirt,4XL,26.3,26.3,31.5,20.3,Muscle,Garment,https://uspoloassn.in/products/menswear-graphic-brand-printed-muscle-fit-t-shirt-gn9rh3wbce3,Graphic Brand Printed Muscle Fit Tee
+U.S. Polo Assn.,T-Shirt,5XL,27.5,27.5,32,21,Muscle,Garment,https://uspoloassn.in/products/menswear-graphic-brand-printed-muscle-fit-t-shirt-gn9rh3wbce3,Graphic Brand Printed Muscle Fit Tee
+Van Heusen,T-Shirt,XS,37.01,37.01,26.38,16.14,Slim,Garment,https://vanheusenindia.abfrl.in/p/men-light-blue-solid-polo-neck-t-shirt-40222444.html?source=plp,The Iconic Polo in Light Blue
+Van Heusen,T-Shirt,S,38.98,38.98,27.17,16.93,Slim,Garment,https://vanheusenindia.abfrl.in/p/men-light-blue-solid-polo-neck-t-shirt-40222444.html?source=plp,The Iconic Polo in Light Blue
+Van Heusen,T-Shirt,M,40.94,40.94,27.95,17.72,Slim,Garment,https://vanheusenindia.abfrl.in/p/men-light-blue-solid-polo-neck-t-shirt-40222444.html?source=plp,The Iconic Polo in Light Blue
+Van Heusen,T-Shirt,L,42.91,42.91,28.74,18.5,Slim,Garment,https://vanheusenindia.abfrl.in/p/men-light-blue-solid-polo-neck-t-shirt-40222444.html?source=plp,The Iconic Polo in Light Blue
+Van Heusen,T-Shirt,XL,44.88,44.88,29.53,19.29,Slim,Garment,https://vanheusenindia.abfrl.in/p/men-light-blue-solid-polo-neck-t-shirt-40222444.html?source=plp,The Iconic Polo in Light Blue
+Van Heusen,T-Shirt,2XL,46.85,46.85,30.31,20.08,Slim,Garment,https://vanheusenindia.abfrl.in/p/men-light-blue-solid-polo-neck-t-shirt-40222444.html?source=plp,The Iconic Polo in Light Blue
+Van Heusen,T-Shirt,3XL,48.82,48.82,31.1,20.87,Slim,Garment,https://vanheusenindia.abfrl.in/p/men-light-blue-solid-polo-neck-t-shirt-40222444.html?source=plp,The Iconic Polo in Light Blue
+Van Heusen,T-Shirt,4XL,50.79,50.79,31.89,21.65,Slim,Garment,https://vanheusenindia.abfrl.in/p/men-light-blue-solid-polo-neck-t-shirt-40222444.html?source=plp,The Iconic Polo in Light Blue
+Van Heusen,T-Shirt,XS,36.22,36.22,25.98,,Regular,Garment,https://vanheusenindia.abfrl.in/p/men-beige-checked-casual-t-shirt-40623036.html?source=plp,Men Beige Solid Casual Tee
+Van Heusen,T-Shirt,S,38.19,38.19,26.77,,Regular,Garment,https://vanheusenindia.abfrl.in/p/men-beige-checked-casual-t-shirt-40623036.html?source=plp,Men Beige Solid Casual Tee
+Van Heusen,T-Shirt,M,40.16,40.16,27.56,,Regular,Garment,https://vanheusenindia.abfrl.in/p/men-beige-checked-casual-t-shirt-40623036.html?source=plp,Men Beige Solid Casual Tee
+Van Heusen,T-Shirt,L,42.13,42.13,28.35,,Regular,Garment,https://vanheusenindia.abfrl.in/p/men-beige-checked-casual-t-shirt-40623036.html?source=plp,Men Beige Solid Casual Tee
+Van Heusen,T-Shirt,XL,44.09,44.09,29.13,,Regular,Garment,https://vanheusenindia.abfrl.in/p/men-beige-checked-casual-t-shirt-40623036.html?source=plp,Men Beige Solid Casual Tee
+Van Heusen,T-Shirt,2XL,46.06,46.06,29.92,,Regular,Garment,https://vanheusenindia.abfrl.in/p/men-beige-checked-casual-t-shirt-40623036.html?source=plp,Men Beige Solid Casual Tee
+Van Heusen,T-Shirt,3XL,48.03,48.03,30.71,,Regular,Garment,https://vanheusenindia.abfrl.in/p/men-beige-checked-casual-t-shirt-40623036.html?source=plp,Men Beige Solid Casual Tee
+Westside,T-Shirt,XS,36,36,,17,Slim,Body,https://www.westside.com/products/wes-formals-dark-plum-knitted-slim-fit-t-shirt-301093776?Color=Purple&Size=S,WES Formals Dark Plum Slim-Fit Tee
+Westside,T-Shirt,S,38,38,,18,Slim,Body,https://www.westside.com/products/wes-formals-dark-plum-knitted-slim-fit-t-shirt-301093776?Color=Purple&Size=S,WES Formals Dark Plum Slim-Fit Tee
+Westside,T-Shirt,M,40,40,,18,Slim,Body,https://www.westside.com/products/wes-formals-dark-plum-knitted-slim-fit-t-shirt-301093776?Color=Purple&Size=S,WES Formals Dark Plum Slim-Fit Tee
+Westside,T-Shirt,L,42,42,,19,Slim,Body,https://www.westside.com/products/wes-formals-dark-plum-knitted-slim-fit-t-shirt-301093776?Color=Purple&Size=S,WES Formals Dark Plum Slim-Fit Tee
+Westside,T-Shirt,XL,44,44,,19,Slim,Body,https://www.westside.com/products/wes-formals-dark-plum-knitted-slim-fit-t-shirt-301093776?Color=Purple&Size=S,WES Formals Dark Plum Slim-Fit Tee
+Westside,T-Shirt,2XL,46,46,,20,Slim,Body,https://www.westside.com/products/wes-formals-dark-plum-knitted-slim-fit-t-shirt-301093776?Color=Purple&Size=S,WES Formals Dark Plum Slim-Fit Tee
+Westside,T-Shirt,3XL,48,48,,20,Slim,Body,https://www.westside.com/products/wes-formals-dark-plum-knitted-slim-fit-t-shirt-301093776?Color=Purple&Size=S,WES Formals Dark Plum Slim-Fit Tee
+Westside,T-Shirt,XS,36,36,,17,Relaxed,Body,https://www.westside.com/products/eta-light-taupe-textured-relaxed-fit-cotton-blend-t-shirt-301087918?Color=Beige&Size=XS,ETA Light Taupe Relaxed-Fit Tee
+Westside,T-Shirt,S,38,38,,18,Relaxed,Body,https://www.westside.com/products/eta-light-taupe-textured-relaxed-fit-cotton-blend-t-shirt-301087918?Color=Beige&Size=XS,ETA Light Taupe Relaxed-Fit Tee
+Westside,T-Shirt,M,40,40,,18,Relaxed,Body,https://www.westside.com/products/eta-light-taupe-textured-relaxed-fit-cotton-blend-t-shirt-301087918?Color=Beige&Size=XS,ETA Light Taupe Relaxed-Fit Tee
+Westside,T-Shirt,L,42,42,,19,Relaxed,Body,https://www.westside.com/products/eta-light-taupe-textured-relaxed-fit-cotton-blend-t-shirt-301087918?Color=Beige&Size=XS,ETA Light Taupe Relaxed-Fit Tee
+Westside,T-Shirt,XL,44,44,,19,Relaxed,Body,https://www.westside.com/products/eta-light-taupe-textured-relaxed-fit-cotton-blend-t-shirt-301087918?Color=Beige&Size=XS,ETA Light Taupe Relaxed-Fit Tee
+Westside,T-Shirt,2XL,46,46,,20,Relaxed,Body,https://www.westside.com/products/eta-light-taupe-textured-relaxed-fit-cotton-blend-t-shirt-301087918?Color=Beige&Size=XS,ETA Light Taupe Relaxed-Fit Tee
+Westside,T-Shirt,3XL,48,48,,20,Relaxed,Body,https://www.westside.com/products/eta-light-taupe-textured-relaxed-fit-cotton-blend-t-shirt-301087918?Color=Beige&Size=XS,ETA Light Taupe Relaxed-Fit Tee
+Wrogn,T-Shirt,S,38.5,38.5,28,16.25,Slim,Garment,https://wrogn.com/products/stealth-camo-active-tee-black-wts01hssl1262w,Stealth Camo Active Tee
+Wrogn,T-Shirt,M,40.5,40.5,28.5,16.75,Slim,Garment,https://wrogn.com/products/stealth-camo-active-tee-black-wts01hssl1262w,Stealth Camo Active Tee
+Wrogn,T-Shirt,L,42.5,42.5,29,17.25,Slim,Garment,https://wrogn.com/products/stealth-camo-active-tee-black-wts01hssl1262w,Stealth Camo Active Tee
+Wrogn,T-Shirt,XL,45.5,45.5,29.5,17.75,Slim,Garment,https://wrogn.com/products/stealth-camo-active-tee-black-wts01hssl1262w,Stealth Camo Active Tee
+Wrogn,T-Shirt,2XL,48.5,48.5,30,18.25,Slim,Garment,https://wrogn.com/products/stealth-camo-active-tee-black-wts01hssl1262w,Stealth Camo Active Tee
+Wrogn,T-Shirt,S,40,40,28.5,17.5,Comfort,Garment,https://wrogn.com/products/slim-fit-aop-t-shirt-off-white-wuts1025s-ns,Slim Fit AOP T-Shirt
+Wrogn,T-Shirt,M,42,42,29,18.5,Comfort,Garment,https://wrogn.com/products/slim-fit-aop-t-shirt-off-white-wuts1025s-ns,Slim Fit AOP T-Shirt
+Wrogn,T-Shirt,L,44,44,29.5,19.5,Comfort,Garment,https://wrogn.com/products/slim-fit-aop-t-shirt-off-white-wuts1025s-ns,Slim Fit AOP T-Shirt
+Wrogn,T-Shirt,XL,47,47,30,20.5,Comfort,Garment,https://wrogn.com/products/slim-fit-aop-t-shirt-off-white-wuts1025s-ns,Slim Fit AOP T-Shirt
+Wrogn,T-Shirt,2XL,50,50,30.5,21.5,Comfort,Garment,https://wrogn.com/products/slim-fit-aop-t-shirt-off-white-wuts1025s-ns,Slim Fit AOP T-Shirt
+Wrogn,T-Shirt,S,38.5,38.5,28,16.25,Oversized,Garment,https://wrogn.com/products/core-basics-oversized-fit-t-shirt-essential-black-wts01hssl1308w,Core Basics Oversized Fit Tee
+Wrogn,T-Shirt,M,40.5,40.5,28.5,16.75,Oversized,Garment,https://wrogn.com/products/core-basics-oversized-fit-t-shirt-essential-black-wts01hssl1308w,Core Basics Oversized Fit Tee
+Wrogn,T-Shirt,L,42.5,42.5,29,17.25,Oversized,Garment,https://wrogn.com/products/core-basics-oversized-fit-t-shirt-essential-black-wts01hssl1308w,Core Basics Oversized Fit Tee
+Wrogn,T-Shirt,XL,45.5,45.5,29.5,17.75,Oversized,Garment,https://wrogn.com/products/core-basics-oversized-fit-t-shirt-essential-black-wts01hssl1308w,Core Basics Oversized Fit Tee
+Wrogn,T-Shirt,2XL,48.5,48.5,30,18.25,Oversized,Garment,https://wrogn.com/products/core-basics-oversized-fit-t-shirt-essential-black-wts01hssl1308w,Core Basics Oversized Fit Tee
+Wrogn,T-Shirt,S,38.5,38.5,28,16.25,Regular,Garment,https://wrogn.com/products/basic-black-circles-graphic-t-shirt,Basic Black Circles Graphic Tee
+Wrogn,T-Shirt,M,40.5,40.5,28.5,16.75,Regular,Garment,https://wrogn.com/products/basic-black-circles-graphic-t-shirt,Basic Black Circles Graphic Tee
+Wrogn,T-Shirt,L,42.5,42.5,29,17.25,Regular,Garment,https://wrogn.com/products/basic-black-circles-graphic-t-shirt,Basic Black Circles Graphic Tee
+Wrogn,T-Shirt,XL,45.5,45.5,29.5,17.75,Regular,Garment,https://wrogn.com/products/basic-black-circles-graphic-t-shirt,Basic Black Circles Graphic Tee
+Wrogn,T-Shirt,2XL,48.5,48.5,30,18.25,Regular,Garment,https://wrogn.com/products/basic-black-circles-graphic-t-shirt,Basic Black Circles Graphic Tee
+Xyxx,T-Shirt,S,35,36,,,Regular,Body,,
+Xyxx,T-Shirt,M,37,38,,,Regular,Body,,
+Xyxx,T-Shirt,L,39,40,,,Regular,Body,,
+Xyxx,T-Shirt,XL,41,42,,,Regular,Body,,
+Xyxx,T-Shirt,2XL,43,44,,,Regular,Body,,

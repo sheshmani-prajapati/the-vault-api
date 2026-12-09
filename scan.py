@@ -168,7 +168,7 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
 
   function start(){
     var brands=Object.keys(META).sort();
-    var hit=brands.filter(function(b){return b.toLowerCase()===wantB.toLowerCase()})[0];
+    var nk=function(x){return String(x||'').toLowerCase().replace(/^the\s+/,'').replace(/[^a-z0-9]/g,'')};var hit=brands.filter(function(b){return nk(b)===nk(wantB)})[0];
     steps=hit?['ref','size','result']:['target','ref','size','result'];
     if(hit)TARGET=hit;
     STEP=0;REF=FIT=SIZE='';setAccent(TARGET);
@@ -222,12 +222,19 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
   }
   var deferred=null;
   window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;var b=document.getElementById('inst');if(b)b.hidden=false});
+  function otherFits(d){
+    var bf=d&&d.by_fit?d.by_fit:null;if(!bf)return '';
+    var keys=Object.keys(bf).filter(function(k){return k!==d.matched_fit});
+    if(!keys.length)return '';
+    return '<p class="lab" style="margin-top:18px">Other cuts from '+esc(TARGET||d.target_brand)+'</p><div class="chips">'+keys.map(function(k){return '<span class="chip">'+esc(k)+' · '+esc(bf[k])+'</span>'}).join('')+'</div>';
+  }
   function result(d){
     view.innerHTML='<div class="panel"><div class="reveal">'+
       '<p class="eyebrow">Your size in '+esc(TARGET||'this brand')+'</p>'+
       '<div class="ring"><svg viewBox="0 0 210 210"><circle class="tr" cx="105" cy="105" r="95"/><circle class="pr" cx="105" cy="105" r="95"/></svg><div class="sz">'+esc(d.recommended_size)+'</div></div>'+
       '<p class="based">Based on your '+esc(REF)+' '+esc(FIT)+' size '+esc(SIZE)+'</p>'+
       (d.warning?'<div class="note">'+esc(d.warning)+'</div>':'')+
+      otherFits(d)+
       '</div><button class="btn" id="again" type="button">Try another tee</button>'+
       '<button class="ghost" id="inst" type="button"'+(deferred?'':' hidden')+'>Add Vault to your home screen</button></div>';
     document.getElementById('again').onclick=function(){STEP=steps.indexOf('ref');SIZE='';render()};
