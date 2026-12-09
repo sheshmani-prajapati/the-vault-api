@@ -1,0 +1,106 @@
+﻿Issue,Brand,Fit,Size,Value,How it is handled
+Shoulder outside 13-23.5 in,Being Human,Regular,XL,23.6,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Regular,2XL,25.2,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Regular,3XL,26.4,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Regular,4XL,27.6,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Regular,5XL,28.7,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Semi,XL,23.6,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Semi,2XL,25.2,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Semi,3XL,26.4,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Semi,4XL,27.6,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Semi,5XL,28.7,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Oversized,XS,9.8,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Oversized,S,10.1,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Oversized,M,10.5,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Oversized,L,10.9,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Oversized,XL,11.3,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Oversized,2XL,11.7,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Oversized,3XL,12.1,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Easy,XL,23.6,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Easy,2XL,25.2,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Easy,3XL,26.4,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Easy,4XL,27.6,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Easy,5XL,28.7,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Slim,XL,23.6,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Slim,2XL,25.2,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Slim,3XL,26.4,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Slim,4XL,27.6,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Being Human,Slim,5XL,28.7,Engine ignores this shoulder value; sheet left unchanged.
+Chest under 30 in (looks like a flat pit-to-pit width),Flying Machine,Oversized,XS,21.75,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),Flying Machine,Oversized,S,22.75,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),Flying Machine,Oversized,M,23.75,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),Flying Machine,Oversized,L,24.75,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),Flying Machine,Oversized,XL,25.75,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),Flying Machine,Relaxed,XS,20.5,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),Flying Machine,Relaxed,S,21,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),Flying Machine,Relaxed,M,22,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),Flying Machine,Relaxed,L,23,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),Flying Machine,Relaxed,XL,24.5,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),Flying Machine,Relaxed,2XL,25.5,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),Flying Machine,Relaxed,3XL,26.5,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Shoulder outside 13-23.5 in,HIGHLANDER,Oversized,XL,24.5,Engine ignores this shoulder value; sheet left unchanged.
+Chest under 30 in (looks like a flat pit-to-pit width),HRX,Oversized,S,20.5,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),HRX,Oversized,M,21.5,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),HRX,Oversized,L,22.5,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),HRX,Oversized,XL,23.5,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),HRX,Oversized,2XL,24.5,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Shoulder outside 13-23.5 in,HRX,Oversized,2XL,24,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Levi's,Regular,5XL,24.75,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Levi's,Loose,2XL,24,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Levi's,Oversized,2XL,24,Engine ignores this shoulder value; sheet left unchanged.
+Length over 36 in,Pepe Jeans,Slim,3XL,58.3,Length is not used for matching; please check.
+Shoulder outside 13-23.5 in,Pepe Jeans,Oversized,2XL,24,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Pepe Jeans,Oversized,3XL,25,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Rare Rabbit,Oversized,3XL,24,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Roadster,Oversized,XL,23.6,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Roadster,Oversized,2XL,24.5,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Snitch,Relaxed,XL,24.5,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Snitch,Relaxed,2XL,25.5,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Snitch,Oversized,XL,24.5,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Snitch,Oversized,2XL,25.5,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Souled Store,Oversized,XL,24,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Souled Store,Oversized,2XL,25,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,Souled Store,Oversized,3XL,26,Engine ignores this shoulder value; sheet left unchanged.
+Shoulder outside 13-23.5 in,TechnoSport,Oversized,2XL,24,Engine ignores this shoulder value; sheet left unchanged.
+Chest under 30 in (looks like a flat pit-to-pit width),U.S. Polo Assn.,Muscle,XS,18,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),U.S. Polo Assn.,Muscle,S,19,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),U.S. Polo Assn.,Muscle,M,20,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),U.S. Polo Assn.,Muscle,L,21,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),U.S. Polo Assn.,Muscle,XL,22,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),U.S. Polo Assn.,Muscle,2XL,23.5,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),U.S. Polo Assn.,Muscle,3XL,25,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),U.S. Polo Assn.,Muscle,4XL,26.3,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Chest under 30 in (looks like a flat pit-to-pit width),U.S. Polo Assn.,Muscle,5XL,27.5,Engine doubles it for matching; sheet left unchanged. Please confirm.
+Measure Type blank,Being Human,Regular,(all sizes),,Engine treats blank as Garment. Please fill in.
+Measure Type blank,Being Human,Semi,(all sizes),,Engine treats blank as Garment. Please fill in.
+Measure Type blank,Being Human,Oversized,(all sizes),,Engine treats blank as Garment. Please fill in.
+Measure Type blank,Being Human,Moderno,(all sizes),,Engine treats blank as Garment. Please fill in.
+Measure Type blank,Being Human,Easy,(all sizes),,Engine treats blank as Garment. Please fill in.
+Measure Type blank,Being Human,Slim,(all sizes),,Engine treats blank as Garment. Please fill in.
+No Source URL,Bewakoof,Oversized,(all sizes),,Add the page link in the sheet.
+No Source URL,Bewakoof,Regular,(all sizes),,Add the page link in the sheet.
+No Source URL,Cult,Regular,(all sizes),,Add the page link in the sheet.
+No Source URL,Damensch,Regular,(all sizes),,Add the page link in the sheet.
+No Source URL,Flying Machine,Regular,(all sizes),,Add the page link in the sheet.
+No Source URL,Indian Terrain,Regular,(all sizes),,Add the page link in the sheet.
+No Source URL,Indian Terrain,Relaxed,(all sizes),,Add the page link in the sheet.
+No Source URL,Nobero,Regular,(all sizes),,Add the page link in the sheet.
+No Source URL,Superdry,Regular,(all sizes),,Add the page link in the sheet.
+No Source URL,Xyxx,Regular,(all sizes),,Add the page link in the sheet.
+Same chest chart used for several fits,Being Human,Regular / Semi / Easy / Slim,(all sizes),,Matches by chest give the same size in each; style notes still use the fit name. OK if the brand publishes one chart.
+Same chest chart used for several fits,CAHOOT,Oversized / Slim / Relaxed / Regular,(all sizes),,Matches by chest give the same size in each; style notes still use the fit name. OK if the brand publishes one chart.
+Same chest chart used for several fits,Crimsoune Club,Slim / Regular,(all sizes),,Matches by chest give the same size in each; style notes still use the fit name. OK if the brand publishes one chart.
+Same chest chart used for several fits,Flying Machine,Slim / Regular,(all sizes),,Matches by chest give the same size in each; style notes still use the fit name. OK if the brand publishes one chart.
+Same chest chart used for several fits,Jockey,Oversized / Relaxed,(all sizes),,Matches by chest give the same size in each; style notes still use the fit name. OK if the brand publishes one chart.
+Same chest chart used for several fits,Levi's,Loose / Oversized,(all sizes),,Matches by chest give the same size in each; style notes still use the fit name. OK if the brand publishes one chart.
+Same chest chart used for several fits,Louis Philippe,Oversized / Relaxed,(all sizes),,Matches by chest give the same size in each; style notes still use the fit name. OK if the brand publishes one chart.
+Same chest chart used for several fits,Max Fashion,Oversized / Regular,(all sizes),,Matches by chest give the same size in each; style notes still use the fit name. OK if the brand publishes one chart.
+Same chest chart used for several fits,Monte Carlo,Slim / Regular,(all sizes),,Matches by chest give the same size in each; style notes still use the fit name. OK if the brand publishes one chart.
+Same chest chart used for several fits,Rare Rabbit,Slim / Regular,(all sizes),,Matches by chest give the same size in each; style notes still use the fit name. OK if the brand publishes one chart.
+Same chest chart used for several fits,Rare Rabbit,Oversized / Relaxed,(all sizes),,Matches by chest give the same size in each; style notes still use the fit name. OK if the brand publishes one chart.
+Same chest chart used for several fits,Snitch,Relaxed / Oversized,(all sizes),,Matches by chest give the same size in each; style notes still use the fit name. OK if the brand publishes one chart.
+Same chest chart used for several fits,Westside,Slim / Relaxed,(all sizes),,Matches by chest give the same size in each; style notes still use the fit name. OK if the brand publishes one chart.
+Same chest chart used for several fits,Wrogn,Slim / Oversized / Regular,(all sizes),,Matches by chest give the same size in each; style notes still use the fit name. OK if the brand publishes one chart.
+Brand removed vs previous database,Campus Sutra,,,,"Not in the Master Sheet, so removed. Re-add to the sheet if you want it live."
+Brand removed vs previous database,Uniqlo,,,,"Not in the Master Sheet, so removed. Re-add to the sheet if you want it live."
+Brand added,CAHOOT,,,,New in the Master Sheet.

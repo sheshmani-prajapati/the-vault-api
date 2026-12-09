@@ -175,7 +175,7 @@
                 if(!vx_selBrand.value || !vx_selFit.value || !vx_selSize.value) { alert("Please select all options first."); return; }
                 vx_btnCalc.innerText = "Analyzing Match...";
                 try {
-                    const r = await fetch(`https://unity-sizing.onrender.com/get_fit?ref_brand=${vx_selBrand.value}&ref_fit=${vx_selFit.value}&ref_size=${vx_selSize.value}&target_brand=${vx_brand}&target_fit=Regular Fit`);
+                    const r = await fetch(`https://unity-sizing.onrender.com/get_fit?ref_brand=${encodeURIComponent(vx_selBrand.value)}&ref_fit=${encodeURIComponent(vx_selFit.value)}&ref_size=${encodeURIComponent(vx_selSize.value)}&target_brand=${encodeURIComponent(vx_brand)}&target_fit=Regular%20Fit`);
                     const d = await r.json();
                     if(r.ok) {
                         document.getElementById('vaultRecSize-' + vx_block).innerText = "SIZE " + d.recommended_size;
