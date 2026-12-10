@@ -44,7 +44,7 @@ MANIFEST = {
     ],
 }
 
-SW = r"""const V = 'vault-scan-v2';
+SW = r"""const V = 'vault-scan-v3';
 const SHELL = ['/scan', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -148,6 +148,7 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
   var view=document.getElementById('view'),dots=document.getElementById('dots');
   var uuid;try{uuid=localStorage.getItem('vx_uuid');if(!uuid){uuid='scan-'+Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('vx_uuid',uuid)}}catch(e){uuid='scan-'+Math.random().toString(36).slice(2)}
   function nk(x){return String(x||'').toLowerCase().replace(/^the\s+/,'').replace(/[^a-z0-9]/g,'')}
+  if(q.get('reset')){try{localStorage.removeItem('vx_name');localStorage.removeItem('vx_skip');sessionStorage.removeItem('vx_skip')}catch(e){}}
   var VNAME='',SRC=(q.get('ref')||q.get('src')||'').trim().slice(0,60);try{VNAME=localStorage.getItem('vx_name')||''}catch(e){}
   var QSID=null;function qtrack(ev,extra){try{var b=Object.assign({event:ev,visitor_id:uuid,session_id:QSID,brand:TARGET||wantB||null,store_id:STORE||null,product_id:PROD||null,is_pwa:(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||!!navigator.standalone,user_agent:navigator.userAgent,visitor_name:VNAME||null,src:SRC||null},extra||{});fetch('/qr_event',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b),keepalive:true}).then(function(r){return r.json()}).then(function(d){if(d&&d.session_id)QSID=d.session_id}).catch(function(){})}catch(e){}}
   function track(ev,result){try{if(ev==='size_calculated'){qtrack(ev,{ref_brand:REF,ref_fit:FIT,ref_size:SIZE,recommended_size:(result||'').replace(/^Rec: (\S+).*/,'$1')})}else{qtrack(ev)}}catch(e){}try{fetch('/sync_state',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({event:ev,product_id:PROD||'store-scan',brand:TARGET||'Unknown Brand',result:result||'N/A',uuid:uuid,price:0,name:PROD||('Store scan'+(STORE?' - '+STORE:'')),url:location.href}),keepalive:true}).catch(function(){})}catch(e){}}
@@ -297,7 +298,7 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
 
 @router.get("/scan", response_class=HTMLResponse)
 def scan_page():
-    return HTMLResponse(PAGE)
+    return HTMLResponse(PAGE, headers={"Cache-Control": "no-store"})
 
 
 @router.get("/manifest.webmanifest")
