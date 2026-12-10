@@ -19,7 +19,9 @@ Wire it up in api.py with two lines:
 """
 import os
 
-from fastapi import APIRouter
+import time
+from collections import defaultdict, deque
+from fastapi import APIRouter, Request
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, Response
 
 router = APIRouter()
@@ -145,8 +147,10 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
   var META=null,TARGET='',REF='',FIT='',SIZE='',STEP=0,steps=[];
   var view=document.getElementById('view'),dots=document.getElementById('dots');
   var uuid;try{uuid=localStorage.getItem('vx_uuid');if(!uuid){uuid='scan-'+Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('vx_uuid',uuid)}}catch(e){uuid='scan-'+Math.random().toString(36).slice(2)}
-  function track(ev,result){try{fetch('/sync_state',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({event:ev,product_id:PROD||'store-scan',brand:TARGET||'Unknown Brand',result:result||'N/A',uuid:uuid,price:0,name:PROD||('Store scan'+(STORE?' - '+STORE:'')),url:location.href}),keepalive:true}).catch(function(){})}catch(e){}}
   function nk(x){return String(x||'').toLowerCase().replace(/^the\s+/,'').replace(/[^a-z0-9]/g,'')}
+  var VNAME='',SRC=(q.get('ref')||q.get('src')||'').trim().slice(0,60);try{VNAME=localStorage.getItem('vx_name')||''}catch(e){}
+  var QSID=null;function qtrack(ev,extra){try{var b=Object.assign({event:ev,visitor_id:uuid,session_id:QSID,brand:TARGET||wantB||null,store_id:STORE||null,product_id:PROD||null,is_pwa:(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||!!navigator.standalone,user_agent:navigator.userAgent,visitor_name:VNAME||null,src:SRC||null},extra||{});fetch('/qr_event',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b),keepalive:true}).then(function(r){return r.json()}).then(function(d){if(d&&d.session_id)QSID=d.session_id}).catch(function(){})}catch(e){}}
+  function track(ev,result){try{if(ev==='size_calculated'){qtrack(ev,{ref_brand:REF,ref_fit:FIT,ref_size:SIZE,recommended_size:(result||'').replace(/^Rec: (\S+).*/,'$1')})}else{qtrack(ev)}}catch(e){}try{fetch('/sync_state',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({event:ev,product_id:PROD||'store-scan',brand:TARGET||'Unknown Brand',result:result||'N/A',uuid:uuid,price:0,name:PROD||('Store scan'+(STORE?' - '+STORE:'')),url:location.href}),keepalive:true}).catch(function(){})}catch(e){}}
   function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
   function hue(name){var h=0;for(var i=0;i<name.length;i++)h=(h*31+name.charCodeAt(i))%360;return h}
   function setAccent(b){document.documentElement.style.setProperty('--h',b?hue(b):160)}
@@ -175,8 +179,23 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
     steps=hit?['ref','size','result']:['target','ref','size','result'];
     if(hit)TARGET=hit;
     STEP=0;REF=FIT=SIZE='';setAccent(TARGET);
+    var skipped='';try{skipped=sessionStorage.getItem('vx_skip')||localStorage.getItem('vx_skip')||''}catch(e){}
+    if(!VNAME&&!skipped){nameScreen(function(){track('store_scan_opened','Scan Opened');render()});return}
     track('store_scan_opened','Scan Opened');
     render();
+  }
+  function nameScreen(done){
+    view.innerHTML='<div class="panel"><h1>Welcome</h1><p style="color:var(--muted);margin:0 0 14px">Add your first name so we know who is trying this. It is optional and you can skip it.</p><input class="search" id="nm" type="text" maxlength="40" placeholder="Your first name" autocomplete="given-name" aria-label="Your first name"><button class="btn" id="nmgo" type="button">Continue</button><button class="ghost" id="nmskip" type="button" style="width:100%;margin-top:10px">Skip</button><p class="note">We only use this to count who tried the size match. We never share it.</p></div>';
+    dots.innerHTML='';
+    function go(save){
+      var v=(document.getElementById('nm').value||'').trim().slice(0,40);
+      if(save&&v){VNAME=v;try{localStorage.setItem('vx_name',v)}catch(e){}}
+      else{try{localStorage.setItem('vx_skip','1')}catch(e){}}
+      paintDots();done();
+    }
+    document.getElementById('nmgo').onclick=function(){go(true)};
+    document.getElementById('nmskip').onclick=function(){go(false)};
+    document.getElementById('nm').onkeydown=function(e){if(e.key==='Enter')go(true)};
   }
 
   function head(eyebrow,title,lead){return '<p class="eyebrow">'+eyebrow+'</p><h1>'+title+'</h1><p class="lead">'+lead+'</p>'}
@@ -318,3 +337,75 @@ def icon_maskable():
 @router.get("/apple-touch-icon.png")
 def apple_icon():
     return _icon("apple-touch-icon.png")
+
+
+# --- QR interaction logging (separate from tracking_events, which the
+# Shopify widget and Chrome extension use) -------------------------------
+from typing import Optional
+from pydantic import BaseModel
+
+_QR_HITS = defaultdict(deque)
+_qr_db = None
+try:
+    from supabase import create_client
+    if os.getenv("SUPABASE_URL") and os.getenv("SUPABASE_KEY"):
+        _qr_db = create_client(os.getenv("SUPABASE_URL"), os.getenv("SUPABASE_KEY"))
+except Exception:
+    _qr_db = None
+
+
+class QREvent(BaseModel):
+    event: str
+    visitor_id: Optional[str] = None
+    session_id: Optional[str] = None
+    brand: Optional[str] = None
+    store_id: Optional[str] = None
+    product_id: Optional[str] = None
+    ref_brand: Optional[str] = None
+    ref_size: Optional[str] = None
+    ref_fit: Optional[str] = None
+    target_fit: Optional[str] = None
+    recommended_size: Optional[str] = None
+    confidence: Optional[float] = None
+    is_pwa: Optional[bool] = False
+    user_agent: Optional[str] = None
+    payload: Optional[dict] = None
+    visitor_name: Optional[str] = None
+    src: Optional[str] = None
+
+
+@router.post("/qr_event")
+async def qr_event(e: QREvent, request: Request):
+    """Record one QR/PWA interaction. Never raises to the shopper."""
+    if not _qr_db:
+        return {"status": "skipped"}
+    ip = (request.headers.get("x-forwarded-for") or (request.client.host if request.client else "?")).split(",")[0].strip()
+    now = time.time()
+    hits = _QR_HITS[ip]
+    while hits and now - hits[0] > 60:
+        hits.popleft()
+    if len(hits) >= 60:
+        return {"status": "rate_limited"}
+    hits.append(now)
+    if len(_QR_HITS) > 5000:
+        _QR_HITS.clear()
+    try:
+        sid = e.session_id
+        if not sid:
+            r = _qr_db.table("qr_sessions").insert({
+                "visitor_id": e.visitor_id, "brand": e.brand, "store_id": e.store_id,
+                "product_id": e.product_id, "is_pwa": bool(e.is_pwa),
+                "user_agent": (e.user_agent or "")[:300],
+                "visitor_name": (e.visitor_name or "").strip()[:40] or None,
+                "source": (e.src or "").strip()[:60] or None}).execute()
+            sid = r.data[0]["id"]
+        _qr_db.table("qr_events").insert({
+            "session_id": sid, "event": e.event[:60], "brand": e.brand,
+            "store_id": e.store_id, "product_id": e.product_id,
+            "ref_brand": e.ref_brand, "ref_size": e.ref_size, "ref_fit": e.ref_fit,
+            "target_brand": e.brand, "target_fit": e.target_fit,
+            "recommended_size": e.recommended_size, "confidence": e.confidence,
+            "payload": e.payload or {}}).execute()
+        return {"status": "ok", "session_id": sid}
+    except Exception:
+        return {"status": "error"}
