@@ -117,6 +117,8 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
 .sz{font-size:86px;font-weight:800;letter-spacing:-.03em;line-height:1;animation:pop .5s .45s cubic-bezier(.2,1.4,.4,1) both}
 @keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
 .based{color:var(--muted);font-size:14px;margin:0 0 6px}
+.reqbox{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);text-align:left}
+.reqbox .ghost{margin-top:10px;width:100%}
 .note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 15px;font-size:14px;margin:12px 0 0;text-align:left}
 .btn{font:inherit;font-weight:700;font-size:16px;width:100%;padding:16px;border:0;border-radius:14px;background:var(--ac);color:#06100c;cursor:pointer;margin-top:auto}
 .ghost{font:inherit;font-weight:600;font-size:15px;width:100%;padding:14px;border-radius:14px;border:1px solid var(--line);background:none;color:var(--fg);cursor:pointer;margin-top:10px}
@@ -144,6 +146,7 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
   var view=document.getElementById('view'),dots=document.getElementById('dots');
   var uuid;try{uuid=localStorage.getItem('vx_uuid');if(!uuid){uuid='scan-'+Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('vx_uuid',uuid)}}catch(e){uuid='scan-'+Math.random().toString(36).slice(2)}
   function track(ev,result){try{fetch('/sync_state',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({event:ev,product_id:PROD||'store-scan',brand:TARGET||'Unknown Brand',result:result||'N/A',uuid:uuid,price:0,name:PROD||('Store scan'+(STORE?' - '+STORE:'')),url:location.href}),keepalive:true}).catch(function(){})}catch(e){}}
+  function nk(x){return String(x||'').toLowerCase().replace(/^the\s+/,'').replace(/[^a-z0-9]/g,'')}
   function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
   function hue(name){var h=0;for(var i=0;i<name.length;i++)h=(h*31+name.charCodeAt(i))%360;return h}
   function setAccent(b){document.documentElement.style.setProperty('--h',b?hue(b):160)}
@@ -168,7 +171,7 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
 
   function start(){
     var brands=Object.keys(META).sort();
-    var nk=function(x){return String(x||'').toLowerCase().replace(/^the\s+/,'').replace(/[^a-z0-9]/g,'')};var hit=brands.filter(function(b){return nk(b)===nk(wantB)})[0];
+    var hit=brands.filter(function(b){return nk(b)===nk(wantB)})[0];
     steps=hit?['ref','size','result']:['target','ref','size','result'];
     if(hit)TARGET=hit;
     STEP=0;REF=FIT=SIZE='';setAccent(TARGET);
@@ -184,11 +187,11 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
     var s=steps[STEP],brands=Object.keys(META).sort(),h='';
     if(s==='target'){
       h='<div class="panel">'+head('Step '+(STEP+1)+' of '+steps.length,'Which brand are you<br>shopping?','Pick the brand on this tag.')+
-        '<input class="search" id="sr" type="search" placeholder="Search brands" autocomplete="off" aria-label="Search brands"><div class="chips" id="ch"></div></div>';
+        '<input class="search" id="sr" type="search" placeholder="Search brands" autocomplete="off" aria-label="Search brands"><div class="chips" id="ch"></div>'+reqBox()+'</div>';
       view.innerHTML=h;chips(brands,'',function(b){TARGET=b;setAccent(b);STEP++;render()});
     }else if(s==='ref'){
       h='<div class="panel">'+backBtn()+head('Step '+(STEP+1)+' of '+steps.length,TARGET?'Your size in '+esc(TARGET):'Your tee','Which brand do you wear now? Pick a tee you own and like the fit of.')+
-        '<input class="search" id="sr" type="search" placeholder="Search brands" autocomplete="off" aria-label="Search brands"><div class="chips" id="ch"></div></div>';
+        '<input class="search" id="sr" type="search" placeholder="Search brands" autocomplete="off" aria-label="Search brands"><div class="chips" id="ch"></div>'+reqBox()+'</div>';
       view.innerHTML=h;chips(brands.filter(function(b){return b!==TARGET||brands.length<2}),REF,function(b){REF=b;FIT='';SIZE='';var f=Object.keys(META[b]||{});if(f.length===1)FIT=f[0];STEP++;render()});
     }else if(s==='size'){
       var fits=Object.keys(META[REF]||{});
@@ -202,26 +205,49 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
       else sizes.forEach(function(z){var b=btn(z,z===SIZE);b.classList.add('big');b.onclick=function(){SIZE=z;calc()};se.appendChild(b)});
     }
     var bk=document.getElementById('bk');if(bk)bk.onclick=function(){STEP--;render()};
+    bindReq();
     var sr=document.getElementById('sr');
     if(sr){sr.addEventListener('input',function(){var t=sr.value.trim().toLowerCase();var list=Object.keys(META).sort().filter(function(b){return b.toLowerCase().indexOf(t)>-1});chips(list,s==='ref'?REF:'',s==='target'?function(b){TARGET=b;setAccent(b);STEP++;render()}:function(b){REF=b;FIT='';SIZE='';var f=Object.keys(META[b]||{});if(f.length===1)FIT=f[0];STEP++;render()})})}
   }
   function btn(t,sel){var b=document.createElement('button');b.type='button';b.className='chip'+(sel?' sel':'');b.textContent=t;return b}
-  function chips(list,sel,on){var ch=document.getElementById('ch');ch.innerHTML='';if(!list.length){ch.innerHTML='<span style="color:var(--muted);font-size:14px">No match. Try a different spelling.</span>';return}list.forEach(function(b){var e=btn(b,b===sel);e.onclick=function(){on(b)};ch.appendChild(e)})}
+  function chips(list,sel,on){var ch=document.getElementById('ch');ch.innerHTML='';if(!list.length){ch.innerHTML='<span style="color:var(--muted);font-size:14px">No match. Try a different spelling, or tell us below.</span>';return}list.forEach(function(b){var e=btn(b,b===sel);e.onclick=function(){on(b)};ch.appendChild(e)})}
 
   function calc(){
     loading('Matching your size','');
-    var url='/get_fit?ref_brand='+encodeURIComponent(REF)+'&ref_fit='+encodeURIComponent(FIT)+'&ref_size='+encodeURIComponent(SIZE)+'&target_brand='+encodeURIComponent(TARGET)+'&target_fit=Regular%20Fit';
-    fetch(url,{cache:'no-store'}).then(function(r){return r.ok?r.json():Promise.reject()}).then(function(d){
-      if(d&&d.recommended_size){STEP=steps.length-1;paintDots();result(d);track('size_calculated','Rec: '+d.recommended_size+' (from '+REF+')')}
-      else fail()
-    }).catch(fail);
+    var url='/get_fit?ref_brand='+encodeURIComponent(REF)+'&ref_fit='+encodeURIComponent(FIT)+'&ref_size='+encodeURIComponent(SIZE)+'&target_brand='+encodeURIComponent(TARGET)+'&target_fit=match';
+    fetch(url,{cache:'no-store'}).then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d}})}).then(function(x){
+      if(x.ok&&x.d&&x.d.recommended_size){STEP=steps.length-1;paintDots();result(x.d);track('size_calculated','Rec: '+x.d.recommended_size+' (from '+REF+')')}
+      else{fail(x.d);track('match_failed',(x.d&&x.d.code)||'error')}
+    }).catch(function(){fail(null)});
   }
-  function fail(){
-    view.innerHTML='<div class="panel"><div class="load"><p style="color:var(--fg);font-weight:600">We could not match that one</p><p style="font-size:14px">Try another tee you own.</p></div><button class="btn" id="again" type="button">Try another tee</button></div>';
+  function fail(d){
+    var msg=d&&typeof d.detail==='string'?d.detail.replace(/^Engine Error:\s*/,''):'We could not match that one.';
+    var code=d&&d.code,missing=code==='ref_brand_missing'||code==='target_brand_missing'||code==='ref_size_missing';
+    var hint=code==='size_too_small'?'Pick a different tee you own, or ask in store about this brand\'s larger sizes.':(missing?'':'Try another tee you own.');
+    view.innerHTML='<div class="panel"><div class="load"><p style="color:var(--fg);font-weight:600">'+esc(msg)+'</p>'+(hint?'<p style="font-size:14px">'+hint+'</p>':'')+'</div>'+(missing?reqBox():'')+'<button class="btn" id="again" type="button">Try another tee</button></div>';
     document.getElementById('again').onclick=function(){STEP=steps.indexOf('ref');SIZE='';render()};
+    bindReq();
   }
   var deferred=null;
   window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;var b=document.getElementById('inst');if(b)b.hidden=false});
+  function reqBox(){return '<div class="reqbox"><p class="lab">Can\'t find your brand?</p><p style="margin:0 0 10px;color:var(--muted);font-size:14px">Tell us which brand you wear and we will work on adding it.</p><input class="search" id="rq" type="text" maxlength="80" placeholder="Brand name" autocomplete="off" aria-label="Brand you wear"><button class="ghost" id="rqb" type="button">Request this brand</button><p class="note" id="rqm" role="status" hidden></p></div>'}
+  function bindReq(){
+    var b=document.getElementById('rqb');if(!b)return;
+    b.onclick=function(){
+      var i=document.getElementById('rq'),m=document.getElementById('rqm'),v=(i.value||'').trim();
+      function say(t){m.hidden=false;m.textContent=t}
+      if(!v){say('Type the brand name first.');return}
+      var hit=Object.keys(META||{}).filter(function(x){return nk(x)===nk(v)})[0];
+      if(hit){say(hit+' is already listed. Search for it above.');return}
+      b.disabled=true;
+      fetch('/brand_request',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({brand:v,shopping_brand:TARGET||null,fit:FIT||null,size:SIZE||null,uuid:uuid,store:STORE||null,source:'qr'})})
+        .then(function(r){if(!r.ok)throw 0;return r.json()})
+        .then(function(d){
+          if(d&&d.status==='listed'){say((d.brand||v)+' is already listed. Search for it above.');b.disabled=false;return}
+          say('Thanks. We have noted '+v+' and will work on adding it.');i.value='';track('brand_requested',v);
+        }).catch(function(){say('We could not send that. Please try again.');b.disabled=false});
+    };
+  }
   function otherFits(d){
     var bf=d&&d.by_fit?d.by_fit:null;if(!bf)return '';
     var keys=Object.keys(bf).filter(function(k){return k!==d.matched_fit});

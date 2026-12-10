@@ -1,5 +1,5 @@
 from fastapi import FastAPI, HTTPException, Request, Depends
-from fastapi.responses import HTMLResponse
+from fastapi.responses import HTMLResponse, JSONResponse
 from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.middleware.cors import CORSMiddleware
 import json
@@ -263,9 +263,66 @@ def score_rows(rows, ref_chest, ref_shoulder, offset):
             best, best_chest, best_score = row, t_chest, total
     return best, best_chest, best_score
 
+# --- BRAND REQUESTS (shoppers tell us which brand they wear that is not listed) ---
+class BrandRequest(BaseModel):
+    brand: str = Field(min_length=1, max_length=80)
+    shopping_brand: Optional[str] = Field(default=None, max_length=80)
+    fit: Optional[str] = Field(default=None, max_length=40)
+    size: Optional[str] = Field(default=None, max_length=12)
+    uuid: Optional[str] = Field(default=None, max_length=64)
+    store: Optional[str] = Field(default=None, max_length=80)
+    source: Optional[str] = Field(default="qr", max_length=20)
+
+@app.post("/brand_request")
+async def brand_request(req: BrandRequest, request: Request):
+    rate_limit(request, limit=10)
+    name = " ".join(req.brand.split())
+    if not name:
+        raise HTTPException(status_code=422, detail="Brand name is empty")
+    # Already listed? Tell the app so it can offer the brand instead of logging a request.
+    try:
+        listed = {brand_key(r.get("Brand")): safe_str(r.get("Brand")) for r in load_db()}
+        if brand_key(name) in listed:
+            return {"status": "listed", "brand": listed[brand_key(name)]}
+    except Exception:
+        pass
+    if supabase:
+        try:
+            supabase.table("brand_requests").insert({
+                "brand_requested": name,
+                "shopping_brand": req.shopping_brand,
+                "fit_label": req.fit,
+                "size_label": req.size,
+                "visitor_id": req.uuid,
+                "store_id": req.store,
+                "source": req.source or "qr",
+            }).execute()
+        except Exception as e:
+            print(f"Brand request error: {e}")
+    return {"status": "received"}
+
+class SizeError(Exception):
+    """A match failure the shopper can understand. `code` lets the UI react to it."""
+    def __init__(self, code, message, **extra):
+        super().__init__(message)
+        self.code, self.message, self.extra = code, message, extra
+
+def poss(name):
+    n = safe_str(name)
+    if n.lower().endswith("'s"):
+        return n
+    return n + ("'" if n.lower().endswith("s") else "'s")
+
+def article(word):
+    return "an" if safe_str(word)[:1].lower() in "aeiou" else "a"
+
+STYLE_MATCH = {"match", "auto", "same", "style", ""}
+
 # --- EXISTING ENDPOINTS ---
 @app.get("/get_fit")
 def check_fit(ref_brand: str, ref_size: str, ref_fit: str, target_brand: str, target_fit: str = "Regular Fit"):
+    """target_fit: a fit name, or "match" to get the target brand's cut closest to the style
+    of the tee the shopper already owns (what the QR page uses)."""
     try:
         db = load_db()
         if not db:
@@ -292,14 +349,17 @@ def check_fit(ref_brand: str, ref_size: str, ref_fit: str, target_brand: str, ta
         rfit, tfit = fit_key(ref_fit), fit_key(target_fit)
         rsize = size_key(ref_size)
 
-        # FIND ANCHOR: exact fit first, otherwise the brand's closest-to-regular cut in that size
-        ref_rows = [r for r in db if brand_key(r.get('Brand')) == rb and size_key(r.get('Size Label')) == rsize]
+        # FIND ANCHOR: the tee the shopper owns
+        ref_brand_rows = [r for r in db if brand_key(r.get('Brand')) == rb]
+        if not ref_brand_rows:
+            raise SizeError("ref_brand_missing", f"We don't have {safe_str(ref_brand)} in Vault yet.", brand=safe_str(ref_brand))
+        ref_rows = [r for r in ref_brand_rows if size_key(r.get('Size Label')) == rsize]
         ref_data = next((r for r in ref_rows if fit_key(r.get('Fit Type')) == rfit), None)
         exact_fit_found = ref_data is not None
         if ref_data is None and ref_rows:
             ref_data = min(ref_rows, key=lambda r: abs(fit_rank(r.get('Fit Type')) - fit_rank(ref_fit)))
         if ref_data is None:
-            raise ValueError(f"We don't have the exact data for {ref_brand.title()} {ref_size.upper()} yet.")
+            raise SizeError("ref_size_missing", f"{safe_str(ref_brand_rows[0].get('Brand'))} doesn't have a size {safe_str(ref_size).upper()} in our charts.", brand=safe_str(ref_brand))
 
         ref_true_inches = effective_chest(ref_data)
         if ref_true_inches is None:
@@ -307,42 +367,62 @@ def check_fit(ref_brand: str, ref_size: str, ref_fit: str, target_brand: str, ta
         ref_fit_label = display_fit(ref_data.get('Fit Type'))
         ref_rank = fit_rank(ref_data.get('Fit Type'))
         ref_shoulder = clean_shoulder(ref_data)
+        ref_brand_name = safe_str(ref_brand_rows[0].get('Brand'))
 
-        # FIND TARGET: the requested fit, or the nearest cut the brand actually makes
+        # FIND TARGET
         brand_rows = [r for r in db if brand_key(r.get('Brand')) == tb]
         if not brand_rows:
-            raise ValueError(f"We don't have {target_brand.title()} in the database yet.")
+            raise SizeError("target_brand_missing", f"We don't have {safe_str(target_brand)} in Vault yet.", brand=safe_str(target_brand))
+        brand_name = safe_str(brand_rows[0].get('Brand'))
         by_fit_rows = {}
         for r in brand_rows:
             by_fit_rows.setdefault(fit_key(r.get('Fit Type')), []).append(r)
 
-        fit_fallback_note = ""
-        if tfit in by_fit_rows:
-            chosen = tfit
-        else:
-            want = fit_rank(target_fit)
-            chosen = min(by_fit_rows, key=lambda f: (abs(fit_rank(f) - want), abs(fit_rank(f) - ref_rank)))
-            fit_fallback_note = f" ℹ️ {safe_str(brand_rows[0].get('Brand'))} doesn't list a {display_fit(target_fit)} cut, so we used its {display_fit(chosen)} chart."
+        style_match = tfit in STYLE_MATCH
+        want_rank = ref_rank if style_match else fit_rank(target_fit)
+        wanted_name = ref_fit_label if style_match else display_fit(target_fit)
+        preferred = rfit if style_match else tfit
 
-        best_match, winner_target_inches, _ = score_rows(by_fit_rows[chosen], ref_true_inches, ref_shoulder, community_offset_inches)
-        if not best_match:
-            raise ValueError(f"Could not calculate sizes for {target_brand.title()} {target_fit.title()}.")
+        # Order the brand's cuts: the requested one first, then by closeness in style (looser wins ties)
+        ordered = sorted(by_fit_rows, key=lambda f: (0 if f == preferred else 1, abs(fit_rank(f) - want_rank), -fit_rank(f)))
 
-        # DEALBREAKER
-        if winner_target_inches - ref_true_inches < -1.5:
-            raise ValueError(f"{target_brand.title()} does not manufacture a size large enough to match your {ref_brand.title()} {ref_size}.")
+        # Pick the first cut that has a big enough size (TYPE 2 handling)
+        chosen = best_match = winner_target_inches = None
+        skipped_for_size = None
+        for f in ordered:
+            m, c, _ = score_rows(by_fit_rows[f], ref_true_inches, ref_shoulder, community_offset_inches)
+            if m and c - ref_true_inches >= -1.5:
+                chosen, best_match, winner_target_inches = f, m, c
+                break
+            if skipped_for_size is None:
+                skipped_for_size = f
+        if best_match is None:
+            # No cut of this brand goes up to the shopper's chest
+            biggest = max(brand_rows, key=lambda r: (effective_chest(r) or 0))
+            shortfall = ref_true_inches - (effective_chest(biggest) or 0) + community_offset_inches
+            raise SizeError("size_too_small",
+                f"{poss(brand_name)} biggest size ({safe_str(biggest.get('Size Label')).upper()}) is about {max(shortfall, 0):.1f} in smaller than your {ref_brand_name} {safe_str(ref_size).upper()}, so we can't recommend a size that fits comfortably.",
+                brand=brand_name, largest_size=safe_str(biggest.get('Size Label')).upper(), shortfall_in=round(max(shortfall, 0), 1))
 
-        # WARNINGS (style notes use how loose each cut is, not just its name)
-        target_rank = fit_rank(best_match.get('Fit Type'))
-        rank_gap = target_rank - ref_rank
+        # NOTES
+        notes = []
+        chosen_label = display_fit(best_match.get('Fit Type'))
+        chosen_rank = fit_rank(best_match.get('Fit Type'))
+        if skipped_for_size and chosen != skipped_for_size:
+            notes.append(f"ℹ️ {poss(brand_name)} {display_fit(skipped_for_size)} chart doesn't go up to your size, so we used its {chosen_label} chart.")
+        elif chosen != preferred and abs(chosen_rank - want_rank) >= 0.5:
+            notes.append(f"ℹ️ {brand_name} doesn't make {article(wanted_name)} {wanted_name} cut. The closest is {chosen_label}.")
+        elif not style_match and chosen != tfit:
+            notes.append(f"ℹ️ {brand_name} doesn't list {article(wanted_name)} {wanted_name} cut, so we used its {chosen_label} chart.")
+
+        # STYLE NOTES (how loose each cut is, not just its name)
+        rank_gap = chosen_rank - ref_rank
         warning_message = "✨ Perfect Fit: The chest and style match your usual size beautifully."
         t_shoulder_val = clean_shoulder(best_match)
-        brand_name = safe_str(best_match.get('Brand'))
-
         if ref_shoulder and t_shoulder_val:
             s_diff = t_shoulder_val - ref_shoulder
             if s_diff > 2.0:
-                warning_message = f"👕 Style Note: This fits your chest, but features a trendy drop-shoulder. It will look intentionally baggier than your {ref_brand.title()} tee."
+                warning_message = f"👕 Style Note: This fits your chest, but features a trendy drop-shoulder. It will look intentionally baggier than your {ref_brand_name} tee."
             elif s_diff < -1.0:
                 warning_message = "⚠️ Style Note: This fits your chest, but the shoulders are cut narrower. It might feel slightly snug."
             elif rank_gap >= 1.5:
@@ -354,9 +434,24 @@ def check_fit(ref_brand: str, ref_size: str, ref_fit: str, target_brand: str, ta
         elif rank_gap <= -1.5:
             warning_message = "⚠️ Style Note: This matches your measurements, but it's a slimmer cut. It will hug your body tighter than you are used to."
 
+        # Smallest size already runs big (TYPE 2, other direction)
+        chosen_sizes = sorted(by_fit_rows[chosen], key=lambda r: size_sort(r.get('Size Label')))
+        recommended_key = size_key(best_match.get('Size Label'))
+        if chosen_sizes and size_key(chosen_sizes[0].get('Size Label')) == recommended_key and winner_target_inches - ref_true_inches >= 2.5:
+            heads_up = f"📏 Heads up: {poss(brand_name)} smallest {chosen_label} size runs about {winner_target_inches - ref_true_inches:.1f} in bigger than your usual, so it may feel loose."
+            warning_message = heads_up if warning_message.startswith("✨") else heads_up + " " + warning_message
+
+        # Wants a baggier cut than the brand makes (TYPE 1): suggest sizing up one size
+        size_up = None
+        if want_rank - chosen_rank >= 1.0:
+            keys = [size_key(r.get('Size Label')) for r in chosen_sizes]
+            if recommended_key in keys and keys.index(recommended_key) + 1 < len(keys):
+                size_up = keys[keys.index(recommended_key) + 1]
+                notes.append(f"👉 For a baggier look than {chosen_label}, size up to {size_up}.")
+
         if not exact_fit_found:
-            warning_message = f"💡 We based this on your {ref_brand.title()} ({ref_fit_label}) size. " + warning_message
-        warning_message += fit_fallback_note
+            warning_message = f"💡 We based this on your {ref_brand_name} ({ref_fit_label}) size. " + warning_message
+        warning_message += (" " + " ".join(notes) if notes else "")
         if community_insight:
             warning_message += community_insight
 
@@ -367,15 +462,20 @@ def check_fit(ref_brand: str, ref_size: str, ref_fit: str, target_brand: str, ta
             if m and c - ref_true_inches >= -1.5:
                 by_fit[display_fit(m.get('Fit Type'))] = size_key(m.get('Size Label'))
 
-        return {
+        resp = {
             "status": "success",
             "target_brand": brand_name,
-            "matched_fit": display_fit(best_match.get('Fit Type')),
+            "matched_fit": chosen_label,
             "recommended_size": safe_str(best_match.get('Size Label')).upper(),
             "by_fit": by_fit,
             "warning": warning_message
         }
+        if size_up:
+            resp["size_up"] = size_up
+        return resp
 
+    except SizeError as e:
+        return JSONResponse(status_code=400, content={"detail": e.message, "code": e.code, **e.extra})
     except Exception as e:
         print("CRASH LOG:", traceback.format_exc())
         raise HTTPException(status_code=400, detail=f"Engine Error: {str(e)}")

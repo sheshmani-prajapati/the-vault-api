@@ -175,7 +175,7 @@
                 if(!vx_selBrand.value || !vx_selFit.value || !vx_selSize.value) { alert("Please select all options first."); return; }
                 vx_btnCalc.innerText = "Analyzing Match...";
                 try {
-                    const r = await fetch(`https://unity-sizing.onrender.com/get_fit?ref_brand=${encodeURIComponent(vx_selBrand.value)}&ref_fit=${encodeURIComponent(vx_selFit.value)}&ref_size=${encodeURIComponent(vx_selSize.value)}&target_brand=${encodeURIComponent(vx_brand)}&target_fit=Regular%20Fit`);
+                    const r = await fetch(`https://unity-sizing.onrender.com/get_fit?ref_brand=${encodeURIComponent(vx_selBrand.value)}&ref_fit=${encodeURIComponent(vx_selFit.value)}&ref_size=${encodeURIComponent(vx_selSize.value)}&target_brand=${encodeURIComponent(vx_brand)}&target_fit=match`);
                     const d = await r.json();
                     if(r.ok) {
                         document.getElementById('vaultRecSize-' + vx_block).innerText = "SIZE " + d.recommended_size;
@@ -185,7 +185,7 @@
                         sessionStorage.setItem('vault_recommended_size', d.recommended_size);
                         vx_track('size_calculated', `Rec: ${d.recommended_size} (from ${vx_selBrand.value})`);
                     } else {
-                        alert("Error"); vx_btnCalc.innerText = "Calculate Exact Match";
+                        document.getElementById('vaultRecSize-' + vx_block).innerText = "No match"; document.getElementById('vaultRecWarning-' + vx_block).innerText = (d && typeof d.detail === "string") ? d.detail.replace(/^Engine Error:\s*/, "") : "We could not match that one."; document.getElementById('vaultResultBox-' + vx_block).style.display = 'block'; vx_btnCalc.innerText = "Calculate Exact Match";
                     }
                 } catch (error) { vx_btnCalc.innerText = "Calculate Exact Match"; }
             });
