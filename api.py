@@ -379,7 +379,7 @@ async def fit_feedback(f: FitFeedback, request: Request):
         return {"status": "saved"}
     except Exception as e:
         print(f"Feedback save error: {e}")
-        return {"status": "error"}
+        return JSONResponse(status_code=503, content={"status": "error"})
 
 
 class SizeError(Exception):
