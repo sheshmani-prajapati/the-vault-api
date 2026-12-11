@@ -8,6 +8,7 @@ from typing import Optional
 from supabase import create_client, Client
 import csv
 import os
+import datetime
 import re
 import traceback
 import hmac
@@ -301,6 +302,86 @@ async def brand_request(req: BrandRequest, request: Request):
             print(f"Brand request error: {e}")
     return {"status": "received"}
 
+# --- FIT FEEDBACK LOOP ---
+# Shoppers tell us how a recommendation fit; the engine nudges that brand + cut.
+FB_MIN_VOTES = 5        # no adjustment until this many shoppers voted
+FB_MAX_SHIFT_IN = 1.5   # never move the match by more than this
+FB_PRIOR = 10           # shrinkage: a few votes move the offset only a little
+_FB_CACHE = {"t": 0.0, "data": {}}
+
+
+def _fb_load():
+    """Per (brand, cut) vote counts from the fit_feedback_bias view, cached for 10 min."""
+    now = time.time()
+    if now - _FB_CACHE["t"] < 600:
+        return _FB_CACHE["data"]
+    data = _FB_CACHE["data"]
+    if supabase:
+        try:
+            fresh, start = {}, 0
+            while True:
+                res = supabase.table("fit_feedback_bias").select("*").range(start, start + 999).execute()
+                for r in res.data or []:
+                    fresh[(r["target_key"], r["fit_key"])] = (int(r["too_small"]), int(r["too_big"]), int(r["n"]))
+                if len(res.data or []) < 1000:
+                    break
+                start += 1000
+            data = fresh
+        except Exception as e:
+            print(f"Feedback load error: {e}")
+    _FB_CACHE["t"], _FB_CACHE["data"] = now, data
+    return data
+
+
+def fit_offset(target_key, cut_key):
+    """(offset in inches, vote count). Positive = the cut runs tight, so size up."""
+    small, big, n = _fb_load().get((target_key, fit_key(cut_key)), (0, 0, 0))
+    if n < FB_MIN_VOTES:
+        return 0.0, n
+    off = FB_MAX_SHIFT_IN * (small - big) / (n + FB_PRIOR)
+    return max(-FB_MAX_SHIFT_IN, min(FB_MAX_SHIFT_IN, off)), n
+
+
+class FitFeedback(BaseModel):
+    target_brand: str = Field(min_length=1, max_length=100)
+    matched_fit: str = Field(min_length=1, max_length=60)
+    rec_size: str = Field(min_length=1, max_length=10)
+    verdict: str = Field(pattern=r"^(too_small|perfect|too_big)$")
+    uuid: str = Field(min_length=1, max_length=64)
+    ref_brand: Optional[str] = Field(default=None, max_length=100)
+    ref_fit: Optional[str] = Field(default=None, max_length=60)
+    ref_size: Optional[str] = Field(default=None, max_length=10)
+    actual_size: Optional[str] = Field(default=None, max_length=10)
+    store: Optional[str] = Field(default=None, max_length=100)
+    source: Optional[str] = Field(default="qr", max_length=30)
+
+
+@app.post("/fit_feedback")
+async def fit_feedback(f: FitFeedback, request: Request):
+    """One vote per shopper per recommendation; a second vote replaces the first."""
+    rate_limit(request, limit=20)
+    tk = brand_key(f.target_brand)
+    if not any(brand_key(r.get("Brand")) == tk for r in load_db()):
+        return {"status": "ignored"}
+    if not supabase:
+        return {"status": "skipped"}
+    try:
+        supabase.table("fit_feedback").upsert({
+            "visitor_id": f.uuid, "target_brand": f.target_brand.strip(), "target_key": tk,
+            "matched_fit": f.matched_fit.strip(), "fit_key": fit_key(f.matched_fit),
+            "rec_size": f.rec_size.strip().upper(), "ref_brand": f.ref_brand, "ref_fit": f.ref_fit,
+            "ref_size": (f.ref_size or "").upper() or None, "verdict": f.verdict,
+            "actual_size": (f.actual_size or "").strip().upper() or None,
+            "store_id": f.store, "source": (f.source or "qr")[:30],
+            "updated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+        }, on_conflict="visitor_id,target_key,fit_key,rec_size").execute()
+        _FB_CACHE["t"] = 0.0
+        return {"status": "saved"}
+    except Exception as e:
+        print(f"Feedback save error: {e}")
+        return {"status": "error"}
+
+
 class SizeError(Exception):
     """A match failure the shopper can understand. `code` lets the UI react to it."""
     def __init__(self, code, message, **extra):
@@ -328,22 +409,7 @@ def check_fit(ref_brand: str, ref_size: str, ref_fit: str, target_brand: str, ta
         if not db:
             raise ValueError("The CSV file was found, but it appears to be empty.")
 
-        # --- THE COMMUNITY FLYWHEEL (CLOSED LOOP) ---
-        community_offset_inches = 0.0
         community_insight = ""
-        if supabase:
-            try:
-                res = supabase.table("tracking_events").select("result_text").eq("event_type", "verified_fit_feedback").ilike("brand_name", target_brand).execute()
-                tight_count = sum(1 for row in res.data if "Too Tight" in row.get("result_text", ""))
-                loose_count = sum(1 for row in res.data if "Too Loose" in row.get("result_text", ""))
-                raw_offset = (tight_count - loose_count) * 0.10
-                community_offset_inches = max(-1.5, min(1.5, raw_offset))
-                if community_offset_inches >= 0.4:
-                    community_insight = " 🔄 Community Data: Buyers report this brand runs tight. We mathematically sized you up."
-                elif community_offset_inches <= -0.4:
-                    community_insight = " 🔄 Community Data: Buyers report this brand runs large. We mathematically sized you down."
-            except Exception as e:
-                print(f"Flywheel Error: {e}")
 
         rb, tb = brand_key(ref_brand), brand_key(target_brand)
         rfit, tfit = fit_key(ref_fit), fit_key(target_fit)
@@ -390,7 +456,7 @@ def check_fit(ref_brand: str, ref_size: str, ref_fit: str, target_brand: str, ta
         chosen = best_match = winner_target_inches = None
         skipped_for_size = None
         for f in ordered:
-            m, c, _ = score_rows(by_fit_rows[f], ref_true_inches, ref_shoulder, community_offset_inches)
+            m, c, _ = score_rows(by_fit_rows[f], ref_true_inches, ref_shoulder, fit_offset(tb, f)[0])
             if m and c - ref_true_inches >= -1.5:
                 chosen, best_match, winner_target_inches = f, m, c
                 break
@@ -399,7 +465,7 @@ def check_fit(ref_brand: str, ref_size: str, ref_fit: str, target_brand: str, ta
         if best_match is None:
             # No cut of this brand goes up to the shopper's chest
             biggest = max(brand_rows, key=lambda r: (effective_chest(r) or 0))
-            shortfall = ref_true_inches - (effective_chest(biggest) or 0) + community_offset_inches
+            shortfall = ref_true_inches - (effective_chest(biggest) or 0)
             raise SizeError("size_too_small",
                 f"{poss(brand_name)} biggest size ({safe_str(biggest.get('Size Label')).upper()}) is about {max(shortfall, 0):.1f} in smaller than your {ref_brand_name} {safe_str(ref_size).upper()}, so we can't recommend a size that fits comfortably.",
                 brand=brand_name, largest_size=safe_str(biggest.get('Size Label')).upper(), shortfall_in=round(max(shortfall, 0), 1))
@@ -452,13 +518,21 @@ def check_fit(ref_brand: str, ref_size: str, ref_fit: str, target_brand: str, ta
         if not exact_fit_found:
             warning_message = f"💡 We based this on your {ref_brand_name} ({ref_fit_label}) size. " + warning_message
         warning_message += (" " + " ".join(notes) if notes else "")
-        if community_insight:
-            warning_message += community_insight
+        off_in, off_n = fit_offset(tb, chosen)
+        if abs(off_in) >= 0.4:
+            base_m, _, _ = score_rows(by_fit_rows[chosen], ref_true_inches, ref_shoulder, 0.0)
+            moved = base_m is not None and size_key(base_m.get('Size Label')) != recommended_key
+            tight = off_in > 0
+            who = f"{off_n} shoppers"
+            if moved:
+                warning_message += f" 🔄 {who} told us {poss(brand_name)} {chosen_label} runs {'tight' if tight else 'big'}, so we sized you {'up' if tight else 'down'}."
+            else:
+                warning_message += f" 🔄 {who} told us {poss(brand_name)} {chosen_label} runs {'tight' if tight else 'big'}. If you like it {'roomier' if tight else 'closer-fitting'}, consider the next size {'up' if tight else 'down'}."
 
         # Recommended size in every cut the target brand makes
         by_fit = {}
         for f, rows in by_fit_rows.items():
-            m, c, _ = score_rows(rows, ref_true_inches, ref_shoulder, community_offset_inches)
+            m, c, _ = score_rows(rows, ref_true_inches, ref_shoulder, fit_offset(tb, f)[0])
             if m and c - ref_true_inches >= -1.5:
                 by_fit[display_fit(m.get('Fit Type'))] = size_key(m.get('Size Label'))
 
@@ -532,8 +606,8 @@ async def shopify_refund_webhook(request: Request):
                 brand = line_item.get("vendor", "Unknown Brand")
                 product_id = str(line_item.get("product_id", ""))
                 
-                # We simulate catching a "Too Tight" reason from a return portal.
-                inferred_reason = "Too Tight" 
+                # A refund carries no fit reason, so it must not count as "too tight".
+                inferred_reason = "Returned"
                 
                 # 4. Inject straight into the Flywheel!
                 supabase.table("tracking_events").insert({

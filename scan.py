@@ -229,6 +229,7 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
     bindReq();
     var sr=document.getElementById('sr');
     if(sr){sr.addEventListener('input',function(){var t=sr.value.trim().toLowerCase();var list=Object.keys(META).sort().filter(function(b){return b.toLowerCase().indexOf(t)>-1});chips(list,s==='ref'?REF:'',s==='target'?function(b){TARGET=b;setAccent(b);STEP++;render()}:function(b){REF=b;FIT='';SIZE='';var f=Object.keys(META[b]||{});if(f.length===1)FIT=f[0];STEP++;render()})})}
+    if(STEP===0)pendingCard();
   }
   function btn(t,sel){var b=document.createElement('button');b.type='button';b.className='chip'+(sel?' sel':'');b.textContent=t;return b}
   function chips(list,sel,on){var ch=document.getElementById('ch');ch.innerHTML='';if(!list.length){ch.innerHTML='<span style="color:var(--muted);font-size:14px">No match. Try a different spelling, or tell us below.</span>';return}list.forEach(function(b){var e=btn(b,b===sel);e.onclick=function(){on(b)};ch.appendChild(e)})}
@@ -269,6 +270,45 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
         }).catch(function(){say('We could not send that. Please try again.');b.disabled=false});
     };
   }
+  var PEND_KEY='vx_pending';
+  function pendGet(){try{return JSON.parse(localStorage.getItem(PEND_KEY)||'[]')}catch(e){return []}}
+  function pendSet(a){try{localStorage.setItem(PEND_KEY,JSON.stringify(a.slice(-5)))}catch(e){}}
+  function pendAdd(d){var a=pendGet().filter(function(r){return !(r.tb===d.target_brand&&r.mf===d.matched_fit&&r.rs===d.recommended_size&&r.rb===REF&&r.rz===SIZE)});a.push({id:Date.now(),tb:d.target_brand,mf:d.matched_fit,rs:d.recommended_size,rb:REF,rf:FIT,rz:SIZE});pendSet(a);return a[a.length-1]}
+  function pendDone(id){pendSet(pendGet().filter(function(r){return r.id!==id}))}
+  function sendFb(rec,verdict,actual){
+    return fetch('/fit_feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({target_brand:rec.tb,matched_fit:rec.mf,rec_size:rec.rs,verdict:verdict,uuid:uuid,ref_brand:rec.rb,ref_fit:rec.rf,ref_size:rec.rz,actual_size:actual||null,store:STORE||null,source:'qr'})}).then(function(r){if(!r.ok)throw 0;return r.json()});
+  }
+  function fbHtml(rec,intro){
+    return '<div class="reqbox" id="fb"><p class="lab">'+intro+'</p><div class="chips" style="max-height:none;overflow:visible"><button class="chip" data-v="too_small" type="button">Too tight</button><button class="chip" data-v="perfect" type="button">Just right</button><button class="chip" data-v="too_big" type="button">Too loose</button></div></div>';
+  }
+  function bindFb(rec){
+    var box=document.getElementById('fb');if(!box)return;
+    var bs=box.querySelectorAll('[data-v]');
+    Array.prototype.forEach.call(bs,function(b){b.onclick=function(){
+      var v=b.getAttribute('data-v');
+      sendFb(rec,v).then(function(){
+        pendDone(rec.id);
+        if(v==='perfect'){box.innerHTML='<p class="note" role="status">Thanks. That helps the next shopper.</p>';return}
+        var sizes=((META[rec.tb]||{})[rec.mf])||[];
+        box.innerHTML='<p class="lab">Thanks. Which size fit you instead?</p><div class="chips" style="max-height:none;overflow:visible">'+sizes.map(function(z){return '<button class="chip" data-z="'+esc(z)+'" type="button">'+esc(z)+'</button>'}).join('')+'<button class="chip" data-z="" type="button">Not sure</button></div>';
+        Array.prototype.forEach.call(box.querySelectorAll('[data-z]'),function(c){c.onclick=function(){
+          var z=c.getAttribute('data-z');
+          (z?sendFb(rec,v,z):Promise.resolve()).catch(function(){}).then(function(){box.innerHTML='<p class="note" role="status">Thanks. That helps the next shopper.</p>'});
+        }});
+      }).catch(function(){var n=document.createElement('p');n.className='note';n.textContent='We could not save that. Please try again.';box.appendChild(n)});
+    }});
+    var later=document.getElementById('fbl');if(later)later.onclick=function(){box.remove()};
+  }
+  function pendingCard(){
+    var now=Date.now(),a=pendGet().filter(function(r){return now-r.id>600000&&now-r.id<2592000000});
+    if(!a.length||document.getElementById('fb'))return;
+    var rec=a[a.length-1],when=new Date(rec.id).toLocaleDateString(undefined,{day:'numeric',month:'short'});
+    var panel=view.querySelector('.panel');if(!panel)return;
+    var d=document.createElement('div');
+    d.innerHTML=fbHtml(rec,'On '+when+' we matched you to '+esc(rec.tb)+' '+esc(rec.mf)+' size '+esc(rec.rs)+'. How did it fit?');
+    var box=d.firstChild;box.style.marginTop='0';box.style.marginBottom='18px';box.style.paddingTop='0';box.style.borderTop='0';
+    panel.insertBefore(box,panel.firstChild);bindFb(rec);
+  }
   function otherFits(d){
     var bf=d&&d.by_fit?d.by_fit:null;if(!bf)return '';
     var keys=Object.keys(bf).filter(function(k){return k!==d.matched_fit});
@@ -282,10 +322,10 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
       '<p class="based">Based on your '+esc(REF)+' '+esc(FIT)+' size '+esc(SIZE)+'</p>'+
       (d.warning?'<div class="note">'+esc(d.warning)+'</div>':'')+
       otherFits(d)+
-      '</div>'+nameBox()+'<button class="btn" id="again" type="button">Try another tee</button>'+
+      '</div>'+fbHtml(null,'Tried it on? How does it fit?')+nameBox()+'<button class="btn" id="again" type="button">Try another tee</button>'+
       '<button class="ghost" id="inst" type="button"'+(deferred?'':' hidden')+'>Add Vault to your home screen</button></div>';
     document.getElementById('again').onclick=function(){STEP=steps.indexOf('ref');SIZE='';render()};
-    bindName();
+    var rec=pendAdd(d);bindFb(rec);bindName();
     document.getElementById('inst').onclick=function(){if(deferred){deferred.prompt();deferred=null;this.hidden=true}};
   }
 
