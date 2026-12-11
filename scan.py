@@ -180,23 +180,24 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
     steps=hit?['ref','size','result']:['target','ref','size','result'];
     if(hit)TARGET=hit;
     STEP=0;REF=FIT=SIZE='';setAccent(TARGET);
-    var skipped='';try{skipped=sessionStorage.getItem('vx_skip')||localStorage.getItem('vx_skip')||''}catch(e){}
-    if(!VNAME&&!skipped){nameScreen(function(){track('store_scan_opened','Scan Opened');render()});return}
     track('store_scan_opened','Scan Opened');
     render();
   }
-  function nameScreen(done){
-    view.innerHTML='<div class="panel"><h1>Welcome</h1><p style="color:var(--muted);margin:0 0 14px">Add your first name so we know who is trying this. It is optional and you can skip it.</p><input class="search" id="nm" type="text" maxlength="40" placeholder="Your first name" autocomplete="given-name" aria-label="Your first name"><button class="btn" id="nmgo" type="button">Continue</button><button class="ghost" id="nmskip" type="button" style="width:100%;margin-top:10px">Skip</button><p class="note">We only use this to count who tried the size match. We never share it.</p></div>';
-    dots.innerHTML='';
-    function go(save){
+  function nameBox(){
+    var skipped='';try{skipped=localStorage.getItem('vx_skip')||''}catch(e){}
+    if(VNAME||skipped)return '';
+    return '<div class="reqbox" id="nmbox"><p class="lab">Want us to remember you?</p><p style="margin:0 0 10px;color:var(--muted);font-size:14px">Add your first name. It is optional and we never share it.</p><input class="search" id="nm" type="text" maxlength="40" placeholder="Your first name" autocomplete="given-name" aria-label="Your first name"><button class="ghost" id="nmgo" type="button">Save name</button><button class="ghost" id="nmno" type="button">No thanks</button></div>';
+  }
+  function bindName(){
+    var go=document.getElementById('nmgo');if(!go)return;
+    var box=document.getElementById('nmbox');
+    go.onclick=function(){
       var v=(document.getElementById('nm').value||'').trim().slice(0,40);
-      if(save&&v){VNAME=v;try{localStorage.setItem('vx_name',v)}catch(e){}}
-      else{try{localStorage.setItem('vx_skip','1')}catch(e){}}
-      paintDots();done();
-    }
-    document.getElementById('nmgo').onclick=function(){go(true)};
-    document.getElementById('nmskip').onclick=function(){go(false)};
-    document.getElementById('nm').onkeydown=function(e){if(e.key==='Enter')go(true)};
+      if(!v){return}
+      VNAME=v;try{localStorage.setItem('vx_name',v)}catch(e){}
+      qtrack('name_added');box.innerHTML='<p class="note" role="status">Thanks, '+esc(v)+'.</p>';
+    };
+    document.getElementById('nmno').onclick=function(){try{localStorage.setItem('vx_skip','1')}catch(e){}box.remove()};
   }
 
   function head(eyebrow,title,lead){return '<p class="eyebrow">'+eyebrow+'</p><h1>'+title+'</h1><p class="lead">'+lead+'</p>'}
@@ -281,9 +282,10 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
       '<p class="based">Based on your '+esc(REF)+' '+esc(FIT)+' size '+esc(SIZE)+'</p>'+
       (d.warning?'<div class="note">'+esc(d.warning)+'</div>':'')+
       otherFits(d)+
-      '</div><button class="btn" id="again" type="button">Try another tee</button>'+
+      '</div>'+nameBox()+'<button class="btn" id="again" type="button">Try another tee</button>'+
       '<button class="ghost" id="inst" type="button"'+(deferred?'':' hidden')+'>Add Vault to your home screen</button></div>';
     document.getElementById('again').onclick=function(){STEP=steps.indexOf('ref');SIZE='';render()};
+    bindName();
     document.getElementById('inst').onclick=function(){if(deferred){deferred.prompt();deferred=null;this.hidden=true}};
   }
 
@@ -400,6 +402,9 @@ async def qr_event(e: QREvent, request: Request):
                 "visitor_name": (e.visitor_name or "").strip()[:40] or None,
                 "source": (e.src or "").strip()[:60] or None}).execute()
             sid = r.data[0]["id"]
+        nm = (e.visitor_name or "").strip()[:40]
+        if e.session_id and nm and e.visitor_id:
+            _qr_db.table("qr_sessions").update({"visitor_name": nm}).eq("id", e.session_id).eq("visitor_id", e.visitor_id).execute()
         _qr_db.table("qr_events").insert({
             "session_id": sid, "event": e.event[:60], "brand": e.brand,
             "store_id": e.store_id, "product_id": e.product_id,
