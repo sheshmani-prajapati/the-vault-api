@@ -202,18 +202,18 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
     setTimeout(function(){try{inp.focus()}catch(e){}},50);
   }
 
-  function head(eyebrow,title,lead){return '<p class="eyebrow">'+eyebrow+'</p><h1>'+title+'</h1><p class="lead">'+lead+'</p>'}
+  function head(eyebrow,title,lead){return '<p class="eyebrow">'+eyebrow+'</p><h1>'+title+'</h1>'+(lead?'<p class="lead">'+lead+'</p>':'')}
   function backBtn(){return STEP>0&&steps[STEP]!=='result'?'<button class="back" type="button" id="bk">← Back</button>':''}
 
   function render(){
     paintDots();
     var s=steps[STEP],brands=Object.keys(META).sort(),h='';
     if(s==='target'){
-      h='<div class="panel">'+head('Step '+(STEP+1)+' of '+(steps.length-1),'Which brand are you<br>buying?','Pick the brand whose tag you are looking at.')+
+      h='<div class="panel">'+head('Step '+(STEP+1)+' of '+(steps.length-1),'Which brand are you<br>shopping?','')+
         '<input class="search" id="sr" type="search" placeholder="Search brands" autocomplete="off" aria-label="Search brands"><div class="chips" id="ch"></div>'+reqBox()+'</div>';
       view.innerHTML=h;chips(brands,'',function(b){TARGET=b;setAccent(b);STEP++;render()});
     }else if(s==='ref'){
-      h='<div class="panel">'+backBtn()+head('Step '+(STEP+1)+' of '+(steps.length-1),'Which brand is the tee<br>you already own?',(TARGET?'Pick a tee that fits you well. We use its size to find your size in '+esc(TARGET)+'.':'Pick a tee that fits you well. We use its size to find your size in the new brand.'))+
+      h='<div class="panel">'+backBtn()+head('Step '+(STEP+1)+' of '+(steps.length-1),'Which brand fits<br>you the best?','')+
         '<input class="search" id="sr" type="search" placeholder="Search brands" autocomplete="off" aria-label="Search brands"><div class="chips" id="ch"></div>'+reqBox()+'</div>';
       view.innerHTML=h;chips(brands.filter(function(b){return b!==TARGET||brands.length<2}),REF,function(b){REF=b;FIT='';SIZE='';var f=Object.keys(META[b]||{});if(f.length===1)FIT=f[0];STEP++;render()});
     }else if(s==='size'){
