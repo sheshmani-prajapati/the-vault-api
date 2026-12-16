@@ -138,7 +138,7 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
 <div id="app">
   <div class="top"><div class="mark"><i>V</i>VAULT</div><div class="dots" id="dots" aria-hidden="true"></div></div>
   <div id="view"></div>
-  <p class="fine">We save the brand, fit and size you pick, not your name or contact details. The brand on the tag owns this data and Vault uses it to show your size.</p>
+  <p class="fine">We save your first name and the brand, fit and size you pick, and never ask for contact details. We do not share your name with brands. Vault uses this to show your size and improve matches.</p>
 </div>
 <script>
 (function(){
@@ -180,24 +180,26 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
     steps=hit?['ref','size','result']:['target','ref','size','result'];
     if(hit)TARGET=hit;
     STEP=0;REF=FIT=SIZE='';setAccent(TARGET);
+    if(!VNAME){nameScreen(function(){track('store_scan_opened','Scan Opened');render()});return}
     track('store_scan_opened','Scan Opened');
     render();
   }
-  function nameBox(){
-    var skipped='';try{skipped=localStorage.getItem('vx_skip')||''}catch(e){}
-    if(VNAME||skipped)return '';
-    return '<div class="reqbox" id="nmbox"><p class="lab">Want us to remember you?</p><p style="margin:0 0 10px;color:var(--muted);font-size:14px">Add your first name. It is optional and we never share it.</p><input class="search" id="nm" type="text" maxlength="40" placeholder="Your first name" autocomplete="given-name" aria-label="Your first name"><button class="ghost" id="nmgo" type="button">Save name</button><button class="ghost" id="nmno" type="button">No thanks</button></div>';
-  }
-  function bindName(){
-    var go=document.getElementById('nmgo');if(!go)return;
-    var box=document.getElementById('nmbox');
-    go.onclick=function(){
-      var v=(document.getElementById('nm').value||'').trim().slice(0,40);
-      if(!v){return}
-      VNAME=v;try{localStorage.setItem('vx_name',v)}catch(e){}
-      qtrack('name_added');box.innerHTML='<p class="note" role="status">Thanks, '+esc(v)+'.</p>';
-    };
-    document.getElementById('nmno').onclick=function(){try{localStorage.setItem('vx_skip','1')}catch(e){}box.remove()};
+  function nameScreen(done){
+    view.innerHTML='<div class="panel">'+head('Welcome','What should we call you?','Add your first name to start. It keeps your size checks together. We never share it.')+
+      '<input class="search" id="nm" type="text" maxlength="40" placeholder="Your first name" autocomplete="given-name" aria-label="Your first name"><button class="btn" id="nmgo" type="button" disabled>Start</button></div>';
+    dots.innerHTML='';
+    var inp=document.getElementById('nm'),go=document.getElementById('nmgo');
+    function ok(){return inp.value.trim().length>=2}
+    function submit(){
+      if(!ok())return;
+      VNAME=inp.value.trim().slice(0,40);
+      try{localStorage.setItem('vx_name',VNAME)}catch(e){}
+      paintDots();done();
+    }
+    inp.oninput=function(){go.disabled=!ok()};
+    inp.onkeydown=function(e){if(e.key==='Enter')submit()};
+    go.onclick=submit;
+    setTimeout(function(){try{inp.focus()}catch(e){}},50);
   }
 
   function head(eyebrow,title,lead){return '<p class="eyebrow">'+eyebrow+'</p><h1>'+title+'</h1><p class="lead">'+lead+'</p>'}
@@ -207,16 +209,16 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
     paintDots();
     var s=steps[STEP],brands=Object.keys(META).sort(),h='';
     if(s==='target'){
-      h='<div class="panel">'+head('Step '+(STEP+1)+' of '+steps.length,'Which brand are you<br>shopping?','Pick the brand on this tag.')+
+      h='<div class="panel">'+head('Step '+(STEP+1)+' of '+(steps.length-1),'Which brand are you<br>buying?','Pick the brand whose tag you are looking at.')+
         '<input class="search" id="sr" type="search" placeholder="Search brands" autocomplete="off" aria-label="Search brands"><div class="chips" id="ch"></div>'+reqBox()+'</div>';
       view.innerHTML=h;chips(brands,'',function(b){TARGET=b;setAccent(b);STEP++;render()});
     }else if(s==='ref'){
-      h='<div class="panel">'+backBtn()+head('Step '+(STEP+1)+' of '+steps.length,TARGET?'Your size in '+esc(TARGET):'Your tee','Which brand do you wear now? Pick a tee you own and like the fit of.')+
+      h='<div class="panel">'+backBtn()+head('Step '+(STEP+1)+' of '+(steps.length-1),'Which brand is the tee<br>you already own?',(TARGET?'Pick a tee that fits you well. We use its size to find your size in '+esc(TARGET)+'.':'Pick a tee that fits you well. We use its size to find your size in the new brand.'))+
         '<input class="search" id="sr" type="search" placeholder="Search brands" autocomplete="off" aria-label="Search brands"><div class="chips" id="ch"></div>'+reqBox()+'</div>';
       view.innerHTML=h;chips(brands.filter(function(b){return b!==TARGET||brands.length<2}),REF,function(b){REF=b;FIT='';SIZE='';var f=Object.keys(META[b]||{});if(f.length===1)FIT=f[0];STEP++;render()});
     }else if(s==='size'){
       var fits=Object.keys(META[REF]||{});
-      h='<div class="panel">'+backBtn()+head('Step '+(STEP+1)+' of '+steps.length,'Your '+esc(REF)+' size','Choose the fit and size you usually buy.')+
+      h='<div class="panel">'+backBtn()+head('Step '+(STEP+1)+' of '+(steps.length-1),'Which '+esc(REF)+' fit<br>and size is it?','Check the label on your '+esc(REF)+' tee, then tap the fit and size printed on it.')+
         (fits.length>1?'<p class="lab">Fit style</p><div class="chips" id="fits"></div>':'')+
         '<p class="lab">Size</p><div class="chips" id="szs"></div><p class="err" id="er" role="alert" hidden></p></div>';
       view.innerHTML=h;
@@ -252,7 +254,7 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
   }
   var deferred=null;
   window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;var b=document.getElementById('inst');if(b)b.hidden=false});
-  function reqBox(){return '<div class="reqbox"><p class="lab">Can\'t find your brand?</p><p style="margin:0 0 10px;color:var(--muted);font-size:14px">Tell us which brand you wear and we will work on adding it.</p><input class="search" id="rq" type="text" maxlength="80" placeholder="Brand name" autocomplete="off" aria-label="Brand you wear"><button class="ghost" id="rqb" type="button">Request this brand</button><p class="note" id="rqm" role="status" hidden></p></div>'}
+  function reqBox(){return '<div class="reqbox"><p class="lab">Can\'t find your brand?</p><p style="margin:0 0 10px;color:var(--muted);font-size:14px">Tell us the brand and we will work on adding it.</p><input class="search" id="rq" type="text" maxlength="80" placeholder="Brand name" autocomplete="off" aria-label="Brand you wear"><button class="ghost" id="rqb" type="button">Request this brand</button><p class="note" id="rqm" role="status" hidden></p></div>'}
   function bindReq(){
     var b=document.getElementById('rqb');if(!b)return;
     b.onclick=function(){
@@ -322,10 +324,10 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
       '<p class="based">Based on your '+esc(REF)+' '+esc(FIT)+' size '+esc(SIZE)+'</p>'+
       (d.warning?'<div class="note">'+esc(d.warning)+'</div>':'')+
       otherFits(d)+
-      '</div>'+fbHtml(null,'Tried it on? How does it fit?')+nameBox()+'<button class="btn" id="again" type="button">Try another tee</button>'+
+      '</div>'+fbHtml(null,'Tried it on? How does it fit?')+'<button class="btn" id="again" type="button">Try another tee</button>'+
       '<button class="ghost" id="inst" type="button"'+(deferred?'':' hidden')+'>Add Vault to your home screen</button></div>';
     document.getElementById('again').onclick=function(){STEP=steps.indexOf('ref');SIZE='';render()};
-    var rec=pendAdd(d);bindFb(rec);bindName();
+    var rec=pendAdd(d);bindFb(rec);
     document.getElementById('inst').onclick=function(){if(deferred){deferred.prompt();deferred=null;this.hidden=true}};
   }
 
