@@ -218,7 +218,7 @@ h1{margin:0 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.02em}
       view.innerHTML=h;chips(brands.filter(function(b){return b!==TARGET||brands.length<2}),REF,function(b){REF=b;FIT='';SIZE='';var f=Object.keys(META[b]||{});if(f.length===1)FIT=f[0];STEP++;render()});
     }else if(s==='size'){
       var fits=Object.keys(META[REF]||{});
-      h='<div class="panel">'+backBtn()+head('Step '+(STEP+1)+' of '+(steps.length-1),'Which '+esc(REF)+' fit<br>and size is it?','Check the label on your '+esc(REF)+' tee, then tap the fit and size printed on it.')+
+      h='<div class="panel">'+backBtn()+head('Step '+(STEP+1)+' of '+(steps.length-1),'What fit and size do you<br>wear in '+esc(REF)+'?','')+
         (fits.length>1?'<p class="lab">Fit style</p><div class="chips" id="fits"></div>':'')+
         '<p class="lab">Size</p><div class="chips" id="szs"></div><p class="err" id="er" role="alert" hidden></p></div>';
       view.innerHTML=h;
