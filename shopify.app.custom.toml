@@ -16,3 +16,5 @@ redirect_urls = [ ]
 
 [webhooks]
 api_version = "2026-10"
+[network_access]
+allowed_sources = ["https://unity-sizing.onrender.com"]
