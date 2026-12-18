@@ -1,0 +1,49 @@
+name: Deploy Shopify app
+
+# Pushing to main releases the storefront extension and app config to every
+# store that has installed the app. The Python API deploys separately: Render
+# auto-deploys main on every commit.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "extensions/**"
+      - "shopify.app.production.toml"
+      - ".github/workflows/shopify-deploy.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: shopify-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refuse to deploy an incomplete extension
+        run: |
+          # Stores already use the vault_bracketing block. Releasing an extension
+          # version without it would remove that block from every store.
+          if ! ls extensions/*/blocks/vault_bracketing.liquid >/dev/null 2>&1; then
+            echo "::error::extensions/*/blocks/vault_bracketing.liquid is missing. Copy your full local extension folder into extensions/ before deploying."
+            exit 1
+          fi
+          if grep -q REPLACE_WITH_CLIENT_ID shopify.app.production.toml; then
+            echo "::error::shopify.app.production.toml still has the placeholder client_id. Run 'shopify app config link' and commit the result."
+            exit 1
+          fi
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install Shopify CLI
+        run: npm install -g @shopify/cli@latest
+
+      - name: Deploy
+        env:
+          SHOPIFY_SERVICE_ACCOUNT_TOKEN: ${{ secrets.SHOPIFY_SERVICE_ACCOUNT_TOKEN }}
+          COMMIT_URL: ${{ github.server_url }}/${{ github.repository }}/commit/${{ github.sha }}
+        run: shopify app deploy --config production --allow-updates --source-control-url "$COMMIT_URL"
