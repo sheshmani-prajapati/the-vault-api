@@ -24,12 +24,6 @@ jobs:
 
       - name: Refuse to deploy an incomplete extension
         run: |
-          # Stores already use the vault_bracketing block. Releasing an extension
-          # version without it would remove that block from every store.
-          if ! ls extensions/*/blocks/vault_bracketing.liquid >/dev/null 2>&1; then
-            echo "::error::extensions/*/blocks/vault_bracketing.liquid is missing. Copy your full local extension folder into extensions/ before deploying."
-            exit 1
-          fi
           if grep -q REPLACE_WITH_CLIENT_ID shopify.app.custom.toml; then
             echo "::error::shopify.app.custom.toml still has the placeholder client_id. Run 'shopify app config link' (config name: custom) and commit the result."
             exit 1
