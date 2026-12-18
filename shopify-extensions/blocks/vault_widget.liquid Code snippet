@@ -75,6 +75,40 @@
             }).catch(e => console.error("💥 [Vault Error]:", e));
         }
 
+        // --- Same logging pipeline as the QR /scan page ---------------------------------
+        // Size-match events go to /qr_event (tables qr_sessions + qr_events) and are mirrored
+        // to /sync_state (tracking_events), exactly as scan.py does. One page view = one
+        // session. Calls are queued so a slow first call (Render cold start) cannot create a
+        // second session. Bracketing events are NOT routed here; they keep using vx_track.
+        const vx_store = "{{ shop.permanent_domain }}";
+        let vx_qsid = null;
+        let vx_qchain = Promise.resolve();
+        let vx_open_logged = false;
+        function vx_qtrack(evName, extra) {
+            vx_qchain = vx_qchain.then(function() {
+                const ctl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+                const timer = ctl ? setTimeout(function() { ctl.abort(); }, 90000) : null;
+                return fetch('https://unity-sizing.onrender.com/qr_event', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    keepalive: true,
+                    signal: ctl ? ctl.signal : undefined,
+                    body: JSON.stringify(Object.assign({
+                        event: evName, visitor_id: vx_user_token, session_id: vx_qsid,
+                        brand: vx_brand || null, store_id: vx_store || null, product_id: vx_prod_id,
+                        is_pwa: false, user_agent: navigator.userAgent, src: 'shopify_widget'
+                    }, extra || {}))
+                }).then(function(r) { return r.json(); })
+                  .then(function(d) { if (d && d.session_id) vx_qsid = d.session_id; })
+                  .catch(function() {})
+                  .then(function() { if (timer) clearTimeout(timer); });
+            });
+        }
+        function vx_log(evName, evResult, extra) {
+            vx_track(evName, evResult);
+            vx_qtrack(evName, extra);
+        }
+
         const vx_btnToggle = document.getElementById('vaultToggleBtn-' + vx_block);
         const vx_modalBox = document.getElementById('vaultModal-' + vx_block);
         const vx_btnCalc = document.getElementById('vaultCalculateBtn-' + vx_block);
@@ -82,11 +116,15 @@
         const vx_selFit = document.getElementById('refFit-' + vx_block);
         const vx_selSize = document.getElementById('refSize-' + vx_block);
 
-        vx_track('widget_rendered', "Impression Logged");
+        vx_log('widget_rendered', "Impression Logged");
 
         if (vx_btnToggle && vx_modalBox) {
             vx_btnToggle.addEventListener('click', function(e) {
                 e.stopPropagation(); vx_modalBox.classList.toggle('open');
+                if (vx_modalBox.classList.contains('open') && !vx_open_logged) {
+                    vx_open_logged = true;
+                    vx_log('widget_opened', "Widget Opened");
+                }
             });
         }
 
@@ -183,8 +221,12 @@
                         document.getElementById('vaultResultBox-' + vx_block).style.display = 'block';
                         vx_btnCalc.innerText = "Calculate Exact Match";
                         sessionStorage.setItem('vault_recommended_size', d.recommended_size);
-                        vx_track('size_calculated', `Rec: ${d.recommended_size} (from ${vx_selBrand.value})`);
+                        vx_log('size_calculated', `Rec: ${d.recommended_size} (from ${vx_selBrand.value})`, {
+                            ref_brand: vx_selBrand.value, ref_fit: vx_selFit.value, ref_size: vx_selSize.value,
+                            recommended_size: String(d.recommended_size)
+                        });
                     } else {
+                        vx_log('match_failed', (d && d.code) || 'error');
                         document.getElementById('vaultRecSize-' + vx_block).innerText = "No match"; document.getElementById('vaultRecWarning-' + vx_block).innerText = (d && typeof d.detail === "string") ? d.detail.replace(/^Engine Error:\s*/, "") : "We could not match that one."; document.getElementById('vaultResultBox-' + vx_block).style.display = 'block'; vx_btnCalc.innerText = "Calculate Exact Match";
                     }
                 } catch (error) { vx_btnCalc.innerText = "Calculate Exact Match"; }
