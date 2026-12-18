@@ -24,6 +24,9 @@ app = FastAPI(title="The Vault API - v3.5 (With Persistent Supabase)")
 from scan import router as scan_router
 app.include_router(scan_router)
 
+from shopify_app import router as shopify_app_router
+app.include_router(shopify_app_router)
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"], 
