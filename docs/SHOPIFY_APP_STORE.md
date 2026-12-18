@@ -1,5 +1,19 @@
 # Shopify App Store: how The Vault ships
 
+## Current path: custom distribution (free, no $19 fee)
+
+CI deploys `shopify.app.custom.toml`. Steps:
+
+1. Dev Dashboard > **Create app** (a NEW app, not the existing dev one). On its Home page, Distribution card, choose **Custom distribution**. Shopify locks this choice.
+2. In this repo run `shopify app config link`, pick that app, name the config `custom`. Commit the updated `shopify.app.custom.toml`.
+3. Do steps 3 to 6 below (extension folder, GitHub secret, Render env vars, first deploy). Use the NEW app's Client ID and secret.
+4. In the app's settings add an **IP allowlist** (blocking all addresses is allowed if the app makes no Admin API calls, which is the case here).
+5. For each merchant: Distribution card > enter their `myshopify.com` domain > **Generate link** > send it. The store owner installs from the link, then adds the widget from the app's admin page.
+
+`shopify.app.production.toml` is kept for a future public listing, which needs a separate app and the $19 registration. CI does not deploy it.
+
+The sections below describe the public-listing path.
+
 ## What deploys where
 
 | Change in GitHub | Deploys to | How |

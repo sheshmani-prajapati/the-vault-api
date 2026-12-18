@@ -1,0 +1,34 @@
+# Custom-distribution app (free; install by private link, one store per link).
+# Deployed by .github/workflows/shopify-deploy.yml.
+#
+# FIRST-TIME SETUP: in the Dev Dashboard create a NEW app, choose Custom
+# distribution, then run `shopify app config link` in this folder and name the
+# config `custom`. That replaces client_id below with the real one.
+# Never deploy while client_id is still the placeholder.
+
+client_id = "REPLACE_WITH_CLIENT_ID"
+name = "The Vault"
+application_url = "https://unity-sizing.onrender.com/app"
+embedded = true
+
+[build]
+include_config_on_deploy = true
+
+[access_scopes]
+# The theme app extension needs none. Do not add scopes without a reason:
+# every scope must be justified in App Store review.
+scopes = ""
+
+[auth]
+redirect_urls = ["https://unity-sizing.onrender.com/app"]
+
+[webhooks]
+api_version = "2026-10"
+
+  [[webhooks.subscriptions]]
+  compliance_topics = ["customers/data_request", "customers/redact", "shop/redact"]
+  uri = "https://unity-sizing.onrender.com/webhooks/compliance"
+
+  [[webhooks.subscriptions]]
+  topics = ["app/uninstalled"]
+  uri = "https://unity-sizing.onrender.com/webhooks/app_uninstalled"

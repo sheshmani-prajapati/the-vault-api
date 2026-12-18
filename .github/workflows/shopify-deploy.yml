@@ -8,7 +8,7 @@ on:
     branches: [main]
     paths:
       - "extensions/**"
-      - "shopify.app.production.toml"
+      - "shopify.app.custom.toml"
       - ".github/workflows/shopify-deploy.yml"
   workflow_dispatch:
 
@@ -30,8 +30,8 @@ jobs:
             echo "::error::extensions/*/blocks/vault_bracketing.liquid is missing. Copy your full local extension folder into extensions/ before deploying."
             exit 1
           fi
-          if grep -q REPLACE_WITH_CLIENT_ID shopify.app.production.toml; then
-            echo "::error::shopify.app.production.toml still has the placeholder client_id. Run 'shopify app config link' and commit the result."
+          if grep -q REPLACE_WITH_CLIENT_ID shopify.app.custom.toml; then
+            echo "::error::shopify.app.custom.toml still has the placeholder client_id. Run 'shopify app config link' (config name: custom) and commit the result."
             exit 1
           fi
 
@@ -46,4 +46,4 @@ jobs:
         env:
           SHOPIFY_SERVICE_ACCOUNT_TOKEN: ${{ secrets.SHOPIFY_SERVICE_ACCOUNT_TOKEN }}
           COMMIT_URL: ${{ github.server_url }}/${{ github.repository }}/commit/${{ github.sha }}
-        run: shopify app deploy --config production --allow-updates --source-control-url "$COMMIT_URL"
+        run: shopify app deploy --config custom --allow-updates --source-control-url "$COMMIT_URL"
