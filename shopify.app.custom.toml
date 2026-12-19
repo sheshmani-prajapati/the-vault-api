@@ -1,7 +1,7 @@
 # Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
 
 client_id = "500ac7be40c0963060e3b65202f0e50c"
-application_url = "https://unity-sizing.onrender.com"
+application_url = "https://unity-sizing.onrender.com/app"
 embedded = true
 name = "The Vault - Custom"
 
@@ -16,5 +16,14 @@ redirect_urls = [ ]
 
 [webhooks]
 api_version = "2026-10"
+
+  [[webhooks.subscriptions]]
+  compliance_topics = [ "customers/data_request", "customers/redact", "shop/redact" ]
+  uri = "https://unity-sizing.onrender.com/webhooks/compliance"
+
+  [[webhooks.subscriptions]]
+  topics = [ "app/uninstalled" ]
+  uri = "https://unity-sizing.onrender.com/webhooks/app_uninstalled"
+
 [network_access]
 allowed_sources = ["https://unity-sizing.onrender.com"]
