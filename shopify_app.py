@@ -205,6 +205,10 @@ ol{padding-left:20px;margin:6px 0}li{margin:6px 0;font-size:14px;line-height:1.5
 <script>
 (async function(){
   var box=document.getElementById('stats');
+  if(window.top===window.self){
+    box.textContent='Open this page from your Shopify admin (Apps > The Vault) to see your stats.';
+    return;
+  }
   try{
     var token=await shopify.idToken();
     var r=await fetch('/app/stats',{headers:{Authorization:'Bearer '+token}});
