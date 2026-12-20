@@ -44,7 +44,7 @@
       <p class="title">Don't know your size?</p>
       <button class="toggle" type="button" aria-expanded="false">
         <span>Match size with a shirt you own</span>
-        <span class="cta">Try The Vault
+        <span class="cta">Get started
           <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
         </span>
       </button>
