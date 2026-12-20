@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Blue Polo Neck T-Shirt - Crimsoune Club (mock)</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arimo,"Liberation Sans",Arial,sans-serif;font-size:16px;color:#000;background:#fff}
+.page{display:grid;grid-template-columns:1fr 640px;gap:40px;max-width:1280px;margin:0 auto;padding:24px}
+.img{background:#dcb49a;height:640px}
+.offer{border:1px solid #eee;border-radius:8px;padding:12px 16px;margin-bottom:10px;font-size:14px}
+.row{display:flex;gap:12px;margin:20px 0}
+.atc{flex:1;height:62px;background:transparent;color:#000;border:1px solid #000;border-radius:0;font:700 14px Arimo,"Liberation Sans",Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.buy{flex:1;height:62px;background:#111;color:#fff;border:1px solid #111;border-radius:0;font:700 14px Arimo,"Liberation Sans",Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+h3{letter-spacing:.2em;font-size:16px;text-transform:uppercase;margin:24px 0 10px}
+.pin{display:flex;gap:12px}
+.pin input{flex:1;height:56px;border:1px solid #e5e5e5;border-radius:4px;padding:0 16px;font:16px Arimo,"Liberation Sans",Arial,sans-serif;background:transparent}
+.pin button{width:230px;height:56px;background:#000;color:#fff;border:0;border-radius:8px;font-size:18px}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Blue Polo Neck T-Shirt","brand":{"@type":"Brand","name":"Crimsoune Club"},"offers":{"@type":"Offer","price":"999"}}</script>
+</head><body>
+<div class="page"><div class="img"></div>
+<div>
+  <div class="offer">Buy 2+ Items Get Extra 5% Off</div>
+  <div class="offer">Shop ₹2,500+ Get Extra 10% Off</div>
+  <form action="/cart/add" method="post" id="product-form">
+    <div class="row">
+      <button type="submit" name="add" class="atc">Add to cart</button>
+      <button type="button" class="buy">Buy it now</button>
+    </div>
+  </form>
+  <h3>Check delivery details</h3>
+  <div class="pin"><input placeholder="e.g. 110001"><button>Check EDD</button></div>
+</div></div>
+</body></html>

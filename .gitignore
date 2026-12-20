@@ -13,3 +13,4 @@ env/
 # Shopify local development ghosts
 .shopify/
 .env.*
+dist/
