@@ -21,7 +21,6 @@
   #vault-widget-container .find-size-btn { width: 100%; background: var(--vx-accent); color: var(--vx-on-accent); border: 1px solid var(--vx-accent); padding: 13px 14px; font-family: var(--vx-font-ui); font-weight: 600; font-size: 14px; text-transform: var(--vx-ui-transform); letter-spacing: var(--vx-ui-spacing); border-radius: var(--vx-radius); cursor: pointer; margin-bottom: 10px; transition: opacity 0.2s; }
   #vault-widget-container .find-size-btn:hover { opacity: 0.88; }
   #vault-widget-container .vault-result-box { display: none; padding: 16px; background: var(--vx-field-bg); border: 1px solid var(--vx-field-border); border-radius: var(--vx-radius); text-align: center; }
-  #vault-widget-container .vault-confidence { margin: 0; font-size: 12px; color: var(--vx-muted); font-weight: 600; text-transform: uppercase; }
   #vault-widget-container .vault-size-highlight { font-family: var(--vx-font-ui); font-size: 26px; font-weight: 800; color: var(--vx-accent); margin: 6px 0; }
   #vault-widget-container .vault-warning-text { font-size: 12px; color: var(--vx-text); margin: 0; line-height: 1.5; text-align: left; border-top: 1px solid var(--vx-wrap-border); padding-top: 12px; margin-top: 12px; }
   #vault-widget-container .vault-powered { margin: 10px 0 0; font-size: 11px; color: var(--vx-muted); text-align: right; }
@@ -39,7 +38,6 @@
       <span class="vault-label">Size</span><select id="refSize-{{ block.id }}"><option value="">Select Size…</option></select>
       <button class="find-size-btn" id="vaultCalculateBtn-{{ block.id }}" type="button">Calculate Exact Match</button>
       <div class="vault-result-box" id="vaultResultBox-{{ block.id }}">
-        <p class="vault-confidence">Confidence: 98% Match</p>
         <p class="vault-size-highlight" id="vaultRecSize-{{ block.id }}">--</p>
         <p class="vault-warning-text" id="vaultRecWarning-{{ block.id }}">--</p>
       </div>
