@@ -1,28 +1,37 @@
 {% if product %}
 <style>
-  #vault-widget-container .vault-wrapper { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 18px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-  #vault-widget-container .vault-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
-  #vault-widget-container .vault-title { font-size: 13px; font-weight: 600; margin: 0; text-transform: uppercase; letter-spacing: 0.5px; color: #000; }
-  #vault-widget-container .vault-btn { width: 100%; background: #fff; color: #000; border: 1px solid #cbd5e1; padding: 14px; font-size: 14px; font-weight: 500; cursor: pointer; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; transition: all 0.2s ease; }
-  #vault-widget-container .vault-btn:hover { border-color: #000; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); }
-  #vault-widget-container .vault-btn-icon { color: #2563eb; font-weight: bold; }
+  /* Vault v1.1: the look adapts to the store. Every colour, radius and font below is a
+     variable that vx_apply_theme() fills in from the product page itself. The values here
+     are only the neutral fallback used if that script cannot run. */
+  #vault-widget-container .vault-wrapper { --vx-accent: #111; --vx-on-accent: #fff; --vx-radius: 4px; --vx-wrap-radius: 4px; --vx-text: #111; --vx-muted: rgba(17,17,17,.6); --vx-field-border: rgba(17,17,17,.28); --vx-field-bg: #fff; --vx-wrap-bg: rgba(17,17,17,.04); --vx-wrap-border: rgba(17,17,17,.14); --vx-font: inherit; --vx-font-ui: inherit; --vx-ui-transform: none; --vx-ui-spacing: normal;
+    background: var(--vx-wrap-bg); border: 1px solid var(--vx-wrap-border); border-radius: var(--vx-wrap-radius); padding: 16px; font-family: var(--vx-font); color: var(--vx-text); box-sizing: border-box; }
+  #vault-widget-container .vault-wrapper *, #vault-widget-container .vault-wrapper *::before, #vault-widget-container .vault-wrapper *::after { box-sizing: border-box; }
+  #vault-widget-container .vault-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  #vault-widget-container .vault-title { font-family: var(--vx-font-ui); font-size: 14px; font-weight: 700; margin: 0; color: var(--vx-text); }
+  #vault-widget-container .vault-btn { width: 100%; background: var(--vx-field-bg); color: var(--vx-text); border: 1px solid var(--vx-field-border); padding: 12px 14px; font-family: var(--vx-font); font-size: 14px; font-weight: 400; cursor: pointer; border-radius: var(--vx-radius); display: flex; justify-content: space-between; align-items: center; gap: 12px; text-align: left; transition: border-color 0.2s ease; }
+  #vault-widget-container .vault-btn:hover { border-color: var(--vx-text); }
+  #vault-widget-container .vault-btn-icon { font-family: var(--vx-font-ui); color: var(--vx-accent); font-weight: 700; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+  #vault-widget-container .vault-btn-icon svg { width: 14px; height: 14px; transition: transform 0.2s ease; }
+  #vault-widget-container .vault-wrapper:has(.vault-modal.open) .vault-btn-icon svg { transform: rotate(180deg); }
   #vault-widget-container .vault-modal { max-height: 0; overflow: hidden; transition: max-height 0.4s ease-out; }
-  #vault-widget-container .vault-modal.open { max-height: 500px; margin-top: 15px; border-top: 1px solid #e2e8f0; padding-top: 15px; }
-  #vault-widget-container .vault-label { font-size: 12px; color: #64748b; margin-bottom: 6px; display: block; }
-  #vault-widget-container select { width: 100%; padding: 12px 40px 12px 14px; margin-bottom: 12px; border: 1px solid #e2e8f0; border-radius: 4px; background: #fff; font-size: 14px; color: #000; cursor: pointer; transition: border-color 0.2s; appearance: none; background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23333' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e"); background-repeat: no-repeat; background-position: right 14px center; background-size: 16px; }
-  #vault-widget-container select:focus { outline: none; border-color: #000; }
-  #vault-widget-container .find-size-btn { width: 100%; background: #2563eb; color: #fff; border: none; padding: 14px; font-weight: 600; font-size: 14px; border-radius: 4px; cursor: pointer; margin-bottom: 10px; transition: background 0.2s; }
-  #vault-widget-container .find-size-btn:hover { background: #1d4ed8; }
-  #vault-widget-container .vault-result-box { display: none; padding: 16px; background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 4px; text-align: center; }
-  #vault-widget-container .vault-size-highlight { font-size: 26px; font-weight: 900; color: #059669; margin: 6px 0; }
-  #vault-widget-container .vault-warning-text { font-size: 12px; color: #334155; margin: 0; line-height: 1.5; text-align: left; border-top: 1px solid #d1fae5; padding-top: 12px; margin-top: 12px; }
+  #vault-widget-container .vault-modal.open { max-height: 520px; margin-top: 14px; border-top: 1px solid var(--vx-wrap-border); padding-top: 14px; }
+  #vault-widget-container .vault-label { font-size: 12px; color: var(--vx-muted); margin-bottom: 6px; display: block; }
+  #vault-widget-container select { width: 100%; padding: 12px 40px 12px 14px; margin: 0 0 12px; border: 1px solid var(--vx-field-border); border-radius: var(--vx-radius); background-color: var(--vx-field-bg); font-family: var(--vx-font); font-size: 14px; color: var(--vx-text); cursor: pointer; transition: border-color 0.2s; appearance: none; background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23777' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e"); background-repeat: no-repeat; background-position: right 14px center; background-size: 16px; }
+  #vault-widget-container select:focus { outline: none; border-color: var(--vx-text); }
+  #vault-widget-container .find-size-btn { width: 100%; background: var(--vx-accent); color: var(--vx-on-accent); border: 1px solid var(--vx-accent); padding: 13px 14px; font-family: var(--vx-font-ui); font-weight: 600; font-size: 14px; text-transform: var(--vx-ui-transform); letter-spacing: var(--vx-ui-spacing); border-radius: var(--vx-radius); cursor: pointer; margin-bottom: 10px; transition: opacity 0.2s; }
+  #vault-widget-container .find-size-btn:hover { opacity: 0.88; }
+  #vault-widget-container .vault-result-box { display: none; padding: 16px; background: var(--vx-field-bg); border: 1px solid var(--vx-field-border); border-radius: var(--vx-radius); text-align: center; }
+  #vault-widget-container .vault-confidence { margin: 0; font-size: 12px; color: var(--vx-muted); font-weight: 600; text-transform: uppercase; }
+  #vault-widget-container .vault-size-highlight { font-family: var(--vx-font-ui); font-size: 26px; font-weight: 800; color: var(--vx-accent); margin: 6px 0; }
+  #vault-widget-container .vault-warning-text { font-size: 12px; color: var(--vx-text); margin: 0; line-height: 1.5; text-align: left; border-top: 1px solid var(--vx-wrap-border); padding-top: 12px; margin-top: 12px; }
+  #vault-widget-container .vault-powered { margin: 10px 0 0; font-size: 11px; color: var(--vx-muted); text-align: right; }
 </style>
 
 <div id="vault-widget-container" style="margin: 15px 0;">
   <div id="vault-widget-{{ block.id }}" class="vault-wrapper">
     <div class="vault-header"><p class="vault-title">Don't know your size?</p></div>
     <button class="vault-btn" id="vaultToggleBtn-{{ block.id }}" type="button">
-      <span>Match size with a shirt you own</span><span class="vault-btn-icon">✨ Try The Vault</span>
+      <span>Match size with a shirt you own</span><span class="vault-btn-icon">Get started <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
     </button>
     <div class="vault-modal" id="vaultModal-{{ block.id }}">
       <span class="vault-label">Brand you currently wear</span><select id="refBrand-{{ block.id }}"><option value="">Loading brands…</option></select>
@@ -30,11 +39,12 @@
       <span class="vault-label">Size</span><select id="refSize-{{ block.id }}"><option value="">Select Size…</option></select>
       <button class="find-size-btn" id="vaultCalculateBtn-{{ block.id }}" type="button">Calculate Exact Match</button>
       <div class="vault-result-box" id="vaultResultBox-{{ block.id }}">
-        <p style="margin: 0; font-size: 12px; color: #059669; font-weight: 600; text-transform: uppercase;">Confidence: 98% Match</p>
+        <p class="vault-confidence">Confidence: 98% Match</p>
         <p class="vault-size-highlight" id="vaultRecSize-{{ block.id }}">--</p>
         <p class="vault-warning-text" id="vaultRecWarning-{{ block.id }}">--</p>
       </div>
     </div>
+    <p class="vault-powered">Powered by The Vault</p>
   </div>
 </div>
 
@@ -115,6 +125,127 @@
         const vx_selBrand = document.getElementById('refBrand-' + vx_block);
         const vx_selFit = document.getElementById('refFit-' + vx_block);
         const vx_selSize = document.getElementById('refSize-' + vx_block);
+
+        // --- Vault v1.1: take on the store's own look -------------------------------------
+        // Reads the product page (add-to-cart button, page colours, fonts, form fields) and sets
+        // the CSS variables used by the widget. Presentation only: matching and tracking are
+        // untouched, and if anything here fails the neutral fallback look stays.
+        let vx_cv = null;
+        try { vx_cv = document.createElement('canvas').getContext('2d'); } catch (e) {}
+        function vx_rgba(c) {
+            if (!c) return null;
+            if (vx_cv) {
+                try {
+                    vx_cv.clearRect(0, 0, 1, 1); vx_cv.fillStyle = '#010203'; vx_cv.fillStyle = c;
+                    if (vx_cv.fillStyle !== '#010203' || /^\s*rgba?\(\s*1\s*,\s*2\s*,\s*3/.test(c)) {
+                        vx_cv.fillRect(0, 0, 1, 1);
+                        const d = vx_cv.getImageData(0, 0, 1, 1).data;
+                        return { r: d[0], g: d[1], b: d[2], a: d[3] / 255 };
+                    }
+                } catch (e) {}
+            }
+            const m = /rgba?\(([^)]+)\)/.exec(c);
+            if (!m) return null;
+            const p = m[1].split(/[ ,\/]+/).filter(Boolean).map(Number);
+            if (p.length < 3 || p.slice(0, 3).some(isNaN)) return null;
+            return { r: p[0], g: p[1], b: p[2], a: p.length > 3 && !isNaN(p[3]) ? p[3] : 1 };
+        }
+        function vx_lum(c) {
+            const f = v => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); };
+            return 0.2126 * f(c.r) + 0.7152 * f(c.g) + 0.0722 * f(c.b);
+        }
+        function vx_contrast(a, b) {
+            const x = vx_lum(a), y = vx_lum(b);
+            return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05);
+        }
+        function vx_css(c, a) { return 'rgba(' + c.r + ',' + c.g + ',' + c.b + ',' + (a === undefined ? c.a : a) + ')'; }
+        function vx_apply_theme() {
+            try {
+                const root = document.getElementById('vault-widget-' + vx_block);
+                if (!root || !root.parentElement) return;
+                const host = getComputedStyle(root.parentElement);
+                const text = vx_rgba(host.color) || { r: 17, g: 17, b: 17, a: 1 };
+
+                // page background: first solid ancestor
+                let bg = null, node = root.parentElement;
+                while (node && !bg) {
+                    const c = vx_rgba(getComputedStyle(node).backgroundColor);
+                    if (c && c.a > 0.5) bg = c;
+                    node = node.parentElement;
+                }
+                bg = bg || { r: 255, g: 255, b: 255, a: 1 };
+
+                // the store's add-to-cart button (skip accelerated checkout and the sticky bar)
+                const sels = ['form[action*="/cart/add"] button[type="submit"][name="add"]', 'form[action*="/cart/add"] button[type="submit"]', 'button[name="add"]', '.product-form__submit', 'add-to-cart-component button', '.add-to-cart-button', '[id^="ProductSubmitButton"]', 'form[action*="/cart/add"] input[type="submit"]'];
+                let atc = null, atcBg = null;
+                for (const sel of sels) {
+                    for (const el of document.querySelectorAll(sel)) {
+                        if (root.contains(el) || el.closest('.shopify-payment-button, [data-shopify="payment-button"], shopify-accelerated-checkout, sticky-add-to-cart, .sticky-add-to-cart')) continue;
+                        const r = el.getBoundingClientRect();
+                        if (!r.width || !r.height) continue;
+                        const c = vx_rgba(getComputedStyle(el).backgroundColor);
+                        if (c && c.a > 0.5) { atc = el; atcBg = c; break; }
+                    }
+                    if (atc) break;
+                }
+
+                // accent colour = the button colour, unless it would be unreadable on the field
+                let accent = atcBg || text;
+                const fieldBgFallback = bg;
+                if (vx_contrast(accent, fieldBgFallback) < 3) accent = text;
+                let onAccent = { r: 255, g: 255, b: 255, a: 1 };
+                const atcText = atc ? vx_rgba(getComputedStyle(atc).color) : null;
+                if (atcText && atcBg && accent === atcBg && vx_contrast(atcText, accent) >= 3) onAccent = atcText;
+                else onAccent = vx_contrast({ r: 255, g: 255, b: 255, a: 1 }, accent) >= vx_contrast({ r: 0, g: 0, b: 0, a: 1 }, accent) ? { r: 255, g: 255, b: 255, a: 1 } : { r: 0, g: 0, b: 0, a: 1 };
+
+                // corner shape and button typography come from the same button
+                let radius = 4;
+                let uiFont = '', transform = 'none', spacing = 'normal';
+                if (atc) {
+                    const cs = getComputedStyle(atc);
+                    const rr = cs.borderTopLeftRadius || '';
+                    radius = rr.indexOf('%') > -1 ? 28 : (parseFloat(rr) || 0);
+                    uiFont = cs.fontFamily; transform = cs.textTransform; spacing = cs.letterSpacing;
+                }
+                radius = Math.min(radius, 28);
+
+                // field borders and background from a real form field on the page
+                let fBorder = null, fBg = null;
+                const scope = document.querySelector('main') || document;
+                for (const el of scope.querySelectorAll('select, input[type="text"], input[type="email"], input[type="number"], input[type="search"], textarea')) {
+                    if (root.contains(el) || el.closest('header, footer, [role="search"], form[action*="/search"]')) continue;
+                    const r = el.getBoundingClientRect();
+                    if (!r.width || !r.height) continue;
+                    const cs = getComputedStyle(el);
+                    const bc = vx_rgba(cs.borderTopColor);
+                    if (bc && bc.a > 0.1 && parseFloat(cs.borderTopWidth) > 0) {
+                        fBorder = bc;
+                        const fb = vx_rgba(cs.backgroundColor);
+                        fBg = fb && fb.a > 0.5 ? fb : null;
+                        break;
+                    }
+                }
+
+                const set = (k, v) => root.style.setProperty(k, v);
+                set('--vx-text', vx_css(text, 1));
+                set('--vx-muted', vx_css(text, 0.6));
+                set('--vx-accent', vx_css(accent, 1));
+                set('--vx-on-accent', vx_css(onAccent, 1));
+                set('--vx-radius', radius + 'px');
+                set('--vx-wrap-radius', Math.min(radius, 12) + 'px');
+                set('--vx-wrap-bg', vx_css(text, 0.04));
+                set('--vx-wrap-border', vx_css(text, 0.14));
+                set('--vx-field-border', fBorder ? vx_css(fBorder, 1) : vx_css(text, 0.3));
+                set('--vx-field-bg', vx_css(fBg || bg, 1));
+                set('--vx-font', host.fontFamily);
+                if (uiFont) set('--vx-font-ui', uiFont); else set('--vx-font-ui', host.fontFamily);
+                set('--vx-ui-transform', transform || 'none');
+                set('--vx-ui-spacing', spacing && spacing !== 'normal' ? spacing : 'normal');
+            } catch (e) { /* keep the neutral fallback look */ }
+        }
+        vx_apply_theme();
+        window.addEventListener('load', vx_apply_theme);
+        setTimeout(vx_apply_theme, 1200);
 
         vx_log('widget_rendered', "Impression Logged");
 
